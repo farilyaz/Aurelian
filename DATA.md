@@ -1,0 +1,22 @@
+# Data sources and permissions
+
+The original software in this project is available under the [MIT license](LICENSE). Scan-derived data, images, meshes, reference samples, tables and embedded CT frames are distributed separately under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This distinction also applies inside the PDF and offline viewers. Check the source terms before reuse. No endorsement by the organizers is implied.
+
+## Attribution
+
+Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri*. Vesuvius Challenge. [Dataset and citation guide](https://scrollprize.org/data#how-to-cite)
+
+We used publicly released scans, segment grids and M7 surface predictions from the Vesuvius Challenge. We cropped CT sections, adjusted display contrast, projected mesh edges, computed flattened means, sampled meshes, extended grids, generated simulated votes and calculated reference offsets. These are research derivatives. No original scan volumes, ink models or model weights are distributed here.
+
+| Source | Volume ID | Released examples |
+|---|---|---|
+| [PHerc0306B](https://scrollprize.org/data_browser/PHerc0306B) | 20250521133212 | Two interactive examples and start 0 |
+| [PHerc0211](https://scrollprize.org/data_browser/PHerc0211) | 20250821151803 | Start 1 |
+| [PHerc0841](https://scrollprize.org/data_browser/PHerc0841) | 20250821151531 | Starts 2 and 3 |
+| [PHerc1447](https://scrollprize.org/data_browser/PHerc1447) | 20250521151220 | Starts 4 and 5 |
+| [PHerc0814](https://scrollprize.org/data_browser/PHerc0814) | 20250804134230 | Seven paired starts |
+| [PHerc0139](https://scrollprize.org/data_browser/PHerc0139) | 20250728140407 | Twelve transfer windows |
+
+[Start list](tools/benchmark/starts.json) records source labels, row and column origins, scroll IDs and volumes. Add 31 to the row and 36 to the column to locate each seed in its reference grid. [Window list](tools/ph139/windows.json) gives the original PHerc0139 crop identifiers and locations. Window index 7 is w051. The seven PHerc0814 input archives hold the reference and exact seed indices under ref, y and w. See [the guide](GUIDE.md) for coordinate conventions.
+
+Python, NumPy, SciPy, Pillow, tifffile, Node and the optional native VCD decoder are external dependencies under their respective licenses. No native binaries are bundled. Claude and Codex assisted with implementation, testing and documentation.

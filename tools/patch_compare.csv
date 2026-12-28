@@ -1,0 +1,14 @@
+site,scroll,method,supported_start,failed,final,scored,near,far,triangle_near,triangle_far,excluded_or_unscored
+0,PHerc0306B,original,,1,8,0,0,0,0,0,8
+0,PHerc0306B,rotation,,0,6019,5961,3558,2230,3556,2224,58
+0,PHerc0306B,patch,0,1,0,0,0,0,0,0,0
+1,PHerc0211,original,,0,5801,5136,4615,106,4653,82,665
+1,PHerc0211,patch,25,0,6048,5195,4633,126,4692,63,853
+2,PHerc0841,original,,0,3367,3304,914,1789,929,1761,63
+2,PHerc0841,patch,0,1,0,0,0,0,0,0,0
+3,PHerc0841,original,,0,4021,3965,1188,2255,1200,2231,56
+3,PHerc0841,patch,25,0,4425,4360,1700,1978,1699,1982,65
+4,PHerc1447,original,,1,3,0,0,0,0,0,3
+4,PHerc1447,patch,18,0,5468,5406,3284,541,3388,467,62
+5,PHerc1447,original,,0,4634,4570,3550,149,3795,123,64
+5,PHerc1447,patch,25,0,4986,4921,3774,97,4016,53,65

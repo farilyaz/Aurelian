@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.DS_Store
+.env*
+tools/preview/
+tools/revised/
+tools/points/
+tools/demo.html
+tools/trace.npz
+tools/reviewer*.csv

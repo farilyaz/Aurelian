@@ -1,0 +1,7 @@
+id,scroll,sampled,supported,fraction,coverage,meets_90_percent
+0,PHerc0306B,4141,3704,0.89447,1.0,False
+1,PHerc0211,3405,2993,0.879,0.89522,False
+2,PHerc0841,4141,2621,0.63294,1.0,False
+3,PHerc0841,4141,2334,0.56363,1.0,False
+4,PHerc1447,4141,3181,0.76817,1.0,False
+5,PHerc1447,4141,3544,0.85583,1.0,False
