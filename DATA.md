@@ -20,3 +20,9 @@ We used publicly released scans, segment grids and M7 surface predictions from t
 [Start list](tools/benchmark/starts.json) records source labels, row and column origins, scroll IDs and volumes. Add 31 to the row and 36 to the column to locate each seed in its reference grid. [Window list](tools/ph139/windows.json) gives the original PHerc0139 crop identifiers and locations. Window index 7 is w051. The seven PHerc0814 input archives hold the reference and exact seed indices under ref, y and w. See [the guide](GUIDE.md) for coordinate conventions.
 
 Python, NumPy, SciPy, Pillow, tifffile, Node and the optional native VCD decoder are external dependencies under their respective licenses. No native binaries are bundled. Claude and Codex assisted with implementation, testing and documentation.
+
+## SwitchBench replay
+
+[PHercParis4](https://scrollprize.org/data_browser/PHercParis4), volume 20260411134726. Mesh coordinates are in level 2 voxels (9.6 µm). We sampled level 4 CT along local normals and rotated, centered and quantized local mesh windows for the viewer. The viewer also transforms the reference transitions and alarm points. No raw CT for this experiment is bundled.
+
+Credit to Colin Mark Robinson for [SwitchBench-natural and the scorer](https://github.com/colinrobinson-labs/scroll-audits/tree/db465df24eaba9372f106f81aaba27579e13307c), including the event labels, strata and comparison alarm sets. The upstream code is MIT. Derived label data and the replay data retain [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [Vesuvius Challenge source bucket](https://huggingface.co/buckets/scrollprize/datasets/tree/spiral/PHercParis4/unverified_patches) for the original patches.

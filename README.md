@@ -4,6 +4,8 @@
 
 [Illustrated report](PapyrusDrift.pdf) · [Usage and reproduction](GUIDE.md) · [Results and failure cases](RESULTS.md) · [Data credits](DATA.md)
 
+**New · [Replay 213 sheet switches in 3D](https://github.com/farilyaz/PapyrusDrift/raw/refs/heads/main/switchbench/explorer.html)** · Save the HTML and open it locally. The CT detector caught 47 of 213 switches, including 10 of 122 gradual ones. [Compare methods, inspect misses and reproduce the scores](switchbench/). The PDF covers the earlier editing and tracing study.
+
 ![PHerc0306B flattened fibers before and after a simulated mask](figures/fibers.png)
 
 *PHerc0306B, trace f0. Identical CT contrast and coordinates. The illustrated 0.10 mask omits 2,217 of 13,866 cells. The more conservative 0.25 example below omits 1,676.*
