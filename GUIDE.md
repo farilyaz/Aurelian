@@ -1,4 +1,4 @@
-# Working with SheetGuard
+# Working with PapyrusDrift
 
 Start with the [installation and demo](README.md). The commands below assume you are in `tools/` with the virtual environment active. Use a fresh output directory for each edit.
 
@@ -9,14 +9,14 @@ Start with the [installation and demo](README.md). The commands below assume you
 3. Save as `reviewer.csv` in this directory. The following command computes a preview only.
 
 ```sh
-python sheetguard.py stress/0306B_f0.npz preview --marks reviewer.csv --threshold .25 --preview
+python papyrusdrift.py stress/0306B_f0.npz preview --marks reviewer.csv --threshold .25 --preview
 ```
 
 4. Review `preview/review.png`, `preview/regions.csv` and `preview/review.json`. Teal indicates retained regions, orange marks proposed cuts, green and magenta show keep and reject votes. Pay particular attention to **flagged_without_keep**. A connected component with only reject votes may lose its entire surface.
 5. After inspection, export a new mesh.
 
 ```sh
-python sheetguard.py stress/0306B_f0.npz revised --marks reviewer.csv --threshold .25
+python papyrusdrift.py stress/0306B_f0.npz revised --marks reviewer.csv --threshold .25
 ```
 
 The output includes x.tif, y.tif, z.tif, meta.json and a review subdirectory. Invalid vertices have a coordinate sentinel of −1. The export does not interpolate holes or copy arbitrary source metadata. Supply the correct grid spacing with `--spacing` in voxels, default 20. The default rejection threshold is 0.10. We explicitly use 0.25 for a more conservative preview. Without marks the program runs a different, experimental bending filter that has not met our accuracy targets.

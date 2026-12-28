@@ -54,7 +54,7 @@ def main():
     with tempfile.TemporaryDirectory() as d:
         out = Path(d) / "revised"
         run(
-            "sheetguard.py",
+            "papyrusdrift.py",
             "stress/0306B_f0.npz",
             str(out),
             "--marks",

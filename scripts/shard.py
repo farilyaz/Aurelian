@@ -1,6 +1,6 @@
 import os, render as RR, ctypes, json, threading, time, numpy as np, http.client, urllib.parse as q
 
-ROOT = os.environ.get("SCROLL_WORK", os.path.expanduser("~/.cache/sheetguard"))
+ROOT = os.environ.get("SCROLL_WORK", os.path.expanduser("~/.cache/papyrusdrift"))
 LIB = os.environ.get("VCD_LIBRARY", os.path.join(ROOT, "code/vcd_build/libvcd.dylib"))
 from functools import lru_cache
 

@@ -5,9 +5,9 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import simpleSplit
 from PIL import Image
 
-C = Canvas("SheetGuard.pdf", pagesize=(612, 792), invariant=1)
+C = Canvas("PapyrusDrift.pdf", pagesize=(612, 792), invariant=1)
 C.setTitle("Keeping a virtual trace on the intended papyrus sheet")
-C.setAuthor("SheetGuard contributors")
+C.setAuthor("PapyrusDrift contributors")
 ink = "#16333B"
 teal = "#096D68"
 rust = "#A03920"
@@ -42,7 +42,7 @@ def start(n, tag, title):
     text(
         44,
         770,
-        "PROGRESS PRIZES     /     VIRTUAL UNWRAPPING                                      SHEETGUARD   /   OPEN SOURCE",
+        "PROGRESS PRIZES     /     VIRTUAL UNWRAPPING                                      PAPYRUSDRIFT   /   OPEN SOURCE",
         8,
         gray,
     )
@@ -232,6 +232,6 @@ para(
     size=10,
     color=gray,
 )
-text(44, 715, "github.com/farilyaz/SheetGuard", 12, teal, "Helvetica-Bold")
-C.linkURL("https://github.com/farilyaz/SheetGuard", (44, 72, 260, 93))
+text(44, 715, "github.com/farilyaz/PapyrusDrift", 12, teal, "Helvetica-Bold")
+C.linkURL("https://github.com/farilyaz/PapyrusDrift", (44, 72, 260, 93))
 C.save()

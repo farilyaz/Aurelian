@@ -1,8 +1,8 @@
-# SheetGuard
+# PapyrusDrift
 
-**Inspect and repair suspected sheet jumps in virtual papyrus meshes.** A surface tracer can stay on papyrus while drifting onto the next winding. SheetGuard lets a reviewer inspect neighboring CT slices, mark which branch to follow and preview a proposed cut before exporting a revised tifxyz mesh.
+**Inspect and repair suspected sheet jumps in virtual papyrus meshes.** A surface tracer can stay on papyrus while drifting onto the next winding. PapyrusDrift lets a reviewer inspect neighboring CT slices, mark which branch to follow and preview a proposed cut before exporting a revised tifxyz mesh.
 
-[Illustrated report](SheetGuard.pdf) · [Usage and reproduction](GUIDE.md) · [Results and failure cases](RESULTS.md) · [Data credits](DATA.md)
+[Illustrated report](PapyrusDrift.pdf) · [Usage and reproduction](GUIDE.md) · [Results and failure cases](RESULTS.md) · [Data credits](DATA.md)
 
 ![PHerc0306B flattened fibers before and after a simulated mask](figures/fibers.png)
 
@@ -10,7 +10,7 @@
 
 ## Try it without installing anything
 
-[Download the repository](https://github.com/farilyaz/SheetGuard/archive/refs/heads/main.zip), extract it and open **tools/review.html** locally. The page contains five proposed cuts with nine XY sections each. Move through the slices, toggle the mesh, choose **Same sheet**, **Different sheet** or **Undecided**, and save your CSV. No server is needed. The first example starts with simulated votes. Open **tools/new_review.html** for five unlabeled locations on a different mesh.
+[Download the repository](https://github.com/farilyaz/PapyrusDrift/archive/refs/heads/main.zip), extract it and open **tools/review.html** locally. The page contains five proposed cuts with nine XY sections each. Move through the slices, toggle the mesh, choose **Same sheet**, **Different sheet** or **Undecided**, and save your CSV. No server is needed. The first example starts with simulated votes. Open **tools/new_review.html** for five unlabeled locations on a different mesh.
 
 ## Preview a cut
 
@@ -21,13 +21,13 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r tools/requirements.txt
 cd tools
-python sheetguard.py stress/0306B_f0.npz preview --marks example_marks.csv --threshold .25 --preview
+python papyrusdrift.py stress/0306B_f0.npz preview --marks example_marks.csv --threshold .25 --preview
 ```
 
 Open **preview/review.png**. Orange shows proposed exclusions. Check the five regions against the CT before exporting. To try your decisions, replace example_marks.csv with the file downloaded from review.html and use a fresh output directory.
 
 ```sh
-python sheetguard.py stress/0306B_f0.npz revised --marks example_marks.csv --threshold .25
+python papyrusdrift.py stress/0306B_f0.npz revised --marks example_marks.csv --threshold .25
 ```
 
 The example keeps 12,190 vertices. The tool preserves the input and writes a new mesh with holes. It never fills in missing papyrus. See [the guide](GUIDE.md) for your own mesh, a blank review, optional tracing and exact output fields.

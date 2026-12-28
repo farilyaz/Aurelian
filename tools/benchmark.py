@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import numpy as np
-from sheetguard import keep
+from papyrusdrift import keep
 
 HERE = Path(__file__).resolve().parent
 
