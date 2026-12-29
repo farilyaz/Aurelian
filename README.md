@@ -10,6 +10,10 @@
 
 *PHerc0306B, trace f0. Identical CT contrast and coordinates. The illustrated 0.10 mask omits 2,217 of 13,866 cells. The more conservative 0.25 example below omits 1,676.*
 
+## Adjacent winding case
+
+The PHerc0139 w045/w046 test reduced coincident coverage on retained w046 from 84.7% to 14.9%. The proposed mask did not enlarge the geometric join. See the [matched flattened CT before and after, with measurements](cases/pherc0139-w045-w046/).
+
 ## Try it without installing anything
 
 [Download the repository](https://github.com/farilyaz/PapyrusDrift/archive/refs/heads/main.zip), extract it and open **tools/review.html** locally. The page contains five proposed cuts with nine XY sections each. Move through the slices, toggle the mesh, choose **Same sheet**, **Different sheet** or **Undecided**, and save your CSV. No server is needed. The first example starts with simulated votes. Open **tools/new_review.html** for five unlabeled locations on a different mesh.

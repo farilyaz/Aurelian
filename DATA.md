@@ -26,3 +26,7 @@ Python, NumPy, SciPy, Pillow, tifffile, Node and the optional native VCD decoder
 [PHercParis4](https://scrollprize.org/data_browser/PHercParis4), volume 20260411134726. Mesh coordinates are in level 2 voxels (9.6 µm). We sampled level 4 CT along local normals and rotated, centered and quantized local mesh windows for the viewer. The viewer also transforms the reference transitions and alarm points. No raw CT for this experiment is bundled.
 
 Credit to Colin Mark Robinson for [SwitchBench-natural and the scorer](https://github.com/colinrobinson-labs/scroll-audits/tree/db465df24eaba9372f106f81aaba27579e13307c), including the event labels, strata and comparison alarm sets. The upstream code is MIT. Derived label data and the replay data retain [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [Vesuvius Challenge source bucket](https://huggingface.co/buckets/scrollprize/datasets/tree/spiral/PHercParis4/unverified_patches) for the original patches.
+
+## PHerc0139 adjacent winding case
+
+The published PHerc0139 w045 and w046 `-t2` tifxyz meshes and the published w046 surface render use volume 20250728140407 at 9.362 µm. Source URLs and TIFF SHA-256 hashes are listed in [the result](cases/pherc0139-w045-w046/result.json). The case distributes derived visual comparisons under CC BY-NC 4.0. Attribution goes to the Vesuvius Challenge and its PHerc0139 scan and segment contributors. The duplicate winding report is credited to [the Villa issue and Ghostkit audit](https://github.com/ScrollPrize/villa/issues/3060).

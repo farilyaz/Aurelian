@@ -1,0 +1,59 @@
+{
+  "sources": {
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/z.tif": "f71fa6469537243fd07e4f5213ee6349301bd6586ed9c539b2479c47021c61c8",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/y.tif": "600b0ae7c89a3a3c8c02024004143287abb9e5cb6d35f0f47689c72f1ba3a34b",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260126000000-w045_2026012619/mesh/20260126000000-on-20250728140407-9.362um-t2.tifxyz/x.tif": "5ce438b004c461b0fc5f113323cc60af570eaaa42d1ade3ac2148c318ff477ac",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/z.tif": "a7aa2ff9140564bd83b8bf8b773d7180adb253a55950ae0efedef5865d6d913a",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/y.tif": "0997cf3f2295cf26c06dd60504fdda78c1b5f390a76d5cbe16783e5bcc07445b",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260325000000-w046_20260325/mesh/20260325000000-on-20250728140407-9.362um-t2.tifxyz/x.tif": "a665418afea74d645858a5dc1cb2af81b3cd78e851e985b883587dbb89aec600"
+  },
+  "variant": "t2",
+  "nominal_spacing": 20.5,
+  "anchor_valid": 104044,
+  "before": 104361,
+  "after": 17843,
+  "before_duplicates": 88372,
+  "after_duplicates": 2651,
+  "before_pct": 84.67914259158114,
+  "after_pct": 14.857367034691476,
+  "reverse_pct": 84.8227672907616,
+  "distance_metric": "point to nearby valid triangles, exact for cutoffs at most 8 voxels",
+  "distinct_before": 12764,
+  "distinct_after": 12451,
+  "graph_marks": {
+    "duplicate": 340,
+    "distinct": 53
+  },
+  "before_largest_grid_mm2": 3843.9986600210013,
+  "after_largest_grid_mm2": 650.998287839434,
+  "transform": {
+    "heldout_pairs": 23693,
+    "median_cells": 0.11466629059995678,
+    "p90_cells": 0.2505735853694763,
+    "singular_values": [
+      1.0000027691410192,
+      0.9973290813322055
+    ],
+    "matrix": [
+      [
+        0.9999999317806635,
+        -0.00017485232918945448
+      ],
+      [
+        8.6550257973039e-07,
+        0.9973319109630603
+      ],
+      [
+        -2.7657937869172757e-06,
+        0.22109893525730004
+      ]
+    ],
+    "passed": true
+  },
+  "union": {
+    "status": "geometry-only candidate, requires CT winding verification",
+    "anchor_largest_mm2": 3832.3223865546042,
+    "uncorrected_union_largest_mm2": 3836.742426983524,
+    "candidate_largest_mm2": 3835.4164148548484
+  }
+}
