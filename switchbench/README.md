@@ -50,4 +50,6 @@ bash run.sh ct
 bash run.sh score
 ```
 
+The tuned-peak-selection result (`ct-pp`) reuses the same CT + geometry model and scores; only the peak-selection step changes. `detector.alarms(..., sigma=0.8, footprint=3)` replaces the default `sigma=1.15, footprint=5`, and the frozen threshold `0.72` is selected on out-of-fold v0 scores. The saved `ct-pp_alarms.json` and its `summary.json` row are re-scored by `bash run.sh score` and verified exactly by `check.py`. `python diagnose.py` reproduces the per-event failure split.
+
 These are benchmark models for 20-voxel grids. They have no ink output. The [mesh editor](../GUIDE.md) is a separate manual workflow. The effect of these warnings on actual editing time and recovered text remains unmeasured.

@@ -46,9 +46,9 @@ Labels come from the SwitchBench-natural v0 corpus: confirmed transitions are po
 
 The tuned-peak selection is the clearest win: +7 hits and +4 gradual switches for a moderate false-alarm increase that remains well under the 0.36 calibration budget. All seven newly recovered events are added with zero lost: on the 85 truly held-out "new" patches the tuned detector scores 30 hits (8 gradual) versus 27 (7 gradual) for the frozen detector, so the gain is not confined to the development-shared patches. The gradient-boosted variant trades abrupt for gradual recall and spends more false alarms; it is a complementary detector, not a uniform win. Neither of our detectors approaches the two community baselines, and neither has been shown to change a reviewer's output.
 
-![A gradual winding switch the tuned detector recovers](figures/tuned-peaks-before-after.png)
+![Four gradual winding switches recovered only by tuned peak selection](figures/tuned-peaks-montage.png)
 
-The figure shows one of the four newly recovered gradual switches: the frozen detector places no alarm within the match radius (left), while the tuned peak selection does (right). Yellow marks the labeled switch and rose marks the alarm.
+Each panel shows one of the four newly recovered gradual switches: yellow marks the labeled switch and rose marks the tuned detector's alarm, which the frozen detector did not place within the match radius.
 
 ## 4. Where the detector fails: a per-event diagnostic
 
@@ -65,6 +65,7 @@ Of the 247 missed events, **31** have a local score at or above the frozen 0.7 c
 
 - The CT phase cue roughly doubles recall over geometry alone while *lowering* false alarms (0.158 vs 0.408), which is the strongest single finding. Tuned peak selection (σ 0.8, footprint 3) adds a further 7 hits for 0.225 FA, still under the 0.36 budget. The residual gap to OneSheet and sheet-guard shows the current features miss most gradual switches.
 - All thresholds are selected on development data; the v1 corpus is held out, but it is a single scroll (PHercParis4), and the v1 labels overlap v0 in construction. Results describe this corpus, not cross-scroll generalization.
+- We tried and rejected several alternatives: richer hand-crafted CT features (raw density, peak interpolation, shape moments, spatial gradients) and longer-range cross-profile alignment (radii 9 and 12) both cost recall, and a small multi-layer perceptron on the same features was severely under-confident (≈3 hits), consistent with tree ensembles being the stronger fit for this small, imbalanced tabular task.
 - The detector emits alarms, not cuts. A warning alone leaves the editing work undone. We keep the reviewer-guided workflow as the primary tool and present this as its automatic pre-screener.
 - No new text is read, and no claim about legibility is made.
 
