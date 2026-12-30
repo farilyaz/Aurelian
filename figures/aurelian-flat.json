@@ -1,0 +1,25 @@
+{
+  "voxels_per_pixel": 0.4993665570065643,
+  "contrast": [
+    28.0,
+    165.0
+  ],
+  "Uniform": {
+    "edge_median": 0.0032546381349067843,
+    "edge_p90": 0.011553959993252283,
+    "diagonal_p90": 0.020358284153850704,
+    "face_area_p90": 0.01669871453052213,
+    "flips": 0,
+    "triangles": 32258,
+    "conflicting_pixels": 0
+  },
+  "Intrinsic lengths": {
+    "edge_median": 0.001365921765007272,
+    "edge_p90": 0.004739140966772104,
+    "diagonal_p90": 0.0204963081796504,
+    "face_area_p90": 0.006692508492618132,
+    "flips": 0,
+    "triangles": 32258,
+    "conflicting_pixels": 0
+  }
+}

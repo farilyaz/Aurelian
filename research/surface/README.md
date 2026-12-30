@@ -19,6 +19,12 @@ Values are crop-balanced average precision. Ordered depth beat reversal on all t
 
 The figure shows the saved crop with the most annotated ink pixels in each winding. Selection used label occupancy, without consulting prediction scores. [Displayed crop coordinates](label-examples.json)
 
+### Independent Paris4 check
+
+The already-fitted weights were then evaluated on five tiles each from Paris4 w00 and w01, an unseen scroll for this surface model. Ordered depth scored 0.109 and 0.114 crop-balanced AP. Raw center intensity scored 0.148 and 0.160. Reversed depth also beat ordered depth in both windings. This follow-up narrows the earlier depth gains to particular regions. [Frozen weight hash, coordinates and complete metrics](paris4-external.json)
+
+![Same-model depth reversal on both independent Paris4 windings](paris4-external.png)
+
 [Trained models](models.joblib) · [Weights checksum](models.sha256) · [Deterministic weight export](export_weights.py)
 
 ```sh

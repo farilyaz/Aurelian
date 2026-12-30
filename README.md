@@ -20,6 +20,10 @@ The sparse UV fit uses measured mesh-edge lengths. Compared with a uniform chart
 
 ![Uniform and fitted UV distortion across four scrolls](figures/flattening.png)
 
+![PHerc0139 fibers rendered through uniform and fitted UV charts at matching contrast](figures/aurelian-flat.png)
+
+This separate PHerc0139 w041 texture control uses the same CT intensity and pixel scale in both charts. Edge and area error fell. The 90th-percentile diagonal error changed from 2.04% to 2.05%. [Crop coordinates](figures/aurelian-flat-source.json) · [Texture warp measurements](figures/aurelian-flat.json)
+
 ## Where the sheet detector works and fails
 
 | Evidence | Result |
@@ -38,7 +42,7 @@ The panels show the first eligible hit and miss away from development geometry. 
 
 The 143,073-parameter raw 3D InkNet uses only each 96³ raw CT crop for prediction. After 8,544 GPU updates, it reached **0.190 crop-balanced AP** on PHerc1667 versus **0.230** for texture ExtraTrees. [Raw 3D model, checkpoint and frozen results](research/ink3d/README.md)
 
-The separate surface-conditioned model improved crop-balanced AP over center-plane texture on PHerc0814 and PHerc1667 w031. On w031 it reached **0.080**, versus **0.031** for texture and **0.030** with depth reversed. This small transfer test still produced weak ink maps. [Surface model, controls and results](research/surface/README.md)
+The separate surface-conditioned model improved crop-balanced AP over center-plane texture on PHerc0814 and PHerc1667 w031. On w031 it reached **0.080**, versus **0.031** for texture and **0.030** with depth reversed. Frozen follow-up tests on Paris4 w00 and w01 both favored raw center intensity. [Surface model, controls and results](research/surface/README.md)
 
 ![Matched CT, center texture, ordered depth, reversed depth and reviewed masks](research/surface/label-examples.png)
 

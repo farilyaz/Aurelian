@@ -1,0 +1,10 @@
+{
+  "segment": "w041",
+  "split": "validation",
+  "y": 2048,
+  "x": 2176,
+  "resolution_um": 9.362,
+  "raw_sha256": "956927f18e3b9d6adf613449fba2c8f2377265dbf6e6952df4749fe94e5a694c",
+  "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/0/",
+  "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/native9-scrollprizeorg-21slices/w041/w041_supervision_mask.zarr/0/.zarray"
+}

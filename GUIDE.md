@@ -37,6 +37,8 @@ python tools/flatten.py uv-output tools/stress/0306B_f0.npz
 
 The tool fits a local UV chart on the largest connected valid patch and writes both charts as NPZ in voxel units. The PNG visualizes incident edge distortion on a shared 0–25% color scale. Check face flips, diagonal distortion, and triangle areas before rendering. The fitted UV preserves the input vertices and does not certify a global embedding or the winding assignment.
 
+To render both charts with real fibers, supply a registered NPZ with `X` in ZYX order and `gray` aligned to the same vertex grid. For the saved PHerc0139 figure, run the surface experiment on remote Linux, then convert its `w041-002.npz` tile using `research/surface/make_uv_input.py` with `PYTHONPATH=research/ink3d`. Run `python tools/warp_texture.py registered.npz side-by-side.png` to compare the same texture and scale. The rasterizer masks conflicting pixels where mapped triangles disagree.
+
 ## Trace a new patch
 
 ```sh
