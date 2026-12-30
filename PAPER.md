@@ -44,7 +44,11 @@ Labels come from the SwitchBench-natural v0 corpus: confirmed transitions are po
 | sheet-guard CT + geometry | 65 | 22 | 43 | 0.384 |
 | OneSheet | 76 | 17 | 59 | 0.353 |
 
-The tuned-peak selection is the clearest win: +7 hits and +4 gradual switches for a moderate false-alarm increase that remains well under the 0.36 calibration budget. The gradient-boosted variant trades abrupt for gradual recall and spends more false alarms; it is a complementary detector, not a uniform win. Neither of our detectors approaches the two community baselines, and neither has been shown to change a reviewer's output.
+The tuned-peak selection is the clearest win: +7 hits and +4 gradual switches for a moderate false-alarm increase that remains well under the 0.36 calibration budget. All seven newly recovered events are added with zero lost: on the 85 truly held-out "new" patches the tuned detector scores 30 hits (8 gradual) versus 27 (7 gradual) for the frozen detector, so the gain is not confined to the development-shared patches. The gradient-boosted variant trades abrupt for gradual recall and spends more false alarms; it is a complementary detector, not a uniform win. Neither of our detectors approaches the two community baselines, and neither has been shown to change a reviewer's output.
+
+![A gradual winding switch the tuned detector recovers](figures/tuned-peaks-before-after.png)
+
+The figure shows one of the four newly recovered gradual switches: the frozen detector places no alarm within the match radius (left), while the tuned peak selection does (right). Yellow marks the labeled switch and rose marks the alarm.
 
 ## 4. Where the detector fails: a per-event diagnostic
 
