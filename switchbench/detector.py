@@ -9,8 +9,10 @@ def mag(x):
     return np.linalg.norm(x, axis=-1)
 
 
-def unit(v):
-    return v / np.maximum(mag(v)[..., None], 1e-9)
+def unit(v, m=None):
+    if m is None:
+        m = mag(v)
+    return v / np.maximum(m[..., None], 1e-9)
 
 
 def features(x):
@@ -46,15 +48,16 @@ def features(x):
             left, right = at(-a, -b), at(a, b)
             f, g = left - at(-2 * a, -2 * b), at(2 * a, 2 * b) - right
             dl, dr = x - left, right - x
-            bend = mag(unit(dl) - unit(dr))
+            mdl, mdr, mf, mg = mag(dl), mag(dr), mag(f), mag(g)
+            bend = mag(unit(dl, mdl) - unit(dr, mdr))
             offset = (right - left) - (f + g)
-            tilt = mag(unit(f) - unit(g))
+            tilt = mag(unit(f, mf) - unit(g, mg))
             delta = abs((offset * n).sum(-1))
             vals.append(
                 [
                     bend,
-                    abs(mag(dl) - mag(dr)),
-                    abs((mag(dl) + mag(dr)) / (40 * r) - 1),
+                    abs(mdl - mdr),
+                    abs((mdl + mdr) / (40 * r) - 1),
                     delta,
                     delta / (1 + 5 * tilt),
                     tilt,
