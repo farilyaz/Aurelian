@@ -2,7 +2,7 @@ import unittest, tempfile, sys, subprocess
 from pathlib import Path
 import numpy as np
 import tifffile
-from papyrusdrift import keep
+from aurelian import keep
 from assisted import propagate
 from benchmark import compare
 
@@ -104,7 +104,7 @@ class TestMesh(unittest.TestCase):
             subprocess.run(
                 [
                     sys.executable,
-                    "papyrusdrift.py",
+                    "aurelian.py",
                     "stress/0306B_f0.npz",
                     out,
                     "--marks",
@@ -128,7 +128,7 @@ class TestMesh(unittest.TestCase):
             np.savez(p / "x.npz", X=self.x)
             for src, dst in [("x.npz", "a"), ("a", "b")]:
                 subprocess.run(
-                    [sys.executable, "papyrusdrift.py", p / src, p / dst], check=True
+                    [sys.executable, "aurelian.py", p / src, p / dst], check=True
                 )
             for i, axis in enumerate("zyx"):
                 np.testing.assert_array_equal(

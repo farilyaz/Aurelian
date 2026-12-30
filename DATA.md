@@ -1,12 +1,12 @@
 # Data sources and permissions
 
-The original software in this project is available under the [MIT license](LICENSE). Scan-derived data, images, meshes, reference samples, tables and embedded CT frames are distributed separately under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This distinction also applies inside the PDF and offline viewers. Check the source terms before reuse. No endorsement by the organizers is implied.
+The original software in this project is available under the [MIT license](LICENSE). Scan-derived data, images, meshes, reference samples, tables and saved CT frames are distributed separately under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This distinction also applies inside the report and Python-generated figures. Check the source terms before reuse. No endorsement by the organizers is implied.
 
 ## Attribution
 
 Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri*. Vesuvius Challenge. [Dataset and citation guide](https://scrollprize.org/data#how-to-cite)
 
-We used publicly released scans, segment grids and M7 surface predictions from the Vesuvius Challenge. We cropped CT sections, adjusted display contrast, projected mesh edges, computed flattened means, sampled meshes, extended grids, generated simulated votes and calculated reference offsets. These are research derivatives. No original scan volumes, ink models or model weights are distributed here.
+We used publicly released scans, segment grids and M7 surface predictions from the Vesuvius Challenge. We cropped CT sections, adjusted display contrast, projected mesh edges, computed flattened means, sampled meshes, extended grids, generated simulated votes and calculated reference offsets. These are research derivatives. No complete original scan volumes are included. The experimental InkNet weights are included in this owner-review draft. Review the source data terms before choosing a release license for weights and derived assets.
 
 | Source | Volume ID | Released examples |
 |---|---|---|
@@ -19,7 +19,7 @@ We used publicly released scans, segment grids and M7 surface predictions from t
 
 [Start list](tools/benchmark/starts.json) records source labels, row and column origins, scroll IDs and volumes. Add 31 to the row and 36 to the column to locate each seed in its reference grid. [Window list](tools/ph139/windows.json) gives the original PHerc0139 crop identifiers and locations. Window index 7 is w051. The seven PHerc0814 input archives hold the reference and exact seed indices under ref, y and w. See [the guide](GUIDE.md) for coordinate conventions.
 
-Python, NumPy, SciPy, Pillow, tifffile, Node and the optional native VCD decoder are external dependencies under their respective licenses. No native binaries are bundled. Claude and Codex assisted with implementation, testing and documentation.
+Python, NumPy, SciPy, Pillow, tifffile and the optional native VCD decoder are external dependencies under their respective licenses. No native binaries are bundled. Claude and Codex assisted with implementation, testing and documentation.
 
 ## SwitchBench replay
 

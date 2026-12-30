@@ -1,0 +1,73 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/",
+  "spacing_mm": 0.009362,
+  "contrast": [
+    28.0,
+    165.0
+  ],
+  "slices": [
+    {
+      "z": 3931,
+      "origin_yx": [
+        2288,
+        2448
+      ],
+      "shape_yx": [
+        384,
+        384
+      ],
+      "raw_sha256": "010eece62a829e2b76378b48d0310079ae46d36f694b199e6ac795fefcac5cac",
+      "segments_before": [
+        63,
+        63
+      ],
+      "segments_after": [
+        63,
+        0
+      ]
+    },
+    {
+      "z": 5544,
+      "origin_yx": [
+        2448,
+        3728
+      ],
+      "shape_yx": [
+        384,
+        384
+      ],
+      "raw_sha256": "552c3214ce9fc8edf4058c3be0219a3563579a4752ac944bc83ee3c5f3d2979a",
+      "segments_before": [
+        53,
+        54
+      ],
+      "segments_after": [
+        53,
+        0
+      ]
+    },
+    {
+      "z": 6975,
+      "origin_yx": [
+        2288,
+        2608
+      ],
+      "shape_yx": [
+        384,
+        384
+      ],
+      "raw_sha256": "c7f752243850116fa2d4af053a819a8e99194e6201bf1ff2acc44a61c9900916",
+      "segments_before": [
+        64,
+        64
+      ],
+      "segments_after": [
+        64,
+        0
+      ]
+    }
+  ],
+  "selection": "25th, 50th and 75th percentiles of rejected-node z. Center on the most occupied 160-voxel XY bin within 18 slices.",
+  "mask_retained_nodes": 17843,
+  "source_bytes": 100663535
+}

@@ -1,4 +1,4 @@
-"""PapyrusDrift. Surface geometry only, 20-voxel tifxyz patches, XYZ order."""
+"""Aurelian. Surface geometry only, 20-voxel tifxyz patches, XYZ order."""
 
 import numpy as np
 from scipy.ndimage import gaussian_filter, maximum_filter

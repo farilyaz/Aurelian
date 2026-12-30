@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import numpy as np
-from papyrusdrift import keep
+from aurelian import keep
 
 HERE = Path(__file__).resolve().parent
 

@@ -1,59 +1,58 @@
-# PapyrusDrift
+# Aurelian
 
-**Inspect and repair suspected sheet jumps in virtual papyrus meshes.** A surface tracer can stay on papyrus while drifting onto the next winding. PapyrusDrift lets a reviewer inspect neighboring CT slices, mark which branch to follow and preview a proposed cut before exporting a revised tifxyz mesh.
+**Repair a winding, flatten a patch, and measure what the ink detector recovers.** Aurelian is a Python research toolkit for the Vesuvius Challenge. It carries scan coordinates from axial inspection through corrected tifxyz export and local UV fitting. Its ink experiments measure transfer across scrolls.
 
-[Illustrated report](PapyrusDrift.pdf) · [Usage and reproduction](GUIDE.md) · [Results and failure cases](RESULTS.md) · [Data credits](DATA.md)
+Named in honor of the Roman emperor Aurelian, whose coinage bears the title *Restitutor Orbis*, “Restorer of the World.” The name reflects our aim of recovering a durable record from the carbonized Herculaneum scrolls. [Aurelian coin in the University of Birmingham collection](https://mimsy.bham.ac.uk/detail.php?f=culture&record=572&s=&t=objects&type=browse)
 
-**New · [Replay 213 sheet switches in 3D](https://github.com/farilyaz/PapyrusDrift/raw/refs/heads/main/switchbench/explorer.html)** · Save the HTML and open it locally. The CT detector caught 47 of 213 switches, including 10 of 122 gradual ones. [Compare methods, inspect misses and reproduce the scores](switchbench/). The PDF covers the earlier editing and tracing study.
+[Run the tools](GUIDE.md) · [Research and limitations](RESEARCH.md) · [Reading protocol](READING.md) · [Source data and credits](DATA.md)
 
-![PHerc0306B flattened fibers before and after a simulated mask](figures/fibers.png)
+## PHerc0139 winding correction
 
-*PHerc0306B, trace f0. Identical CT contrast and coordinates. The illustrated 0.10 mask omits 2,217 of 13,866 cells. The more conservative 0.25 example below omits 1,676.*
+The proposed w046 cut removed **97.0% of coincident nodes** and preserved **97.5% of nodes farther than eight voxels** from w045. The largest projected union stayed near 38.36 cm². The marks were simulated from geometric distance. The physical join and any change in readable area require independent review. [Case, mesh hashes and reproduction](cases/pherc0139-w045-w046/README.md)
 
-## Adjacent winding case
+![Matched original and revised mesh intersections on three raw CT slices](cases/pherc0139-w045-w046/adjacent-axial-ct.png)
 
-The PHerc0139 w045/w046 test reduced coincident coverage on retained w046 from 84.7% to 14.9%. The proposed mask did not enlarge the geometric join. See the [matched flattened CT before and after, with measurements](cases/pherc0139-w045-w046/).
+![Published central-depth CT with and without proposed w046 exclusions](cases/pherc0139-w045-w046/flattened-before-after.png)
 
-## Try it without installing anything
+## Local flattening across four scrolls
 
-[Download the repository](https://github.com/farilyaz/PapyrusDrift/archive/refs/heads/main.zip), extract it and open **tools/review.html** locally. The page contains five proposed cuts with nine XY sections each. Move through the slices, toggle the mesh, choose **Same sheet**, **Different sheet** or **Undecided**, and save your CSV. No server is needed. The first example starts with simulated votes. Open **tools/new_review.html** for five unlabeled locations on a different mesh.
+The sparse UV fit uses measured mesh-edge lengths. Compared with a uniform chart on the same four real patches, the 90th-percentile edge stretch fell from **17.7–30.2%** to **5.3–8.5%**. The held-out diagonal metric and 90th-percentile face area error also improved on every patch. There were zero flipped faces on 53,109 comparable triangles. [Exact measurements](figures/flattening.json) · [Python implementation](tools/flatten.py)
 
-## Preview a cut
+![Uniform and fitted UV distortion across four scrolls](figures/flattening.png)
 
-Run from the repository root with Python 3.12. On Windows use the virtual environment’s Scripts directory for activation.
+## Where the sheet detector works and fails
+
+| Evidence | Result |
+| --- | --- |
+| Review simulation | 16,959 of 17,217 near cells retained and 2,002 of 6,096 far cells excluded on PHerc0139. One window retained only 41.4% of near cells. |
+| Patch restart | Three of four historical stalls grew beyond 50 cells with a supported patch. A patch could also weaken a previously successful trace. |
+| SwitchBench-natural v1 | Our CT plus geometry detector found 47 of 213 switches and 10 of 122 gradual switches, at 0.158 false alarms per 100 mm. OneSheet found 76 and sheet-guard CT found 65 at their respective operating points. |
+
+| Gradual hit | Gradual miss |
+| --- | --- |
+| ![Saved gradual transition with an alarm near the reference](figures/gradual-hit.png) | ![Saved gradual transition without an alarm in tolerance](figures/gradual-miss.png) |
+
+The panels show the first eligible hit and miss away from development geometry. Yellow marks the reference, and rose marks alarms. The Python replay includes all 213 counted events. [Complete benchmark, splits and baselines](switchbench/README.md)
+
+## Ink and reading
+
+The 143,073-parameter raw 3D InkNet uses only each 96³ raw CT crop for prediction. After 8,544 GPU updates, it reached **0.190 crop-balanced AP** on PHerc1667 versus **0.230** for texture ExtraTrees. [Raw 3D model, checkpoint and frozen results](research/ink3d/README.md)
+
+The separate surface-conditioned model improved crop-balanced AP over center-plane texture on PHerc0814 and PHerc1667 w031. On w031 it reached **0.080**, versus **0.031** for texture and **0.030** with depth reversed. This small transfer test still produced weak ink maps. [Surface model, controls and results](research/surface/README.md)
+
+![Matched CT, center texture, ordered depth, reversed depth and reviewed masks](research/surface/label-examples.png)
+
+The reading ledger records image bounds, human-supported signs, uncertain readings and editorial alternatives. [Papyrology and transcription workflow](READING.md)
+
+## Run the offline checks
 
 ```sh
-python3 -m venv .venv
+python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r tools/requirements.txt
-cd tools
-python papyrusdrift.py stress/0306B_f0.npz preview --marks example_marks.csv --threshold .25 --preview
+python tools/verify.py
+python switchbench/replay.py --kind gradual --outcome miss --out gradual.png
+python tools/viewer.py tools/stress/0306B_f0.npz tools/example_stack render 0 review.png --votes tools/example_marks.csv
 ```
 
-Open **preview/review.png**. Orange shows proposed exclusions. Check the five regions against the CT before exporting. To try your decisions, replace example_marks.csv with the file downloaded from review.html and use a fresh output directory.
-
-```sh
-python papyrusdrift.py stress/0306B_f0.npz revised --marks example_marks.csv --threshold .25
-```
-
-The example keeps 12,190 vertices. The tool preserves the input and writes a new mesh with holes. It never fills in missing papyrus. See [the guide](GUIDE.md) for your own mesh, a blank review, optional tracing and exact output fields.
-
-## What changed in the tests?
-
-| Study | Finding | Main limitation |
-|---|---|---|
-| 12 PHerc0139 windows | 98.50% of near cells retained and 32.84% of far cells removed at 0.25 | Votes were simulated. One window retained only 41.4% of near cells. |
-| Seven PHerc0814 seed pairs | Far cells fell from 4,467 to 2,525 when starting from the selected vertex | Four less displaced sites added 357 far cells. |
-| Four historical stalls | Three grew past 50 cells after patch initialization | The patch supplies additional known geometry. Growth can still switch sheets. |
-
-Near and far describe agreement with a reference surface, below 3 and above 8 voxels respectively. Real human accuracy, time savings and better reading remain unverified. These experiments compare against our own tracer.
-
-![XY intersections before and after review with reference distance maps](figures/comparison.png)
-
-*Selected error-centered XY crops. Mesh intersections are shown before and after masking. The full maps show near cells in teal, far cells in red and unscored cells in gray.*
-
-## Verify the release
-
-From the repository root with the virtual environment active, run `python tools/verify.py`. The suite uses only saved data and rewrites the derived result tables. Optional Node checks exercise both viewer exports. No GPU, scan download or native decoder is required for these tests.
-
-December 2026 Vesuvius Challenge Progress Prizes · Virtual unwrapping · [MIT code](LICENSE) · [Scan-derived content and attribution](DATA.md)
+[Inspection and tifxyz export](GUIDE.md) · [Earlier illustrated mesh study](PapyrusDrift.pdf)

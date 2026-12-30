@@ -1,0 +1,82 @@
+[
+  {
+    "input": "tools/stress/0306B_f0.npz",
+    "edges": 26504,
+    "uniform": {
+      "edge_median": 0.12401801877294177,
+      "edge_p90": 0.30241531737816446,
+      "diagonal_p90": 0.24855779942772327,
+      "face_area_p90": 0.23440179620824148,
+      "flips": 0,
+      "triangles": 25875
+    },
+    "fit": {
+      "edge_median": 0.02813756407316914,
+      "edge_p90": 0.08467251234840313,
+      "diagonal_p90": 0.1758745524580831,
+      "face_area_p90": 0.1839528173557638,
+      "flips": 0,
+      "triangles": 25875
+    }
+  },
+  {
+    "input": "tools/benchmark/PHerc0211_1.npz",
+    "edges": 11334,
+    "uniform": {
+      "edge_median": 0.04034756974837861,
+      "edge_p90": 0.19946097667555218,
+      "diagonal_p90": 0.14716802700237896,
+      "face_area_p90": 0.18993742543485714,
+      "flips": 0,
+      "triangles": 11171
+    },
+    "fit": {
+      "edge_median": 0.023762165370750654,
+      "edge_p90": 0.06758238509102524,
+      "diagonal_p90": 0.11520082645568852,
+      "face_area_p90": 0.10811722624713971,
+      "flips": 0,
+      "triangles": 11171
+    }
+  },
+  {
+    "input": "tools/benchmark/PHerc0841_3.npz",
+    "edges": 7583,
+    "uniform": {
+      "edge_median": 0.06483133968199362,
+      "edge_p90": 0.1774155011037383,
+      "diagonal_p90": 0.13448082783248116,
+      "face_area_p90": 0.1765696358450606,
+      "flips": 0,
+      "triangles": 7305
+    },
+    "fit": {
+      "edge_median": 0.021143849237696966,
+      "edge_p90": 0.05286709446685454,
+      "diagonal_p90": 0.10933344412664092,
+      "face_area_p90": 0.11200536586137197,
+      "flips": 0,
+      "triangles": 7305
+    }
+  },
+  {
+    "input": "tools/benchmark/PHerc1447_5.npz",
+    "edges": 8954,
+    "uniform": {
+      "edge_median": 0.08285566324627125,
+      "edge_p90": 0.3016525273619498,
+      "diagonal_p90": 0.3259359591092721,
+      "face_area_p90": 0.258627748154278,
+      "flips": 0,
+      "triangles": 8758
+    },
+    "fit": {
+      "edge_median": 0.02737820189697726,
+      "edge_p90": 0.07688977875299191,
+      "diagonal_p90": 0.3142601821956043,
+      "face_area_p90": 0.21701550799644678,
+      "flips": 0,
+      "triangles": 8758
+    }
+  }
+]

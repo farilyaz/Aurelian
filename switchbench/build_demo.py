@@ -1,6 +1,6 @@
 """Post-score visualizer. Labels enter only after predictions have been saved."""
 
-import json, sys
+import gzip, json, sys
 from pathlib import Path
 import numpy as np
 from scipy.ndimage import gaussian_filter
@@ -89,10 +89,8 @@ def build(mode):
         threshold=json.load(open("frozen.json"))[mode],
         metrics=json.load(open("summary.json"))[mode],
     )
-    raw = Path("demo.template.html").read_text()
-    Path("explorer.html").write_text(
-        raw.replace("/*DATA*/", json.dumps(obj, allow_nan=False, separators=(",", ":")))
-    )
+    payload = json.dumps(obj, allow_nan=False, separators=(",", ":")).encode()
+    Path("events.json.gz").write_bytes(gzip.compress(payload, mtime=0))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Can a tracer notice when it moves to the next sheet?
 
-[Download the interactive replay](https://github.com/farilyaz/PapyrusDrift/raw/refs/heads/main/switchbench/explorer.html) and open the saved HTML locally. Drag a surface to look along the fold. Switch from gradual hits to misses, then filter to patches away from training geometry. The reference markers explain the score. A real tracer would see only the warnings. All 213 counted events are included. This event-centered view cannot show the overall false-alarm rate.
+Run `python switchbench/replay.py --kind gradual --outcome miss --new` from the repository root to list spatially separated misses. Add `--index 0 --out event.png` to inspect one event. Set `--yaw` and `--pitch` to change the view. The replay contains all 213 counted events. Its event-centered views show nearby alarms and reference geometry. Use the full scored paths for false-alarm rates.
 
 ## Results on PHercParis4
 
@@ -9,8 +9,8 @@ We rescored XYZ alarms using the [December 22 SwitchBench-natural v1 kit and sav
 | Detector | All / 213 | Gradual / 122 | Abrupt / 89 | False alarms / 100 mm ↓ |
 |---|---:|---:|---:|---:|
 | Single-scale bend | 21 | 3 | 17 | 0.4874 |
-| PapyrusDrift geometry | 43 | 9 | 34 | 0.4082 |
-| **PapyrusDrift CT + geometry** | **47** | **10** | **37** | **0.1584** |
+| Aurelian geometry | 43 | 9 | 34 | 0.4082 |
+| **Aurelian CT + geometry** | **47** | **10** | **37** | **0.1584** |
 | sheet-guard geometry | 47 | 11 | 36 | 0.4874 |
 | sheet-guard CT + geometry | 65 | 22 | 43 | 0.3838 |
 | OneSheet | 76 | 17 | 59 | 0.3534 |

@@ -5,9 +5,9 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import simpleSplit
 from PIL import Image
 
-C = Canvas("PapyrusDrift.pdf", pagesize=(612, 792), invariant=1)
+C = Canvas("Aurelian.pdf", pagesize=(612, 792), invariant=1)
 C.setTitle("Keeping a virtual trace on the intended papyrus sheet")
-C.setAuthor("PapyrusDrift contributors")
+C.setAuthor("Aurelian contributors")
 ink = "#16333B"
 teal = "#096D68"
 rust = "#A03920"
@@ -42,7 +42,7 @@ def start(n, tag, title):
     text(
         44,
         770,
-        "PROGRESS PRIZES     /     VIRTUAL UNWRAPPING                                      PAPYRUSDRIFT   /   OPEN SOURCE",
+        "PROGRESS PRIZES     /     VIRTUAL UNWRAPPING                                      AURELIAN   /   OPEN SOURCE",
         8,
         gray,
     )
@@ -114,7 +114,7 @@ para(
 )
 para(
     720,
-    "Open tools/review.html locally to inspect adjacent slices and export decisions.",
+    "Use tools/viewer.py to render adjacent CT slices and export decisions as CSV.",
     size=10,
     color=teal,
 )
@@ -209,7 +209,7 @@ start(6, "06    /    REPRODUCTION", "Run the workflow on the saved meshes")
 heading(128, "1    Inspect the CT")
 para(
     157,
-    "Extract the repository and open tools/review.html locally. Follow the mesh through nine neighboring XY sections at each proposed cut. Save the decisions as CSV. The example starts with simulated votes. Open tools/new_review.html for a blank grid on a different mesh.",
+    "Run tools/viewer.py to inspect nine neighboring XY sections per cut. Record the decisions as CSV. The example starts with simulated votes. The guide gives the blank review command.",
 )
 heading(258, "2    Preview and export")
 para(
