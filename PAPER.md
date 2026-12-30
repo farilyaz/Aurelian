@@ -76,6 +76,7 @@ python3.12 -m venv env && . env/bin/activate
 python -m pip install -r tools/requirements.txt
 python tools/verify.py
 python switchbench/check.py
+python switchbench/predict.py MESH_DIR --model switchbench/model_geo.joblib --out alarms.json
 ```
 
 The `switchbench/check.py` path re-scores the saved alarm sets against the upstream kit and must reproduce the frozen table exactly. Regenerating the CT features and refitting the models requires the public S3 volumes, the native `vc_delta3d` decoder, and the SwitchBench-natural corpus (see `switchbench/README.md`). Code is MIT; scan-derived material is CC BY-NC 4.0.

@@ -53,3 +53,15 @@ bash run.sh score
 The tuned-peak-selection result (`ct-pp`) reuses the same CT + geometry model and scores; only the peak-selection step changes. `detector.alarms(..., sigma=0.8, footprint=3)` replaces the default `sigma=1.15, footprint=5`, and the frozen threshold `0.72` is selected on out-of-fold v0 scores. The saved `ct-pp_alarms.json` and its `summary.json` row are re-scored by `bash run.sh score` and verified exactly by `check.py`. `python diagnose.py` reproduces the per-event failure split.
 
 These are benchmark models for 20-voxel grids. They have no ink output. The [mesh editor](../GUIDE.md) is a separate manual workflow. The effect of these warnings on actual editing time and recovered text remains unmeasured.
+
+## Turnkey detector
+
+Point the shipped detector at any tifxyz mesh (one vertex every 20 voxels) to get switch alarms as an xyz JSON. The geometry model needs only the mesh; the CT model needs the 17-tap profiles sampled along each vertex normal.
+
+```sh
+python switchbench/predict.py MESH_DIR --model switchbench/model_geo.joblib --out alarms.json
+python switchbench/predict.py MESH_DIR --model switchbench/model_ct.joblib --ct profiles.npz \
+    --sigma 0.8 --footprint 3 --out alarms.json
+```
+
+`switchbench/export_model.py` regenerates the two models from the v0 corpus. The weights are fitted on PHercParis4; cross-scroll generalization is untested, so treat the alarms as review candidates. Default cuts are the frozen thresholds (0.74 geometry, 0.7 CT).
