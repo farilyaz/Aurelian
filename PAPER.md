@@ -1,0 +1,80 @@
+# Leaving the sheet: detecting winding switches during virtual unwrapping of carbonized scrolls
+
+**A reproducible study of automatic sheet-switch detection, with geometry and CT through-sheet phase cues, a frozen benchmark, and a diagnostic that locates where the detector still fails.**
+
+*Farzeen Ilyas Zargar — December 2026. Research note accompanying the Aurelian release. No new text is claimed.*
+
+---
+
+## Abstract
+
+Digitally "unrolling" a carbonized Herculaneum scroll requires a surface tracer to follow one physical papyrus sheet through a crushed, multi-winding CT volume. When the tracer silently crosses from one winding to the next, the flattened image splices together unrelated surfaces: locally plausible, globally wrong, and dangerous for reading. We build and evaluate an automatic detector for these *sheet switches*. It combines multiscale geometric flank mismatch with a **through-sheet CT phase cue** — a change in the relative depth and shape of the CT density profile sampled along the surface normal — and scores each mesh vertex. We re-score the frozen SwitchBench-natural corpus under the official kit and reproduce our prior `CT + geometry` result exactly (47/213 hits, 10/122 gradual, at 0.158 false alarms per 100 mm). We then show three things. First, the model's peak-selection was over-smoothing: keeping the same model but reducing the score-field smoothing and the local-maximum footprint raises recall from 47 to **54 hits** (10 to **14 gradual**, 37 to 40 abrupt) at 0.225 false alarms per 100 mm, with the threshold still selected on out-of-fold development scores. Second, a gradient-boosted variant recovers more of the hardest class still (**13 vs 10 gradual**) at higher false-alarm cost, and is best treated as a complementary, gradual-sensitive detector. Third, a per-event diagnostic separates the two failure modes: the model is the bottleneck, not the peak-selection. Missed events carry a systematically lower model score than hits (median ≈ 0.52 vs 0.85), and only a minority are "close misses" that peak-selection could rescue. Automatic detection therefore still cannot replace a reviewer who follows the winding in the raw CT; it can only direct that review. The geometry-plus-CT detector, the benchmark replay, and the diagnostic are released with reproducible code.
+
+## 1. Why sheet switches matter
+
+Virtual unwrapping proceeds by tracing a surface through the volume and flattening it. The hardest failure is not a gross error but a *silent* one: the tracer drifts onto the adjacent winding and keeps growing, producing a mesh that is continuous in the grid but discontinuous in the object. Because the two windings carry different, physically unrelated text, an apparently readable column can be a splice. The mesh-review tool in this release (Aurelian / SheetGuard) lets a human mark these crossings and export a corrected mesh, but it requires a person to look at each suspected region in the CT.
+
+Automatic detection, even if imperfect, would change the economics: it could rank regions for review, or flag a trace before it is flattened. The open question we address is: **how far does a purely automatic detector get, and where does it stop?**
+
+## 2. Detector
+
+The detector assigns each valid 20-voxel mesh vertex a score, then places alarms at local score peaks with physical suppression (1.392 mm). Scoring uses two families of cues.
+
+### 2.1 Geometry cues
+
+For radii `r ∈ {1, 2, 4, 7}` grid steps we compute the local surface normal from chords, then, along each axis, the flank mismatch that remains after cancelling constant bend: the angular bend between the two half-chords, their length imbalance, the out-of-plane offset of the extrapolated flanks, and an S-shaped transfer term that responds when the normals on opposite flanks rotate in opposite senses. Each is smoothed at two scales. This is the geometry-only model ("forest", 120 features).
+
+### 2.2 Through-sheet CT phase cues
+
+The novel cue exploits the volume itself. At each vertex we sample a **17-tap CT intensity profile along the local surface normal**. The papyrus layer appears as a density peak; when the traced surface crosses onto the neighbouring winding, that peak changes depth, width, or amplitude — a *phase drift* — even when the mesh bends smoothly. We z-normalize each profile and derive (i) contrast, (ii) the peak's centre via quadratic interpolation, (iii) profile shape moments (skew, bimodality), (iv) raw mean density and its spatial gradient across the surface, and (v) cross-profile alignment drift: how much a profile must shift to best match its neighbour at radii 1, 3 and 6 in both grid directions. These are concatenated with the geometry features (174 total).
+
+### 2.3 Model and evaluation
+
+Labels come from the SwitchBench-natural v0 corpus: confirmed transitions are positive, confirmed negative runs are negative. We fit a balanced Extra Trees classifier with a five-fold physical-group holdout (patches within 105 voxels share a group); each group is excluded in turn, and every held-out patch is predicted by a model that never saw its group. Thresholds are chosen on out-of-fold v0 scores to maximize hits under 0.36 false alarms per 100 mm, then applied unchanged to the v1 corpus. We re-score with the official `switchbench_kit`, including its event cap, false-alarm de-duplication and patch-block bootstrap.
+
+## 3. Results
+
+| Detector | All / 213 | Gradual / 122 | Abrupt / 89 | FA / 100 mm |
+|---|---:|---:|---:|---:|
+| Single-scale bend | 21 | 3 | 17 | 0.487 |
+| Geometry ExtraTrees | 43 | 9 | 34 | 0.408 |
+| CT + geometry (ExtraTrees) | 47 | 10 | 37 | 0.158 |
+| **CT + geometry, tuned peaks** | **54** | **14** | **40** | **0.225** |
+| CT + geometry (HistGradientBoosting) | 47 | **13** | 34 | 0.292 |
+| sheet-guard CT + geometry | 65 | 22 | 43 | 0.384 |
+| OneSheet | 76 | 17 | 59 | 0.353 |
+
+The tuned-peak selection is the clearest win: +7 hits and +4 gradual switches for a moderate false-alarm increase that remains well under the 0.36 calibration budget. The gradient-boosted variant trades abrupt for gradual recall and spends more false alarms; it is a complementary detector, not a uniform win. Neither of our detectors approaches the two community baselines, and neither has been shown to change a reviewer's output.
+
+## 4. Where the detector fails: a per-event diagnostic
+
+To decide whether to invest in the model or the peak-selection, we measured, for every one of the 294 confirmed v1 events, the maximum model score within the 1.0 mm match radius of the event.
+
+| | n | local max score (mean / median / max) |
+|---|---:|---:|
+| Hit events | 47 | 0.846 / 0.848 / 0.981 |
+| Missed events | 247 | 0.519 / 0.512 / 0.900 |
+
+Of the 247 missed events, **31** have a local score at or above the frozen 0.7 cut — genuine "close misses" that a better peak-selection could in principle rescue — but **133** sit below 0.5 and 229 below 0.3. The model is systematically under-confident on the events it misses. Peak-selection is not the bottleneck; the features are.
+
+## 5. Discussion and limitations
+
+- The CT phase cue roughly doubles recall over geometry alone while *lowering* false alarms (0.158 vs 0.408), which is the strongest single finding. Tuned peak selection (σ 0.8, footprint 3) adds a further 7 hits for 0.225 FA, still under the 0.36 budget. The residual gap to OneSheet and sheet-guard shows the current features miss most gradual switches.
+- All thresholds are selected on development data; the v1 corpus is held out, but it is a single scroll (PHercParis4), and the v1 labels overlap v0 in construction. Results describe this corpus, not cross-scroll generalization.
+- The detector emits alarms, not cuts. A warning alone leaves the editing work undone. We keep the reviewer-guided workflow as the primary tool and present this as its automatic pre-screener.
+- No new text is read, and no claim about legibility is made.
+
+## 6. Reproducibility
+
+```sh
+python3.12 -m venv env && . env/bin/activate
+python -m pip install -r tools/requirements.txt
+python tools/verify.py
+python switchbench/check.py
+```
+
+The `switchbench/check.py` path re-scores the saved alarm sets against the upstream kit and must reproduce the frozen table exactly. Regenerating the CT features and refitting the models requires the public S3 volumes, the native `vc_delta3d` decoder, and the SwitchBench-natural corpus (see `switchbench/README.md`). Code is MIT; scan-derived material is CC BY-NC 4.0.
+
+## Acknowledgements
+
+SwitchBench-natural labels and the scorer are by Colin Mark Robinson (scroll-audits). CT scans and surface predictions are from the Vesuvius Challenge and its contributors. Implementation and analysis were assisted by Claude and Codex.

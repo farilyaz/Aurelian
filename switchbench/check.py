@@ -10,7 +10,7 @@ strata = load_strata(root / "switchbench_natural_v1_leaderboard/strata_sf.json")
 splits = json.loads(Path("folds.json").read_text())
 new = {p for p in splits if splits[p] == []}
 expected = json.loads(Path("summary.json").read_text())
-for name in ("baseline", "forest", "ct"):
+for name in ("baseline", "forest", "ct", "ct-pp"):
     if name not in expected:
         continue
     result = score(

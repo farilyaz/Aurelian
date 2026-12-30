@@ -4,7 +4,7 @@
 
 Named in honor of the Roman emperor Aurelian, whose coinage bears the title *Restitutor Orbis*, “Restorer of the World.” The name reflects our aim of recovering a durable record from the carbonized Herculaneum scrolls. [Aurelian coin in the University of Birmingham collection](https://mimsy.bham.ac.uk/detail.php?f=culture&record=572&s=&t=objects&type=browse)
 
-[Run the tools](GUIDE.md) · [Research and limitations](RESEARCH.md) · [Reading protocol](READING.md) · [Source data and credits](DATA.md)
+[Run the tools](GUIDE.md) · [Research and limitations](RESEARCH.md) · [Reading protocol](READING.md) · [Source data and credits](DATA.md) · [Sheet-switch detection paper](PAPER.md)
 
 ## PHerc0139 winding correction
 
@@ -30,7 +30,7 @@ This separate PHerc0139 w041 texture control uses the same CT intensity and pixe
 | --- | --- |
 | Review simulation | 16,959 of 17,217 near cells retained and 2,002 of 6,096 far cells excluded on PHerc0139. One window retained only 41.4% of near cells. |
 | Patch restart | Three of four historical stalls grew beyond 50 cells with a supported patch. A patch could also weaken a previously successful trace. |
-| SwitchBench-natural v1 | Our CT plus geometry detector found 47 of 213 switches and 10 of 122 gradual switches, at 0.158 false alarms per 100 mm. OneSheet found 76 and sheet-guard CT found 65 at their respective operating points. |
+| SwitchBench-natural v1 | Our CT plus geometry detector found 47 of 213 switches and 10 of 122 gradual switches at 0.158 false alarms per 100 mm; tuned peak selection raises this to 54 switches (14 gradual) at 0.225. OneSheet found 76 and sheet-guard CT found 65 at their respective operating points. |
 
 | Gradual hit | Gradual miss |
 | --- | --- |

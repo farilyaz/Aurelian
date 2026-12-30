@@ -73,16 +73,22 @@ def features(x):
     return np.array(fields, dtype="f4").T, baseline[valid]
 
 
-def alarms(x, values, cut, separation=145):
-    """Peak selection, followed by physical suppression (1.392 mm)."""
+def alarms(x, values, cut, separation=145, sigma=1.15, footprint=5):
+    """Peak selection, followed by physical suppression (1.392 mm).
+
+    `sigma` smooths the score field and `footprint` is the local-maximum
+    neighbourhood size. The tuned setting (sigma=0.8, footprint=3) preserves
+    sharper peaks and raises recall at a moderate false-alarm cost; the
+    defaults reproduce the frozen December results.
+    """
     valid = np.isfinite(x).all(-1)
     field = np.zeros(valid.shape)
     field[valid] = values
-    field = gaussian_filter(field, 1.15) / np.maximum(
-        gaussian_filter(valid.astype(float), 1.15), 0.05
+    field = gaussian_filter(field, sigma) / np.maximum(
+        gaussian_filter(valid.astype(float), sigma), 0.05
     )
     field[~valid] = -1
-    keep = valid & (field >= cut) & (field == maximum_filter(field, 5))
+    keep = valid & (field >= cut) & (field == maximum_filter(field, footprint))
     idx = np.argsort(-field[keep], kind="stable")
     picks = []
     for p in x[keep][idx]:

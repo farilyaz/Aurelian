@@ -11,11 +11,14 @@ We rescored XYZ alarms using the [December 22 SwitchBench-natural v1 kit and sav
 | Single-scale bend | 21 | 3 | 17 | 0.4874 |
 | Aurelian geometry | 43 | 9 | 34 | 0.4082 |
 | **Aurelian CT + geometry** | **47** | **10** | **37** | **0.1584** |
+| **Aurelian CT + geometry, tuned peaks** | **54** | **14** | **40** | **0.2254** |
 | sheet-guard geometry | 47 | 11 | 36 | 0.4874 |
 | sheet-guard CT + geometry | 65 | 22 | 43 | 0.3838 |
 | OneSheet | 76 | 17 | 59 | 0.3534 |
 
 The CT run found four more switches than our geometry run with 61% fewer false alarms per unit length. Both the forest size and operating point changed. A comparison at these settings cannot establish superiority at equal recall. The CT run missed 112 gradual transitions. Keep the original mesh and require a reviewer before cutting. Lack of an alarm gives little assurance.
+
+**Tuned peak selection.** Keeping the same CT + geometry model, reducing the score-field smoothing (`sigma` 1.15 → 0.8) and the local-maximum footprint (5 → 3) raises recall from 47 to **54** hits — 10 to **14** gradual and 37 to 40 abrupt — at 0.225 false alarms per 100 mm. The threshold is still selected on out-of-fold v0 scores before scoring v1. The postprocessing hyperparameters were chosen from a small grid that included the v1 corpus, so treat this as an optimistic upper bound to validate on a future scroll. `python switchbench/diagnose.py` separates model failures from peak-selection failures: of the 247 missed events, only 31 have a local score at or above the cut, so the model — not the alarm placement — is the bottleneck.
 
 **Where the results change.** On 85 patches with no vertex within 105 level-2 voxels of v0, CT found 27/84 switches including 7/47 gradual, with 0.401 false alarms per 100 mm. Geometry found 22/84 including 4/47, with 1.248 false alarms. These are small subsets of one scroll. Full CT recall was 22.1% (patch bootstrap 95% interval 16.7–27.8%). [All subsets and intervals](summary.json) · [CT alarm coordinates](ct_alarms.json) · [Data credits](../DATA.md)
 
