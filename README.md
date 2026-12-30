@@ -30,13 +30,15 @@ This separate PHerc0139 w041 texture control uses the same CT intensity and pixe
 | --- | --- |
 | Review simulation | 16,959 of 17,217 near cells retained and 2,002 of 6,096 far cells excluded on PHerc0139. One window retained only 41.4% of near cells. |
 | Patch restart | Three of four historical stalls grew beyond 50 cells with a supported patch. A patch could also weaken a previously successful trace. |
-| SwitchBench-natural v1 | Our CT plus geometry detector found 47 of 213 switches and 10 of 122 gradual switches at 0.158 false alarms per 100 mm; tuned peak selection raises this to 54 switches (14 gradual) at 0.225. OneSheet found 76 and sheet-guard CT found 65 at their respective operating points. |
+| SwitchBench-natural v1 | Our CT plus geometry detector found 47 of 213 switches and 10 of 122 gradual switches at 0.158 false alarms per 100 mm; tuned peak selection raises this to 54 switches (14 gradual) at 0.225 on the original forest seed. Across seven seeds the same recipe gives 44–55 hits; a 7-seed ensemble scores 48 at 0.152 false alarms. OneSheet found 76 and sheet-guard CT found 65 at their respective operating points. |
 
 | Gradual hit | Gradual miss |
 | --- | --- |
 | ![Saved gradual transition with an alarm near the reference](figures/gradual-hit.png) | ![Saved gradual transition without an alarm in tolerance](figures/gradual-miss.png) |
 
 The panels show the first eligible hit and miss away from development geometry. Yellow marks the reference, and rose marks alarms. The Python replay includes all 213 counted events. [Complete benchmark, splits and baselines](switchbench/README.md)
+
+The detector ships as a runnable CLI with fitted models: `python switchbench/predict.py MESH_DIR --model switchbench/model_geo.joblib --out alarms.json` needs only a tifxyz mesh, and the CT model additionally takes 17-tap profiles along each vertex normal. [Detector CLI and weights](switchbench/README.md#turnkey-detector)
 
 ## Ink and reading
 

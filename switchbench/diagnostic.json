@@ -1,0 +1,1772 @@
+{
+ "description": "Maximum CT+geometry model score within the 1.0 mm match radius of each confirmed SwitchBench-natural v1 event, and whether the frozen detector's alarms hit it.",
+ "tolerance_mm": 1.0,
+ "alarms": "ct_alarms.json",
+ "frozen_cut": 0.7,
+ "events": [
+  {
+   "event_index": 1,
+   "patch": "auto_grown_20260420141348215_region_000",
+   "hit": false,
+   "local_max_score": 0.64414
+  },
+  {
+   "event_index": 7,
+   "patch": "auto_grown_20260420144219549_region_001",
+   "hit": false,
+   "local_max_score": 0.838004
+  },
+  {
+   "event_index": 10,
+   "patch": "auto_grown_20260420144817585_region_000",
+   "hit": false,
+   "local_max_score": 0.243087
+  },
+  {
+   "event_index": 12,
+   "patch": "auto_grown_20260420145726015_region_001",
+   "hit": false,
+   "local_max_score": 0.481064
+  },
+  {
+   "event_index": 13,
+   "patch": "auto_grown_20260420150005291_region_003",
+   "hit": false,
+   "local_max_score": 0.569134
+  },
+  {
+   "event_index": 15,
+   "patch": "auto_grown_20260420150005291_region_003",
+   "hit": false,
+   "local_max_score": 0.7666
+  },
+  {
+   "event_index": 17,
+   "patch": "auto_grown_20260420150104979_region_000",
+   "hit": true,
+   "local_max_score": 0.830301
+  },
+  {
+   "event_index": 18,
+   "patch": "auto_grown_20260420150509376_region_001",
+   "hit": false,
+   "local_max_score": 0.548165
+  },
+  {
+   "event_index": 22,
+   "patch": "auto_grown_20260420151935591_region_003",
+   "hit": false,
+   "local_max_score": 0.654677
+  },
+  {
+   "event_index": 24,
+   "patch": "auto_grown_20260420154203919_region_002",
+   "hit": true,
+   "local_max_score": 0.79605
+  },
+  {
+   "event_index": 25,
+   "patch": "auto_grown_20260420154203919_region_002",
+   "hit": false,
+   "local_max_score": 0.586488
+  },
+  {
+   "event_index": 31,
+   "patch": "auto_grown_20260420171615170_region_000",
+   "hit": false,
+   "local_max_score": 0.620542
+  },
+  {
+   "event_index": 41,
+   "patch": "auto_grown_20260420213733248_region_001",
+   "hit": false,
+   "local_max_score": 0.330556
+  },
+  {
+   "event_index": 42,
+   "patch": "auto_grown_20260420214111717_region_000",
+   "hit": false,
+   "local_max_score": 0.666416
+  },
+  {
+   "event_index": 43,
+   "patch": "auto_grown_20260420215809610_region_000",
+   "hit": true,
+   "local_max_score": 0.844617
+  },
+  {
+   "event_index": 46,
+   "patch": "auto_grown_20260420215809610_region_000",
+   "hit": false,
+   "local_max_score": 0.543671
+  },
+  {
+   "event_index": 47,
+   "patch": "auto_grown_20260420222607275_region_001",
+   "hit": false,
+   "local_max_score": 0.727702
+  },
+  {
+   "event_index": 50,
+   "patch": "auto_grown_20260420230045160_region_003",
+   "hit": true,
+   "local_max_score": 0.808916
+  },
+  {
+   "event_index": 51,
+   "patch": "auto_grown_20260420230357173_region_003",
+   "hit": false,
+   "local_max_score": 0.681138
+  },
+  {
+   "event_index": 53,
+   "patch": "auto_grown_20260420234342556_region_001",
+   "hit": true,
+   "local_max_score": 0.826169
+  },
+  {
+   "event_index": 54,
+   "patch": "auto_grown_20260420234715759_region_004",
+   "hit": false,
+   "local_max_score": 0.506922
+  },
+  {
+   "event_index": 65,
+   "patch": "auto_grown_20260421011252525_region_001",
+   "hit": false,
+   "local_max_score": 0.660289
+  },
+  {
+   "event_index": 66,
+   "patch": "auto_grown_20260421011944328_region_003",
+   "hit": false,
+   "local_max_score": 0.655793
+  },
+  {
+   "event_index": 75,
+   "patch": "auto_grown_20260421043042077_region_000",
+   "hit": false,
+   "local_max_score": 0.696134
+  },
+  {
+   "event_index": 76,
+   "patch": "auto_grown_20260421043600994_region_002",
+   "hit": true,
+   "local_max_score": 0.759551
+  },
+  {
+   "event_index": 79,
+   "patch": "auto_grown_20260421062212831_region_000",
+   "hit": false,
+   "local_max_score": 0.577578
+  },
+  {
+   "event_index": 81,
+   "patch": "auto_grown_20260421062408308_region_003",
+   "hit": false,
+   "local_max_score": 0.673977
+  },
+  {
+   "event_index": 82,
+   "patch": "auto_grown_20260421063213617_region_000",
+   "hit": true,
+   "local_max_score": 0.759129
+  },
+  {
+   "event_index": 86,
+   "patch": "auto_grown_20260421065245223_region_001",
+   "hit": false,
+   "local_max_score": 0.38275
+  },
+  {
+   "event_index": 87,
+   "patch": "auto_grown_20260421075212038_region_002",
+   "hit": true,
+   "local_max_score": 0.869281
+  },
+  {
+   "event_index": 88,
+   "patch": "auto_grown_20260421084108291_region_000",
+   "hit": false,
+   "local_max_score": 0.775063
+  },
+  {
+   "event_index": 90,
+   "patch": "auto_grown_20260421091151732_region_000",
+   "hit": true,
+   "local_max_score": 0.809012
+  },
+  {
+   "event_index": 91,
+   "patch": "auto_grown_20260421091151732_region_000",
+   "hit": false,
+   "local_max_score": 0.404115
+  },
+  {
+   "event_index": 92,
+   "patch": "auto_grown_20260421091151732_region_000",
+   "hit": false,
+   "local_max_score": 0.517962
+  },
+  {
+   "event_index": 95,
+   "patch": "auto_grown_20260421091208816_region_000",
+   "hit": false,
+   "local_max_score": 0.718661
+  },
+  {
+   "event_index": 96,
+   "patch": "auto_grown_20260421093023684_region_001",
+   "hit": false,
+   "local_max_score": 0.691929
+  },
+  {
+   "event_index": 97,
+   "patch": "auto_grown_20260421094435519_region_002",
+   "hit": false,
+   "local_max_score": 0.602894
+  },
+  {
+   "event_index": 100,
+   "patch": "auto_grown_20260421095340241_region_000",
+   "hit": false,
+   "local_max_score": 0.38066
+  },
+  {
+   "event_index": 106,
+   "patch": "auto_grown_20260421103833712_region_003",
+   "hit": true,
+   "local_max_score": 0.874937
+  },
+  {
+   "event_index": 108,
+   "patch": "auto_grown_20260421111001561_region_001",
+   "hit": false,
+   "local_max_score": 0.519999
+  },
+  {
+   "event_index": 111,
+   "patch": "auto_grown_20260421113458041_region_001",
+   "hit": false,
+   "local_max_score": 0.551712
+  },
+  {
+   "event_index": 118,
+   "patch": "auto_grown_20260421125715530_region_000",
+   "hit": false,
+   "local_max_score": 0.591582
+  },
+  {
+   "event_index": 122,
+   "patch": "auto_grown_20260421130721538_region_000",
+   "hit": false,
+   "local_max_score": 0.663772
+  },
+  {
+   "event_index": 125,
+   "patch": "auto_grown_20260421153840650_region_000",
+   "hit": false,
+   "local_max_score": 0.71486
+  },
+  {
+   "event_index": 127,
+   "patch": "auto_grown_20260421155214889_region_003",
+   "hit": false,
+   "local_max_score": 0.632887
+  },
+  {
+   "event_index": 128,
+   "patch": "auto_grown_20260421163622357_region_000",
+   "hit": false,
+   "local_max_score": 0.659308
+  },
+  {
+   "event_index": 130,
+   "patch": "auto_grown_20260421163622357_region_000",
+   "hit": false,
+   "local_max_score": 0.500479
+  },
+  {
+   "event_index": 136,
+   "patch": "auto_grown_20260421165403705_region_002",
+   "hit": false,
+   "local_max_score": 0.447243
+  },
+  {
+   "event_index": 138,
+   "patch": "auto_grown_20260427200055993_region_001",
+   "hit": true,
+   "local_max_score": 0.857199
+  },
+  {
+   "event_index": 140,
+   "patch": "auto_grown_20260427201837440_region_003",
+   "hit": false,
+   "local_max_score": 0.31445
+  },
+  {
+   "event_index": 141,
+   "patch": "auto_grown_20260427202109570_region_003",
+   "hit": true,
+   "local_max_score": 0.73847
+  },
+  {
+   "event_index": 149,
+   "patch": "auto_grown_20260428020410554_region_000",
+   "hit": true,
+   "local_max_score": 0.874904
+  },
+  {
+   "event_index": 151,
+   "patch": "auto_grown_20260428021730072_region_003",
+   "hit": false,
+   "local_max_score": 0.552545
+  },
+  {
+   "event_index": 158,
+   "patch": "auto_grown_20260428164704856_region_003",
+   "hit": false,
+   "local_max_score": 0.654831
+  },
+  {
+   "event_index": 161,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.478132
+  },
+  {
+   "event_index": 163,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.346409
+  },
+  {
+   "event_index": 169,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.302557
+  },
+  {
+   "event_index": 170,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.301529
+  },
+  {
+   "event_index": 171,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.430764
+  },
+  {
+   "event_index": 176,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.401076
+  },
+  {
+   "event_index": 177,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.359484
+  },
+  {
+   "event_index": 178,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.366535
+  },
+  {
+   "event_index": 179,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.261168
+  },
+  {
+   "event_index": 182,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.40876
+  },
+  {
+   "event_index": 183,
+   "patch": "auto_grown_w20231031143852",
+   "hit": false,
+   "local_max_score": 0.379401
+  },
+  {
+   "event_index": 187,
+   "patch": "auto_grown_20260420115855241_region_001",
+   "hit": false,
+   "local_max_score": 0.673981
+  },
+  {
+   "event_index": 189,
+   "patch": "auto_grown_20260420125051893_region_003",
+   "hit": false,
+   "local_max_score": 0.658152
+  },
+  {
+   "event_index": 195,
+   "patch": "auto_grown_20260420130924221_region_000",
+   "hit": true,
+   "local_max_score": 0.811687
+  },
+  {
+   "event_index": 197,
+   "patch": "auto_grown_20260420130943553_region_003",
+   "hit": true,
+   "local_max_score": 0.764907
+  },
+  {
+   "event_index": 202,
+   "patch": "auto_grown_20260420141440667_region_001",
+   "hit": false,
+   "local_max_score": 0.557633
+  },
+  {
+   "event_index": 203,
+   "patch": "auto_grown_20260420141701408_region_000",
+   "hit": false,
+   "local_max_score": 0.757731
+  },
+  {
+   "event_index": 205,
+   "patch": "auto_grown_20260420141701408_region_000",
+   "hit": false,
+   "local_max_score": 0.575973
+  },
+  {
+   "event_index": 209,
+   "patch": "auto_grown_20260420143751818_region_002",
+   "hit": false,
+   "local_max_score": 0.573821
+  },
+  {
+   "event_index": 212,
+   "patch": "auto_grown_20260420145026320_region_004",
+   "hit": true,
+   "local_max_score": 0.806373
+  },
+  {
+   "event_index": 213,
+   "patch": "auto_grown_20260420145026320_region_004",
+   "hit": false,
+   "local_max_score": 0.692152
+  },
+  {
+   "event_index": 214,
+   "patch": "auto_grown_20260420145026320_region_004",
+   "hit": false,
+   "local_max_score": 0.690148
+  },
+  {
+   "event_index": 215,
+   "patch": "auto_grown_20260420145708194_region_004",
+   "hit": false,
+   "local_max_score": 0.732497
+  },
+  {
+   "event_index": 217,
+   "patch": "auto_grown_20260420150806779_region_001",
+   "hit": false,
+   "local_max_score": 0.295152
+  },
+  {
+   "event_index": 220,
+   "patch": "auto_grown_20260420151154435_region_001",
+   "hit": false,
+   "local_max_score": 0.636338
+  },
+  {
+   "event_index": 224,
+   "patch": "auto_grown_20260420152313514_region_002",
+   "hit": true,
+   "local_max_score": 0.879207
+  },
+  {
+   "event_index": 225,
+   "patch": "auto_grown_20260420152611002_region_000",
+   "hit": false,
+   "local_max_score": 0.612893
+  },
+  {
+   "event_index": 226,
+   "patch": "auto_grown_20260420153233900_region_003",
+   "hit": true,
+   "local_max_score": 0.932501
+  },
+  {
+   "event_index": 228,
+   "patch": "auto_grown_20260420154248840_region_000",
+   "hit": false,
+   "local_max_score": 0.64094
+  },
+  {
+   "event_index": 230,
+   "patch": "auto_grown_20260420154910784_region_003",
+   "hit": false,
+   "local_max_score": 0.376303
+  },
+  {
+   "event_index": 237,
+   "patch": "auto_grown_20260420163904015_region_003",
+   "hit": false,
+   "local_max_score": 0.433966
+  },
+  {
+   "event_index": 239,
+   "patch": "auto_grown_20260420164033182_region_002",
+   "hit": true,
+   "local_max_score": 0.836032
+  },
+  {
+   "event_index": 241,
+   "patch": "auto_grown_20260420170100325_region_001",
+   "hit": true,
+   "local_max_score": 0.861274
+  },
+  {
+   "event_index": 243,
+   "patch": "auto_grown_20260420170211253_region_004",
+   "hit": false,
+   "local_max_score": 0.626008
+  },
+  {
+   "event_index": 248,
+   "patch": "auto_grown_20260420171927891_region_001",
+   "hit": false,
+   "local_max_score": 0.424651
+  },
+  {
+   "event_index": 251,
+   "patch": "auto_grown_20260420174025094_region_001",
+   "hit": false,
+   "local_max_score": 0.64239
+  },
+  {
+   "event_index": 254,
+   "patch": "auto_grown_20260420175412849_region_000",
+   "hit": false,
+   "local_max_score": 0.310614
+  },
+  {
+   "event_index": 256,
+   "patch": "auto_grown_20260420175802360_region_002",
+   "hit": false,
+   "local_max_score": 0.716109
+  },
+  {
+   "event_index": 263,
+   "patch": "auto_grown_20260420182325836_region_000",
+   "hit": true,
+   "local_max_score": 0.876395
+  },
+  {
+   "event_index": 264,
+   "patch": "auto_grown_20260420182325836_region_000",
+   "hit": false,
+   "local_max_score": 0.774196
+  },
+  {
+   "event_index": 265,
+   "patch": "auto_grown_20260420182534747_region_003",
+   "hit": false,
+   "local_max_score": 0.740038
+  },
+  {
+   "event_index": 266,
+   "patch": "auto_grown_20260420182534747_region_003",
+   "hit": false,
+   "local_max_score": 0.580925
+  },
+  {
+   "event_index": 269,
+   "patch": "auto_grown_20260420182706779_region_000",
+   "hit": false,
+   "local_max_score": 0.421852
+  },
+  {
+   "event_index": 279,
+   "patch": "auto_grown_20260420194545964_region_002",
+   "hit": true,
+   "local_max_score": 0.814292
+  },
+  {
+   "event_index": 281,
+   "patch": "auto_grown_20260420195040832_region_000",
+   "hit": false,
+   "local_max_score": 0.725704
+  },
+  {
+   "event_index": 282,
+   "patch": "auto_grown_20260420195300948_region_000",
+   "hit": false,
+   "local_max_score": 0.720534
+  },
+  {
+   "event_index": 285,
+   "patch": "auto_grown_20260420204120298_region_001",
+   "hit": true,
+   "local_max_score": 0.848309
+  },
+  {
+   "event_index": 286,
+   "patch": "auto_grown_20260420204120298_region_001",
+   "hit": false,
+   "local_max_score": 0.466549
+  },
+  {
+   "event_index": 288,
+   "patch": "auto_grown_20260420212904459_region_003",
+   "hit": true,
+   "local_max_score": 0.819042
+  },
+  {
+   "event_index": 292,
+   "patch": "auto_grown_20260420215652470_region_001",
+   "hit": false,
+   "local_max_score": 0.229647
+  },
+  {
+   "event_index": 294,
+   "patch": "auto_grown_20260420215652470_region_001",
+   "hit": false,
+   "local_max_score": 0.446788
+  },
+  {
+   "event_index": 295,
+   "patch": "auto_grown_20260420220219823_region_004",
+   "hit": false,
+   "local_max_score": 0.499598
+  },
+  {
+   "event_index": 297,
+   "patch": "auto_grown_20260420221302354_region_000",
+   "hit": false,
+   "local_max_score": 0.689033
+  },
+  {
+   "event_index": 298,
+   "patch": "auto_grown_20260420221908913_region_000",
+   "hit": false,
+   "local_max_score": 0.645325
+  },
+  {
+   "event_index": 299,
+   "patch": "auto_grown_20260420222833562_region_000",
+   "hit": true,
+   "local_max_score": 0.980968
+  },
+  {
+   "event_index": 300,
+   "patch": "auto_grown_20260420222833562_region_000",
+   "hit": false,
+   "local_max_score": 0.245979
+  },
+  {
+   "event_index": 302,
+   "patch": "auto_grown_20260420222934877_region_002",
+   "hit": false,
+   "local_max_score": 0.458974
+  },
+  {
+   "event_index": 305,
+   "patch": "auto_grown_20260420223223866_region_000",
+   "hit": false,
+   "local_max_score": 0.442756
+  },
+  {
+   "event_index": 308,
+   "patch": "auto_grown_20260420225333915_region_001",
+   "hit": true,
+   "local_max_score": 0.820695
+  },
+  {
+   "event_index": 311,
+   "patch": "auto_grown_20260420225826918_region_000",
+   "hit": false,
+   "local_max_score": 0.793202
+  },
+  {
+   "event_index": 313,
+   "patch": "auto_grown_20260420232424474_region_002",
+   "hit": false,
+   "local_max_score": 0.602911
+  },
+  {
+   "event_index": 314,
+   "patch": "auto_grown_20260420232424474_region_002",
+   "hit": false,
+   "local_max_score": 0.656517
+  },
+  {
+   "event_index": 316,
+   "patch": "auto_grown_20260420232424474_region_002",
+   "hit": false,
+   "local_max_score": 0.482125
+  },
+  {
+   "event_index": 319,
+   "patch": "auto_grown_20260420233110184_region_002",
+   "hit": false,
+   "local_max_score": 0.38327
+  },
+  {
+   "event_index": 320,
+   "patch": "auto_grown_20260420233110184_region_002",
+   "hit": false,
+   "local_max_score": 0.386751
+  },
+  {
+   "event_index": 328,
+   "patch": "auto_grown_20260421000216723_region_000",
+   "hit": false,
+   "local_max_score": 0.670159
+  },
+  {
+   "event_index": 329,
+   "patch": "auto_grown_20260421000238951_region_002",
+   "hit": true,
+   "local_max_score": 0.79476
+  },
+  {
+   "event_index": 330,
+   "patch": "auto_grown_20260421000238951_region_002",
+   "hit": false,
+   "local_max_score": 0.670001
+  },
+  {
+   "event_index": 332,
+   "patch": "auto_grown_20260421000318728_region_003",
+   "hit": false,
+   "local_max_score": 0.351075
+  },
+  {
+   "event_index": 335,
+   "patch": "auto_grown_20260421001428872_region_000",
+   "hit": false,
+   "local_max_score": 0.727698
+  },
+  {
+   "event_index": 338,
+   "patch": "auto_grown_20260421002556526_region_001",
+   "hit": false,
+   "local_max_score": 0.428069
+  },
+  {
+   "event_index": 342,
+   "patch": "auto_grown_20260421002918370_region_002",
+   "hit": false,
+   "local_max_score": 0.736412
+  },
+  {
+   "event_index": 345,
+   "patch": "auto_grown_20260421003051042_region_001",
+   "hit": false,
+   "local_max_score": 0.392378
+  },
+  {
+   "event_index": 349,
+   "patch": "auto_grown_20260421005228337_region_001",
+   "hit": true,
+   "local_max_score": 0.795583
+  },
+  {
+   "event_index": 350,
+   "patch": "auto_grown_20260421005758412_region_003",
+   "hit": false,
+   "local_max_score": 0.621578
+  },
+  {
+   "event_index": 361,
+   "patch": "auto_grown_20260421012611273_region_002",
+   "hit": false,
+   "local_max_score": 0.597559
+  },
+  {
+   "event_index": 363,
+   "patch": "auto_grown_20260421014205894_region_001",
+   "hit": true,
+   "local_max_score": 0.842658
+  },
+  {
+   "event_index": 364,
+   "patch": "auto_grown_20260421014624322_region_003",
+   "hit": true,
+   "local_max_score": 0.9251
+  },
+  {
+   "event_index": 366,
+   "patch": "auto_grown_20260421014847993_region_000",
+   "hit": false,
+   "local_max_score": 0.401119
+  },
+  {
+   "event_index": 369,
+   "patch": "auto_grown_20260421015812574_region_004",
+   "hit": false,
+   "local_max_score": 0.565027
+  },
+  {
+   "event_index": 379,
+   "patch": "auto_grown_20260421022019091_region_000",
+   "hit": false,
+   "local_max_score": 0.544822
+  },
+  {
+   "event_index": 382,
+   "patch": "auto_grown_20260421022710590_region_000",
+   "hit": false,
+   "local_max_score": 0.678419
+  },
+  {
+   "event_index": 385,
+   "patch": "auto_grown_20260421023533441_region_000",
+   "hit": false,
+   "local_max_score": 0.5809
+  },
+  {
+   "event_index": 386,
+   "patch": "auto_grown_20260421023533441_region_000",
+   "hit": false,
+   "local_max_score": 0.5809
+  },
+  {
+   "event_index": 391,
+   "patch": "auto_grown_20260421024953128_region_000",
+   "hit": false,
+   "local_max_score": 0.603708
+  },
+  {
+   "event_index": 392,
+   "patch": "auto_grown_20260421030529482_region_003",
+   "hit": false,
+   "local_max_score": 0.361761
+  },
+  {
+   "event_index": 396,
+   "patch": "auto_grown_20260421031829505_region_001",
+   "hit": false,
+   "local_max_score": 0.720035
+  },
+  {
+   "event_index": 398,
+   "patch": "auto_grown_20260421033000407_region_004",
+   "hit": true,
+   "local_max_score": 0.787552
+  },
+  {
+   "event_index": 401,
+   "patch": "auto_grown_20260421035747048_region_000",
+   "hit": false,
+   "local_max_score": 0.688069
+  },
+  {
+   "event_index": 402,
+   "patch": "auto_grown_20260421035747048_region_000",
+   "hit": false,
+   "local_max_score": 0.688069
+  },
+  {
+   "event_index": 404,
+   "patch": "auto_grown_20260421035747048_region_000",
+   "hit": false,
+   "local_max_score": 0.643949
+  },
+  {
+   "event_index": 406,
+   "patch": "auto_grown_20260421035946486_region_002",
+   "hit": true,
+   "local_max_score": 0.875458
+  },
+  {
+   "event_index": 407,
+   "patch": "auto_grown_20260421035946486_region_002",
+   "hit": true,
+   "local_max_score": 0.924213
+  },
+  {
+   "event_index": 408,
+   "patch": "auto_grown_20260421040136552_region_000",
+   "hit": false,
+   "local_max_score": 0.177784
+  },
+  {
+   "event_index": 409,
+   "patch": "auto_grown_20260421040646370_region_001",
+   "hit": true,
+   "local_max_score": 0.886616
+  },
+  {
+   "event_index": 412,
+   "patch": "auto_grown_20260421040646370_region_003",
+   "hit": false,
+   "local_max_score": 0.734383
+  },
+  {
+   "event_index": 416,
+   "patch": "auto_grown_20260421044412943_region_001",
+   "hit": true,
+   "local_max_score": 0.880545
+  },
+  {
+   "event_index": 420,
+   "patch": "auto_grown_20260421044950141_region_003",
+   "hit": false,
+   "local_max_score": 0.331101
+  },
+  {
+   "event_index": 425,
+   "patch": "auto_grown_20260421050702702_region_000",
+   "hit": true,
+   "local_max_score": 0.862033
+  },
+  {
+   "event_index": 428,
+   "patch": "auto_grown_20260421051955277_region_004",
+   "hit": false,
+   "local_max_score": 0.572981
+  },
+  {
+   "event_index": 429,
+   "patch": "auto_grown_20260421052437091_region_000",
+   "hit": false,
+   "local_max_score": 0.851276
+  },
+  {
+   "event_index": 430,
+   "patch": "auto_grown_20260421052448194_region_001",
+   "hit": false,
+   "local_max_score": 0.161041
+  },
+  {
+   "event_index": 432,
+   "patch": "auto_grown_20260421052910821_region_000",
+   "hit": false,
+   "local_max_score": 0.707929
+  },
+  {
+   "event_index": 433,
+   "patch": "auto_grown_20260421052910821_region_000",
+   "hit": false,
+   "local_max_score": 0.285562
+  },
+  {
+   "event_index": 436,
+   "patch": "auto_grown_20260421054908111_region_000",
+   "hit": true,
+   "local_max_score": 0.932227
+  },
+  {
+   "event_index": 440,
+   "patch": "auto_grown_20260421060932840_region_001",
+   "hit": true,
+   "local_max_score": 0.780984
+  },
+  {
+   "event_index": 441,
+   "patch": "auto_grown_20260421061127978_region_000",
+   "hit": false,
+   "local_max_score": 0.288377
+  },
+  {
+   "event_index": 444,
+   "patch": "auto_grown_20260421063906715_region_000",
+   "hit": false,
+   "local_max_score": 0.468914
+  },
+  {
+   "event_index": 450,
+   "patch": "auto_grown_20260421070358131_region_003",
+   "hit": true,
+   "local_max_score": 0.848569
+  },
+  {
+   "event_index": 451,
+   "patch": "auto_grown_20260421070522361_region_002",
+   "hit": true,
+   "local_max_score": 0.923592
+  },
+  {
+   "event_index": 456,
+   "patch": "auto_grown_20260421072955265_region_001",
+   "hit": false,
+   "local_max_score": 0.602279
+  },
+  {
+   "event_index": 459,
+   "patch": "auto_grown_20260421073301253_region_001",
+   "hit": false,
+   "local_max_score": 0.764735
+  },
+  {
+   "event_index": 461,
+   "patch": "auto_grown_20260421074253865_region_000",
+   "hit": false,
+   "local_max_score": 0.639941
+  },
+  {
+   "event_index": 464,
+   "patch": "auto_grown_20260421080336639_region_004",
+   "hit": false,
+   "local_max_score": 0.662188
+  },
+  {
+   "event_index": 465,
+   "patch": "auto_grown_20260421081754052_region_000",
+   "hit": false,
+   "local_max_score": 0.794517
+  },
+  {
+   "event_index": 467,
+   "patch": "auto_grown_20260421082037953_region_001",
+   "hit": false,
+   "local_max_score": 0.70904
+  },
+  {
+   "event_index": 470,
+   "patch": "auto_grown_20260421082409162_region_003",
+   "hit": true,
+   "local_max_score": 0.861381
+  },
+  {
+   "event_index": 472,
+   "patch": "auto_grown_20260421082409162_region_003",
+   "hit": false,
+   "local_max_score": 0.457348
+  },
+  {
+   "event_index": 476,
+   "patch": "auto_grown_20260421084722897_region_002",
+   "hit": false,
+   "local_max_score": 0.726301
+  },
+  {
+   "event_index": 485,
+   "patch": "auto_grown_20260421092333078_region_000",
+   "hit": false,
+   "local_max_score": 0.689197
+  },
+  {
+   "event_index": 486,
+   "patch": "auto_grown_20260421092333078_region_000",
+   "hit": false,
+   "local_max_score": 0.36261
+  },
+  {
+   "event_index": 491,
+   "patch": "auto_grown_20260421095610087_region_002",
+   "hit": true,
+   "local_max_score": 0.856865
+  },
+  {
+   "event_index": 494,
+   "patch": "auto_grown_20260421100635988_region_001",
+   "hit": false,
+   "local_max_score": 0.899705
+  },
+  {
+   "event_index": 495,
+   "patch": "auto_grown_20260421101416483_region_001",
+   "hit": false,
+   "local_max_score": 0.595925
+  },
+  {
+   "event_index": 502,
+   "patch": "auto_grown_20260421104809706_region_000",
+   "hit": false,
+   "local_max_score": 0.422557
+  },
+  {
+   "event_index": 503,
+   "patch": "auto_grown_20260421104809706_region_000",
+   "hit": true,
+   "local_max_score": 0.818851
+  },
+  {
+   "event_index": 504,
+   "patch": "auto_grown_20260421104809706_region_000",
+   "hit": false,
+   "local_max_score": 0.306638
+  },
+  {
+   "event_index": 506,
+   "patch": "auto_grown_20260421105738910_region_003",
+   "hit": true,
+   "local_max_score": 0.917209
+  },
+  {
+   "event_index": 508,
+   "patch": "auto_grown_20260421111605870_region_002",
+   "hit": false,
+   "local_max_score": 0.512698
+  },
+  {
+   "event_index": 515,
+   "patch": "auto_grown_20260421123757510_region_002",
+   "hit": false,
+   "local_max_score": 0.392434
+  },
+  {
+   "event_index": 521,
+   "patch": "auto_grown_20260421132759324_region_001",
+   "hit": true,
+   "local_max_score": 0.795565
+  },
+  {
+   "event_index": 522,
+   "patch": "auto_grown_20260421134342582_region_001",
+   "hit": false,
+   "local_max_score": 0.607052
+  },
+  {
+   "event_index": 523,
+   "patch": "auto_grown_20260421134342582_region_001",
+   "hit": false,
+   "local_max_score": 0.538481
+  },
+  {
+   "event_index": 526,
+   "patch": "auto_grown_20260421134342582_region_001",
+   "hit": false,
+   "local_max_score": 0.586807
+  },
+  {
+   "event_index": 527,
+   "patch": "auto_grown_20260421134420821_region_003",
+   "hit": false,
+   "local_max_score": 0.604119
+  },
+  {
+   "event_index": 541,
+   "patch": "auto_grown_20260421161217319_region_001",
+   "hit": false,
+   "local_max_score": 0.663779
+  },
+  {
+   "event_index": 548,
+   "patch": "auto_grown_20260421170800751_region_003",
+   "hit": false,
+   "local_max_score": 0.660354
+  },
+  {
+   "event_index": 551,
+   "patch": "auto_grown_20260421172534053_region_000",
+   "hit": false,
+   "local_max_score": 0.612312
+  },
+  {
+   "event_index": 554,
+   "patch": "auto_grown_20260427171725709_region_000",
+   "hit": false,
+   "local_max_score": 0.370197
+  },
+  {
+   "event_index": 558,
+   "patch": "auto_grown_20260427202103786_region_000",
+   "hit": false,
+   "local_max_score": 0.417356
+  },
+  {
+   "event_index": 559,
+   "patch": "auto_grown_20260427202631154_region_001",
+   "hit": false,
+   "local_max_score": 0.512387
+  },
+  {
+   "event_index": 560,
+   "patch": "auto_grown_20260427202631154_region_001",
+   "hit": false,
+   "local_max_score": 0.441124
+  },
+  {
+   "event_index": 563,
+   "patch": "auto_grown_20260427203120297_region_003",
+   "hit": false,
+   "local_max_score": 0.655643
+  },
+  {
+   "event_index": 572,
+   "patch": "auto_grown_20260428031627537_region_003",
+   "hit": false,
+   "local_max_score": 0.850929
+  },
+  {
+   "event_index": 577,
+   "patch": "auto_grown_20260428050024800_region_001",
+   "hit": false,
+   "local_max_score": 0.784026
+  },
+  {
+   "event_index": 579,
+   "patch": "auto_grown_20260428053152720_region_003",
+   "hit": false,
+   "local_max_score": 0.525859
+  },
+  {
+   "event_index": 582,
+   "patch": "auto_grown_20260428054105780_region_001",
+   "hit": false,
+   "local_max_score": 0.883147
+  },
+  {
+   "event_index": 589,
+   "patch": "auto_grown_20260428080515189_region_002",
+   "hit": false,
+   "local_max_score": 0.718968
+  },
+  {
+   "event_index": 593,
+   "patch": "auto_grown_20260428110141727_region_004",
+   "hit": false,
+   "local_max_score": 0.628617
+  },
+  {
+   "event_index": 595,
+   "patch": "auto_grown_20260428110157003_region_002",
+   "hit": false,
+   "local_max_score": 0.562233
+  },
+  {
+   "event_index": 602,
+   "patch": "auto_grown_20260428111541575_region_002",
+   "hit": true,
+   "local_max_score": 0.861864
+  },
+  {
+   "event_index": 603,
+   "patch": "auto_grown_20260428112426823_region_001",
+   "hit": false,
+   "local_max_score": 0.741372
+  },
+  {
+   "event_index": 604,
+   "patch": "auto_grown_20260428114316156_region_000",
+   "hit": true,
+   "local_max_score": 0.872266
+  },
+  {
+   "event_index": 605,
+   "patch": "auto_grown_20260428114341690_region_001",
+   "hit": false,
+   "local_max_score": 0.546524
+  },
+  {
+   "event_index": 609,
+   "patch": "auto_grown_20260428114341690_region_001",
+   "hit": false,
+   "local_max_score": 0.646571
+  },
+  {
+   "event_index": 611,
+   "patch": "auto_grown_20260428114957637_region_000",
+   "hit": false,
+   "local_max_score": 0.358022
+  },
+  {
+   "event_index": 612,
+   "patch": "auto_grown_20260428114957637_region_000",
+   "hit": false,
+   "local_max_score": 0.383678
+  },
+  {
+   "event_index": 617,
+   "patch": "auto_grown_20260428125412916_region_000",
+   "hit": false,
+   "local_max_score": 0.647601
+  },
+  {
+   "event_index": 618,
+   "patch": "auto_grown_20260428135232292_region_000",
+   "hit": false,
+   "local_max_score": 0.705422
+  },
+  {
+   "event_index": 622,
+   "patch": "auto_grown_20260428154043173_region_000",
+   "hit": false,
+   "local_max_score": 0.311152
+  },
+  {
+   "event_index": 626,
+   "patch": "auto_grown_20260428163021806_region_000",
+   "hit": false,
+   "local_max_score": 0.564749
+  },
+  {
+   "event_index": 637,
+   "patch": "auto_grown_w20230702185753",
+   "hit": false,
+   "local_max_score": 0.516906
+  },
+  {
+   "event_index": 639,
+   "patch": "auto_grown_w20230702185753",
+   "hit": false,
+   "local_max_score": 0.573332
+  },
+  {
+   "event_index": 642,
+   "patch": "auto_grown_w20230702185753",
+   "hit": false,
+   "local_max_score": 0.403168
+  },
+  {
+   "event_index": 643,
+   "patch": "auto_grown_w20230702185753",
+   "hit": false,
+   "local_max_score": 0.381794
+  },
+  {
+   "event_index": 644,
+   "patch": "auto_grown_w20230702185753",
+   "hit": false,
+   "local_max_score": 0.488566
+  },
+  {
+   "event_index": 648,
+   "patch": "auto_grown_w20230702185753",
+   "hit": false,
+   "local_max_score": 0.578427
+  },
+  {
+   "event_index": 651,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.512204
+  },
+  {
+   "event_index": 652,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.471435
+  },
+  {
+   "event_index": 655,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.512533
+  },
+  {
+   "event_index": 660,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.370104
+  },
+  {
+   "event_index": 662,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.524475
+  },
+  {
+   "event_index": 666,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.314435
+  },
+  {
+   "event_index": 668,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.503615
+  },
+  {
+   "event_index": 670,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.539197
+  },
+  {
+   "event_index": 671,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.510088
+  },
+  {
+   "event_index": 673,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.538682
+  },
+  {
+   "event_index": 675,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.508122
+  },
+  {
+   "event_index": 679,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.513635
+  },
+  {
+   "event_index": 681,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.504046
+  },
+  {
+   "event_index": 682,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.479174
+  },
+  {
+   "event_index": 683,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.405244
+  },
+  {
+   "event_index": 686,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.476388
+  },
+  {
+   "event_index": 687,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.449764
+  },
+  {
+   "event_index": 689,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.399965
+  },
+  {
+   "event_index": 691,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.449394
+  },
+  {
+   "event_index": 693,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.438817
+  },
+  {
+   "event_index": 694,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.460716
+  },
+  {
+   "event_index": 696,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.468338
+  },
+  {
+   "event_index": 703,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.511257
+  },
+  {
+   "event_index": 708,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.423726
+  },
+  {
+   "event_index": 716,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.489932
+  },
+  {
+   "event_index": 719,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.337575
+  },
+  {
+   "event_index": 721,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.459604
+  },
+  {
+   "event_index": 722,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.475584
+  },
+  {
+   "event_index": 724,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.223613
+  },
+  {
+   "event_index": 725,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.142525
+  },
+  {
+   "event_index": 733,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.564339
+  },
+  {
+   "event_index": 737,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.590657
+  },
+  {
+   "event_index": 740,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.543308
+  },
+  {
+   "event_index": 745,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.286555
+  },
+  {
+   "event_index": 746,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.450201
+  },
+  {
+   "event_index": 753,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.481181
+  },
+  {
+   "event_index": 757,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.405845
+  },
+  {
+   "event_index": 759,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.459615
+  },
+  {
+   "event_index": 768,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.563621
+  },
+  {
+   "event_index": 770,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.178857
+  },
+  {
+   "event_index": 772,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.222016
+  },
+  {
+   "event_index": 775,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.490613
+  },
+  {
+   "event_index": 778,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.436632
+  },
+  {
+   "event_index": 785,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.326724
+  },
+  {
+   "event_index": 787,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.479349
+  },
+  {
+   "event_index": 790,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.40667
+  },
+  {
+   "event_index": 794,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.198402
+  },
+  {
+   "event_index": 800,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.514719
+  },
+  {
+   "event_index": 801,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.369739
+  },
+  {
+   "event_index": 803,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.473668
+  },
+  {
+   "event_index": 806,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.456686
+  },
+  {
+   "event_index": 808,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.404441
+  },
+  {
+   "event_index": 813,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.46949
+  },
+  {
+   "event_index": 816,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.209696
+  },
+  {
+   "event_index": 817,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.371065
+  },
+  {
+   "event_index": 819,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.494798
+  },
+  {
+   "event_index": 821,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.504949
+  },
+  {
+   "event_index": 823,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.492726
+  },
+  {
+   "event_index": 834,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.305096
+  },
+  {
+   "event_index": 838,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.31615
+  },
+  {
+   "event_index": 841,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.256002
+  },
+  {
+   "event_index": 844,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.219766
+  },
+  {
+   "event_index": 849,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.428447
+  },
+  {
+   "event_index": 852,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.387507
+  },
+  {
+   "event_index": 854,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.383147
+  },
+  {
+   "event_index": 855,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.36314
+  },
+  {
+   "event_index": 859,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.508122
+  },
+  {
+   "event_index": 873,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.466574
+  },
+  {
+   "event_index": 876,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.495057
+  },
+  {
+   "event_index": 881,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.479905
+  },
+  {
+   "event_index": 886,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.482789
+  },
+  {
+   "event_index": 888,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.387955
+  },
+  {
+   "event_index": 889,
+   "patch": "auto_grown_w20231007101619",
+   "hit": false,
+   "local_max_score": 0.519499
+  }
+ ]
+}

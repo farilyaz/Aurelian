@@ -1,0 +1,118 @@
+{
+ "description": "Single-seed variation of the CT+geometry ExtraTrees (n_estimators=80, min_samples_leaf=6, max_features=sqrt, class_weight=balanced) under the tuned peak setting (sigma 0.8, footprint 3). Each row chooses its threshold on v0 out-of-fold scores under the 0.36 false-alarm budget, then scores v1. Seeds were not selected on v1; seed 42 is the original pipeline seed.",
+ "tau": 0.36,
+ "sigma": 0.8,
+ "footprint": 3,
+ "rows": [
+  {
+   "seeds": [
+    42
+   ],
+   "v0_oof_hits": 7,
+   "cut": 0.72,
+   "v1_hits": 54,
+   "gradual": 14,
+   "abrupt": 40,
+   "fa100": 0.2254,
+   "new_hits": 30,
+   "new_fa100": 0.5792
+  },
+  {
+   "seeds": [
+    1
+   ],
+   "v0_oof_hits": 9,
+   "cut": 0.74,
+   "v1_hits": 44,
+   "gradual": 8,
+   "abrupt": 36,
+   "fa100": 0.1097,
+   "new_hits": 26,
+   "new_fa100": 0.3119
+  },
+  {
+   "seeds": [
+    2
+   ],
+   "v0_oof_hits": 9,
+   "cut": 0.74,
+   "v1_hits": 44,
+   "gradual": 10,
+   "abrupt": 34,
+   "fa100": 0.2315,
+   "new_hits": 26,
+   "new_fa100": 0.3119
+  },
+  {
+   "seeds": [
+    3
+   ],
+   "v0_oof_hits": 8,
+   "cut": 0.74,
+   "v1_hits": 45,
+   "gradual": 9,
+   "abrupt": 36,
+   "fa100": 0.1706,
+   "new_hits": 27,
+   "new_fa100": 0.3119
+  },
+  {
+   "seeds": [
+    4
+   ],
+   "v0_oof_hits": 10,
+   "cut": 0.72,
+   "v1_hits": 51,
+   "gradual": 11,
+   "abrupt": 40,
+   "fa100": 0.1767,
+   "new_hits": 31,
+   "new_fa100": 0.4901
+  },
+  {
+   "seeds": [
+    5
+   ],
+   "v0_oof_hits": 9,
+   "cut": 0.7,
+   "v1_hits": 55,
+   "gradual": 12,
+   "abrupt": 43,
+   "fa100": 0.262,
+   "new_hits": 30,
+   "new_fa100": 0.7129
+  },
+  {
+   "seeds": [
+    6
+   ],
+   "v0_oof_hits": 8,
+   "cut": 0.74,
+   "v1_hits": 45,
+   "gradual": 9,
+   "abrupt": 36,
+   "fa100": 0.1706,
+   "new_hits": 27,
+   "new_fa100": 0.3119
+  },
+  {
+   "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "v0_oof_hits": 9,
+   "cut": 0.72,
+   "v1_hits": 48,
+   "gradual": 10,
+   "abrupt": 38,
+   "fa100": 0.1523,
+   "new_hits": 27,
+   "new_fa100": 0.3119
+  }
+ ]
+}
