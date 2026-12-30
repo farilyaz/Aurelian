@@ -232,6 +232,6 @@ para(
     size=10,
     color=gray,
 )
-text(44, 715, "github.com/farilyaz/PapyrusDrift", 12, teal, "Helvetica-Bold")
-C.linkURL("https://github.com/farilyaz/PapyrusDrift", (44, 72, 260, 93))
+text(44, 715, "github.com/farilyaz/Aurelian", 12, teal, "Helvetica-Bold")
+C.linkURL("https://github.com/farilyaz/Aurelian", (44, 72, 260, 93))
 C.save()

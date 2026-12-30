@@ -6,7 +6,9 @@ The original software in this project is available under the [MIT license](LICEN
 
 Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker and W. Brent Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri*. Vesuvius Challenge. [Dataset and citation guide](https://scrollprize.org/data#how-to-cite)
 
-We used publicly released scans, segment grids and M7 surface predictions from the Vesuvius Challenge. We cropped CT sections, adjusted display contrast, projected mesh edges, computed flattened means, sampled meshes, extended grids, generated simulated votes and calculated reference offsets. These are research derivatives. No complete original scan volumes are included. The experimental InkNet weights are included in this owner-review draft. Review the source data terms before choosing a release license for weights and derived assets.
+We used publicly released scans, segment grids and M7 surface predictions from the Vesuvius Challenge. We cropped CT sections, adjusted display contrast, projected mesh edges, computed flattened means, sampled meshes, extended grids, generated simulated votes and calculated reference offsets. The release includes derived examples and experimental weights. Complete original scan volumes remain with the source archives.
+
+The [raw 3D InkNet weights](research/ink3d/best.pt) and [surface classifier weights](research/surface/models.joblib) are released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) with the dataset attribution below. They use the organizer's [curated ink labels](https://scrollprize.org/data_datasets#ink-labels-2026-07) and released CT. The raw 3D study trained on Paris4 and PHerc0139. The surface study trained on PHerc0139 and evaluated on PHerc0814, PHerc1667 and Paris4. Asset URLs, cohort roles and the exact reported scores are in the [raw 3D study](research/ink3d/README.md) and [surface study](research/surface/README.md).
 
 | Source | Volume ID | Released examples |
 |---|---|---|
