@@ -1,0 +1,133 @@
+05:46:18 train tiles pherc0139-w016 52 valmask tiles 19
+05:46:18 train tiles pherc0139-w017 82 valmask tiles 0
+05:46:18 train tiles pherc0139-w028 142 valmask tiles 0
+05:46:18 train tiles pherc0139-w029 54 valmask tiles 0
+05:46:18 train tiles pherc0139-w035 121 valmask tiles 0
+05:46:18 train tiles pherc0139-w039 61 valmask tiles 0
+05:46:18 train tiles pherc0139-w040 184 valmask tiles 0
+05:46:18 train tiles pherc0139-w041 56 valmask tiles 0
+05:46:18 holdout tiles pherc0139-w043 53
+05:46:18 train tiles pherc0814-46527 39 valmask tiles 15
+05:46:18 train tiles pherc1667-w013 316 valmask tiles 0
+05:46:18 train tiles pherc1667-w018 1248 valmask tiles 0
+05:46:18 train tiles pherc1667-w023 510 valmask tiles 0
+05:46:18 train tiles pherc1667-w028 86 valmask tiles 0
+05:46:18 train tiles pherc1667-w029 139 valmask tiles 26
+05:46:18 holdout tiles pherc1667-w031 247
+05:46:18 train tiles phercparis4-w00 530 valmask tiles 0
+05:46:18 train tiles phercparis4-w01 770 valmask tiles 0
+05:46:18 train tiles phercparis4-w02 430 valmask tiles 0
+05:46:18 train tiles phercparis4-w03 573 valmask tiles 0
+05:46:18 train tiles phercparis4-w05 2320 valmask tiles 0
+05:46:18 train tiles phercparis4-w06 1000 valmask tiles 0
+05:46:18 train tiles phercparis4-w07 1445 valmask tiles 0
+05:46:18 holdout tiles phercparis4-w09 466
+05:46:18 train tiles w035 122 valmask tiles 0
+05:46:18 train tiles w039 68 valmask tiles 0
+05:46:18 train tiles w040 182 valmask tiles 0
+05:46:18 train tiles w041 57 valmask tiles 0
+05:46:18 train tiles w044 110 valmask tiles 0
+05:46:18 total tiles to stage 11499 workers 16
+05:46:32 phercparis4-w05 200/2320 ok=200 miss=0 zero=0 err=0 t=13.7s rate=14.6/s
+05:46:39 phercparis4-w05 400/2320 ok=400 miss=0 zero=0 err=0 t=20.9s rate=19.1/s
+05:46:45 phercparis4-w05 600/2320 ok=600 miss=0 zero=0 err=0 t=26.6s rate=22.6/s
+05:46:50 phercparis4-w05 800/2320 ok=800 miss=0 zero=0 err=0 t=31.9s rate=25.1/s
+05:46:55 phercparis4-w05 1000/2320 ok=1000 miss=0 zero=0 err=0 t=37.3s rate=26.8/s
+05:47:01 phercparis4-w05 1200/2320 ok=1200 miss=0 zero=0 err=0 t=42.6s rate=28.2/s
+05:47:06 phercparis4-w05 1400/2320 ok=1400 miss=0 zero=0 err=0 t=47.6s rate=29.4/s
+05:47:11 phercparis4-w05 1600/2320 ok=1600 miss=0 zero=0 err=0 t=53.0s rate=30.2/s
+05:47:18 phercparis4-w05 1800/2320 ok=1800 miss=0 zero=0 err=0 t=59.6s rate=30.2/s
+05:47:23 phercparis4-w05 2000/2320 ok=2000 miss=0 zero=0 err=0 t=64.5s rate=31.0/s
+05:47:28 phercparis4-w05 2200/2320 ok=2200 miss=0 zero=0 err=0 t=70.5s rate=31.2/s
+05:47:32 phercparis4-w05 2320/2320 ok=2320 miss=0 zero=0 err=0 t=74.1s rate=31.3/s
+05:47:32 SEGMENT DONE phercparis4-w05 cum_tiles 2320 / 11499 elapsed 74.2
+05:47:37 phercparis4-w07 200/1445 ok=200 miss=0 zero=0 err=0 t=4.6s rate=43.8/s
+05:47:41 phercparis4-w07 400/1445 ok=400 miss=0 zero=0 err=0 t=8.5s rate=47.0/s
+05:47:45 phercparis4-w07 600/1445 ok=600 miss=0 zero=0 err=0 t=12.9s rate=46.5/s
+05:47:49 phercparis4-w07 800/1445 ok=800 miss=0 zero=0 err=0 t=17.3s rate=46.3/s
+05:47:54 phercparis4-w07 1000/1445 ok=1000 miss=0 zero=0 err=0 t=22.1s rate=45.3/s
+05:48:00 phercparis4-w07 1200/1445 ok=1200 miss=0 zero=0 err=0 t=27.5s rate=43.7/s
+05:48:05 phercparis4-w07 1400/1445 ok=1400 miss=0 zero=0 err=0 t=32.9s rate=42.5/s
+05:48:06 phercparis4-w07 1445/1445 ok=1445 miss=0 zero=0 err=0 t=34.0s rate=42.5/s
+05:48:06 SEGMENT DONE phercparis4-w07 cum_tiles 3765 / 11499 elapsed 108.2
+05:48:12 pherc1667-w018 200/1248 ok=200 miss=0 zero=0 err=0 t=5.4s rate=37.3/s
+05:48:16 pherc1667-w018 400/1248 ok=400 miss=0 zero=0 err=0 t=10.3s rate=38.9/s
+05:48:21 pherc1667-w018 600/1248 ok=600 miss=0 zero=0 err=0 t=15.0s rate=40.1/s
+05:48:26 pherc1667-w018 800/1248 ok=800 miss=0 zero=0 err=0 t=19.7s rate=40.5/s
+05:48:31 pherc1667-w018 1000/1248 ok=1000 miss=0 zero=0 err=0 t=24.5s rate=40.9/s
+05:48:35 pherc1667-w018 1200/1248 ok=1200 miss=0 zero=0 err=0 t=29.0s rate=41.4/s
+05:48:37 pherc1667-w018 1248/1248 ok=1248 miss=0 zero=0 err=0 t=31.0s rate=40.2/s
+05:48:37 SEGMENT DONE pherc1667-w018 cum_tiles 5013 / 11499 elapsed 139.4
+05:48:42 phercparis4-w06 200/1000 ok=200 miss=0 zero=0 err=0 t=4.5s rate=44.4/s
+05:48:46 phercparis4-w06 400/1000 ok=400 miss=0 zero=0 err=0 t=8.2s rate=48.7/s
+05:48:50 phercparis4-w06 600/1000 ok=600 miss=0 zero=0 err=0 t=12.3s rate=48.9/s
+05:48:54 phercparis4-w06 800/1000 ok=800 miss=0 zero=0 err=0 t=16.6s rate=48.1/s
+05:48:59 phercparis4-w06 1000/1000 ok=1000 miss=0 zero=0 err=0 t=21.3s rate=46.9/s
+05:48:59 SEGMENT DONE phercparis4-w06 cum_tiles 6013 / 11499 elapsed 160.8
+05:49:05 phercparis4-w01 200/770 ok=200 miss=0 zero=0 err=0 t=6.0s rate=33.2/s
+05:49:11 phercparis4-w01 400/770 ok=400 miss=0 zero=0 err=0 t=12.2s rate=32.8/s
+05:49:17 phercparis4-w01 600/770 ok=600 miss=0 zero=0 err=0 t=18.2s rate=33.0/s
+05:49:21 phercparis4-w01 770/770 ok=770 miss=0 zero=0 err=0 t=22.5s rate=34.2/s
+05:49:21 SEGMENT DONE phercparis4-w01 cum_tiles 6783 / 11499 elapsed 183.4
+05:49:28 phercparis4-w03 200/573 ok=200 miss=0 zero=0 err=0 t=6.5s rate=30.6/s
+05:49:33 phercparis4-w03 400/573 ok=400 miss=0 zero=0 err=0 t=11.9s rate=33.6/s
+05:49:38 phercparis4-w03 573/573 ok=573 miss=0 zero=0 err=0 t=16.8s rate=34.1/s
+05:49:38 SEGMENT DONE phercparis4-w03 cum_tiles 7356 / 11499 elapsed 200.3
+05:49:44 phercparis4-w00 200/530 ok=200 miss=0 zero=0 err=0 t=5.4s rate=37.0/s
+05:49:48 phercparis4-w00 400/530 ok=400 miss=0 zero=0 err=0 t=10.2s rate=39.3/s
+05:49:52 phercparis4-w00 530/530 ok=530 miss=0 zero=0 err=0 t=13.9s rate=38.1/s
+05:49:52 SEGMENT DONE phercparis4-w00 cum_tiles 7886 / 11499 elapsed 214.3
+05:49:57 pherc1667-w023 200/510 ok=200 miss=0 zero=0 err=0 t=5.2s rate=38.4/s
+05:50:02 pherc1667-w023 400/510 ok=400 miss=0 zero=0 err=0 t=10.0s rate=40.0/s
+05:50:05 pherc1667-w023 510/510 ok=510 miss=0 zero=0 err=0 t=12.5s rate=40.8/s
+05:50:05 SEGMENT DONE pherc1667-w023 cum_tiles 8396 / 11499 elapsed 226.8
+05:50:10 phercparis4-w09 200/466 ok=200 miss=0 zero=0 err=0 t=4.9s rate=41.2/s
+05:50:16 phercparis4-w09 400/466 ok=400 miss=0 zero=0 err=0 t=11.1s rate=36.1/s
+05:50:18 phercparis4-w09 466/466 ok=466 miss=0 zero=0 err=0 t=13.6s rate=34.2/s
+05:50:18 SEGMENT DONE phercparis4-w09 cum_tiles 8862 / 11499 elapsed 240.5
+05:50:25 phercparis4-w02 200/430 ok=200 miss=0 zero=0 err=0 t=6.4s rate=31.4/s
+05:50:31 phercparis4-w02 400/430 ok=400 miss=0 zero=0 err=0 t=12.8s rate=31.3/s
+05:50:33 phercparis4-w02 430/430 ok=430 miss=0 zero=0 err=0 t=14.1s rate=30.4/s
+05:50:33 SEGMENT DONE phercparis4-w02 cum_tiles 9292 / 11499 elapsed 254.7
+05:50:39 pherc1667-w013 200/316 ok=200 miss=0 zero=0 err=0 t=6.4s rate=31.4/s
+05:50:43 pherc1667-w013 316/316 ok=316 miss=0 zero=0 err=0 t=9.9s rate=31.8/s
+05:50:43 SEGMENT DONE pherc1667-w013 cum_tiles 9608 / 11499 elapsed 264.7
+05:50:50 pherc1667-w031 200/247 ok=200 miss=0 zero=0 err=0 t=7.7s rate=26.1/s
+05:50:52 pherc1667-w031 247/247 ok=247 miss=0 zero=0 err=0 t=9.7s rate=25.4/s
+05:50:52 SEGMENT DONE pherc1667-w031 cum_tiles 9855 / 11499 elapsed 274.4
+05:50:58 pherc0139-w040 184/184 ok=184 miss=0 zero=0 err=0 t=5.2s rate=35.3/s
+05:50:58 SEGMENT DONE pherc0139-w040 cum_tiles 10039 / 11499 elapsed 279.6
+05:51:00 w040 182/182 ok=182 miss=0 zero=0 err=0 t=2.5s rate=73.6/s
+05:51:00 SEGMENT DONE w040 cum_tiles 10221 / 11499 elapsed 282.1
+05:51:05 pherc1667-w029 158/158 ok=158 miss=0 zero=0 err=0 t=4.9s rate=32.0/s
+05:51:05 SEGMENT DONE pherc1667-w029 cum_tiles 10379 / 11499 elapsed 287.1
+05:51:10 pherc0139-w028 142/142 ok=142 miss=0 zero=0 err=0 t=5.3s rate=26.5/s
+05:51:10 SEGMENT DONE pherc0139-w028 cum_tiles 10521 / 11499 elapsed 292.5
+05:51:13 w035 122/122 ok=122 miss=0 zero=0 err=0 t=3.0s rate=41.2/s
+05:51:13 SEGMENT DONE w035 cum_tiles 10643 / 11499 elapsed 295.5
+05:51:19 pherc0139-w035 121/121 ok=121 miss=0 zero=0 err=0 t=5.7s rate=21.4/s
+05:51:19 SEGMENT DONE pherc0139-w035 cum_tiles 10764 / 11499 elapsed 301.2
+05:51:21 w044 110/110 ok=110 miss=0 zero=0 err=0 t=2.1s rate=52.1/s
+05:51:21 SEGMENT DONE w044 cum_tiles 10874 / 11499 elapsed 303.3
+05:51:25 pherc1667-w028 86/86 ok=86 miss=0 zero=0 err=0 t=3.6s rate=24.0/s
+05:51:25 SEGMENT DONE pherc1667-w028 cum_tiles 10960 / 11499 elapsed 306.9
+05:51:27 pherc0139-w017 82/82 ok=82 miss=0 zero=0 err=0 t=2.7s rate=30.9/s
+05:51:28 SEGMENT DONE pherc0139-w017 cum_tiles 11042 / 11499 elapsed 309.6
+05:51:29 w039 68/68 ok=68 miss=0 zero=0 err=0 t=1.0s rate=66.1/s
+05:51:29 SEGMENT DONE w039 cum_tiles 11110 / 11499 elapsed 310.6
+05:51:31 pherc0139-w039 61/61 ok=61 miss=0 zero=0 err=0 t=2.2s rate=28.2/s
+05:51:31 SEGMENT DONE pherc0139-w039 cum_tiles 11171 / 11499 elapsed 312.8
+05:51:33 pherc0139-w016 60/60 ok=60 miss=0 zero=0 err=0 t=2.1s rate=28.1/s
+05:51:33 SEGMENT DONE pherc0139-w016 cum_tiles 11231 / 11499 elapsed 314.9
+05:51:34 w041 57/57 ok=57 miss=0 zero=0 err=0 t=1.0s rate=57.2/s
+05:51:34 SEGMENT DONE w041 cum_tiles 11288 / 11499 elapsed 315.9
+05:51:36 pherc0139-w041 56/56 ok=56 miss=0 zero=0 err=0 t=1.9s rate=29.7/s
+05:51:36 SEGMENT DONE pherc0139-w041 cum_tiles 11344 / 11499 elapsed 317.8
+05:51:37 pherc0139-w029 54/54 ok=54 miss=0 zero=0 err=0 t=1.5s rate=37.1/s
+05:51:37 SEGMENT DONE pherc0139-w029 cum_tiles 11398 / 11499 elapsed 319.3
+05:51:39 pherc0139-w043 53/53 ok=53 miss=0 zero=0 err=0 t=1.3s rate=41.2/s
+05:51:39 SEGMENT DONE pherc0139-w043 cum_tiles 11451 / 11499 elapsed 320.6
+05:51:40 pherc0814-46527 48/48 ok=48 miss=0 zero=0 err=0 t=1.5s rate=31.1/s
+05:51:40 SEGMENT DONE pherc0814-46527 cum_tiles 11499 / 11499 elapsed 322.2
+05:51:40 MANIFEST train_tiles 10697 val_groups {'valmask:pherc0139-w016': 19, 'holdout:pherc0139-w043': 53, 'valmask:pherc0814-46527': 15, 'valmask:pherc1667-w029': 26, 'holdout:pherc1667-w031': 247, 'holdout:phercparis4-w09': 466}
+05:51:40 STAGING DONE total 322.2

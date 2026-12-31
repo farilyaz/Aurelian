@@ -1,0 +1,89 @@
+{
+  "ct_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00.zarr/0/",
+  "projection_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_max_22_42.zarr/0/",
+  "crops": [
+    {
+      "origin_yx": [
+        11776,
+        10240
+      ],
+      "shape": [
+        256,
+        256
+      ],
+      "supplied_plane": 32,
+      "native_slab_sha256": "efbafc25e88e4064a8856af30da95b94904aa01ca4898a4e2dca1c96dd831b91",
+      "supplied_sha256": "28651be44f305345bf24725951f01d3d49a73a4a58f2914ecf40bec141bc77ab",
+      "exclusive_range_22_42": {
+        "mean_absolute_error": 0.0,
+        "median_absolute_error": 0.0,
+        "maximum_absolute_error": 0.0,
+        "exact_fraction": 1.0,
+        "correlation": 0.9999999999999999
+      },
+      "inclusive_range_22_42": {
+        "mean_absolute_error": 0.8462982177734375,
+        "median_absolute_error": 0.0,
+        "maximum_absolute_error": 59.0,
+        "exact_fraction": 0.894561767578125,
+        "correlation": 0.9966526840162534
+      }
+    },
+    {
+      "origin_yx": [
+        9728,
+        13312
+      ],
+      "shape": [
+        256,
+        256
+      ],
+      "supplied_plane": 32,
+      "native_slab_sha256": "1a3123df67ce204d767d1aebf32d51ac98b6b5436a7e601bc77c64c8a3dab4f9",
+      "supplied_sha256": "8e08d5c91ed188be5123e0c4364ae5c294b0be0a627aa45c11382db54c1616a9",
+      "exclusive_range_22_42": {
+        "mean_absolute_error": 0.0,
+        "median_absolute_error": 0.0,
+        "maximum_absolute_error": 0.0,
+        "exact_fraction": 1.0,
+        "correlation": 0.9999999999999998
+      },
+      "inclusive_range_22_42": {
+        "mean_absolute_error": 0.306671142578125,
+        "median_absolute_error": 0.0,
+        "maximum_absolute_error": 48.0,
+        "exact_fraction": 0.94879150390625,
+        "correlation": 0.9941012858901296
+      }
+    },
+    {
+      "origin_yx": [
+        7168,
+        13824
+      ],
+      "shape": [
+        256,
+        256
+      ],
+      "supplied_plane": 32,
+      "native_slab_sha256": "fb19eb6ba86676181fa4047d176632ebfc702d3aae4ba56204ba40aa0fb439a7",
+      "supplied_sha256": "8ad93ae6a49a059d75f3a711f4a04c0ae7001604e5d86df6457bc2e8f2c45f73",
+      "exclusive_range_22_42": {
+        "mean_absolute_error": 0.0,
+        "median_absolute_error": 0.0,
+        "maximum_absolute_error": 0.0,
+        "exact_fraction": 1.0,
+        "correlation": 0.9999999999999999
+      },
+      "inclusive_range_22_42": {
+        "mean_absolute_error": 1.0435028076171875,
+        "median_absolute_error": 0.0,
+        "maximum_absolute_error": 32.0,
+        "exact_fraction": 0.8665313720703125,
+        "correlation": 0.9970245043961881
+      }
+    }
+  ],
+  "bytes": 12916753,
+  "scope": "numerical render consistency at three fixed locations; does not verify all ink labels or physical scan metadata"
+}

@@ -1,0 +1,5 @@
+loaded /workspace/ink3d/runs/final_adamw_6h/best_valmask.pt step 21000
+[full-valmask] valmask:pherc0139-w016: n=178146 pos=41253 prev=0.232 AP=0.6372 AUROC=0.8475 bal=0.7776 bal05=0.7290 (0.7s)
+[full-valmask] valmask:pherc0814-46527: n=161051 pos=60127 prev=0.373 AP=0.7107 AUROC=0.8514 bal=0.7809 bal05=0.7582 (0.2s)
+[full-valmask] valmask:pherc1667-w029: n=382353 pos=88034 prev=0.230 AP=0.6917 AUROC=0.8571 bal=0.7842 bal05=0.7842 (0.6s)
+WROTE /workspace/ink3d/runs/final_adamw_6h/final_eval_full_notta.json macro_ap 0.679887295609071

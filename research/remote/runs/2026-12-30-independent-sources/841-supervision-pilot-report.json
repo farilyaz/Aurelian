@@ -1,0 +1,88 @@
+{
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/",
+  "ct_shape": [
+    65,
+    15872,
+    18944
+  ],
+  "coarse_mask_shape": [
+    65,
+    3968,
+    4736
+  ],
+  "mask_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_supervision_mask_v2.zarr",
+  "mask_role": "supervision",
+  "sampling": "seed 9241; first 96 shuffled coarse cells; review mask only; up to three accepted tiles",
+  "forced_origin_coarse_yx": null,
+  "reduction": "native center plane 32, mean 4x4 CT; all 16 pixels reviewed and agreeing label",
+  "ink_fill_policy": "404 chunks use declared Zarr zero fill inside explicitly reviewed mask; other HTTP failures raise",
+  "candidate_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "tiles": [
+    {
+      "origin_native_yx": [
+        11776,
+        10240
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 9057,
+      "blank": 5454,
+      "native_sha256": "13706531bec415f8b0785b3be9b88c6e2d7e6cb8f8978650d2c823fabf83bec4"
+    },
+    {
+      "origin_native_yx": [
+        8704,
+        13824
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 16384,
+      "native_sha256": "b35860f53841091c1acc98bbd537a94801f64196dfd33db5ce75754a1a2c1c70"
+    },
+    {
+      "origin_native_yx": [
+        10240,
+        11776
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 16384,
+      "native_sha256": "62d53350b7db739a6dc2d622e1a345ad2265347e252f1dad6d8a3054b2cd7a65"
+    }
+  ],
+  "bytes": 51143406,
+  "metrics": {
+    "ink": 9057,
+    "blank": 38222,
+    "crops": 3,
+    "metrics": {
+      "context": {
+        "ap": 0.11174597123527336,
+        "balanced_ap": 0.12266455402112673,
+        "auc": 0.15602949498726162
+      },
+      "original": {
+        "ap": 0.15053567436616655,
+        "balanced_ap": 0.16480794093576617,
+        "auc": 0.3509088642933154
+      },
+      "texture": {
+        "ap": 0.3042851345018641,
+        "balanced_ap": 0.3217464814225769,
+        "auc": 0.6277244652090259
+      }
+    }
+  },
+  "limitation": "pilot alignment follows packaged native array coordinates; physical spacing and scan-reference discrepancy unresolved"
+}

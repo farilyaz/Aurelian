@@ -1,0 +1,17 @@
+sheets 25 patches with ink 12212 clean 14566
+250 loss 1.0588 min 2.5
+500 loss 1.0135 min 4.9
+750 loss 1.0285 min 7.2
+1000 loss 1.0589 min 9.5
+1250 loss 1.0195 min 11.9
+1500 loss 1.0251 min 14.1
+1750 loss 1.0325 min 16.5
+2000 loss 1.0167 min 18.8
+2250 loss 1.0067 min 21.1
+2500 loss 1.0245 min 23.4
+2750 loss 1.007 min 25.8
+3000 loss 1.0344 min 28.2
+3250 loss 1.0418 min 30.5
+3500 loss 0.9996 min 32.9
+3750 loss 0.9945 min 35.2
+4000 loss 1.0122 min 37.6

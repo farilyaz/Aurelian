@@ -1,0 +1,70 @@
+{
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/",
+  "ct_shape": [
+    65,
+    15872,
+    18944
+  ],
+  "coarse_mask_shape": [
+    65,
+    3968,
+    4736
+  ],
+  "sampling": "seed 9241; first 96 shuffled coarse cells; review mask only; up to three accepted tiles",
+  "forced_origin_coarse_yx": null,
+  "reduction": "native center plane 32, mean 4x4 CT; all 16 pixels reviewed and agreeing label",
+  "ink_fill_policy": "404 chunks use declared Zarr zero fill inside explicitly reviewed mask; other HTTP failures raise",
+  "candidate_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "tiles": [
+    {
+      "origin_native_yx": [
+        11264,
+        9216
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 16384,
+      "native_sha256": "79cbb73794c1e5d539bfdd0c594329cf4455cd46cbdb9963888b52f4d351124e"
+    },
+    {
+      "origin_native_yx": [
+        10240,
+        17920
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 16384,
+      "native_sha256": "edac1b49a8fa79ee77a979f7a5fb2820239db3c0cf5cd0f48615ea52906374f9"
+    },
+    {
+      "origin_native_yx": [
+        12800,
+        8192
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 16384,
+      "native_sha256": "065c8fda9e54d36521f9bcad5293e90d8472dbcb904ce2a4036486178448e335"
+    }
+  ],
+  "bytes": 51137347,
+  "metrics": {
+    "ink": 0,
+    "blank": 49152,
+    "crops": 3,
+    "metrics": {}
+  },
+  "limitation": "pilot alignment follows packaged native array coordinates; physical spacing and scan-reference discrepancy unresolved"
+}

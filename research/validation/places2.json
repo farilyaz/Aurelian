@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "scroll": "PHerc0814",
+  "trace": "dl_tr/PHerc0814_20250928235953.npy",
+  "ink": "dl_tr/PHerc0814_20250928235953.tif",
+  "r": 64,
+  "c": 112,
+  "vid": "20250804134230",
+  "ct": "PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 2,
+  "scroll": "PHerc0814",
+  "trace": "dl_tr/PHerc0814_20250925161630.npy",
+  "ink": "dl_tr/PHerc0814_20250925161630.tif",
+  "r": 76,
+  "c": 664,
+  "vid": "20250804134230",
+  "ct": "PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 6,
+  "scroll": "PHerc1447",
+  "trace": "w1447/w017.npy",
+  "ink": "p1447/w017.png",
+  "r": 36,
+  "c": 120,
+  "vid": "20250521151220",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 7,
+  "scroll": "PHerc0841",
+  "trace": "w841/w000.npy",
+  "ink": "p841/w000.jpg",
+  "r": 76,
+  "c": 164,
+  "vid": "20250821151531",
+  "ct": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 8,
+  "scroll": "PHerc0211",
+  "trace": "dl_tr/PHerc0211_20261028201525.npy",
+  "ink": "dl_tr/PHerc0211_20261028201525.tif",
+  "r": 20,
+  "c": 216,
+  "vid": "20250821151803",
+  "ct": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 9,
+  "scroll": "PHerc0841",
+  "trace": "w841/w100.npy",
+  "ink": "p841/w100.jpg",
+  "r": 156,
+  "c": 56,
+  "vid": "20250821151531",
+  "ct": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 10,
+  "scroll": "PHerc1447",
+  "trace": "w1447/w017.npy",
+  "ink": "p1447/w017.png",
+  "r": 80,
+  "c": 20,
+  "vid": "20250521151220",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 12,
+  "scroll": "PHerc1447",
+  "trace": "w1447/w016.npy",
+  "ink": "p1447/w016.png",
+  "r": 100,
+  "c": 164,
+  "vid": "20250521151220",
+  "ct": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ },
+ {
+  "n": 16,
+  "scroll": "PHerc0841",
+  "trace": "w841/w200.npy",
+  "ink": "p841/w200.jpg",
+  "r": 24,
+  "c": 40,
+  "vid": "20250821151531",
+  "ct": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/"
+ }
+]

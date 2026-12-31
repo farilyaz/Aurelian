@@ -1,0 +1,19 @@
+2026-12-31T05:35:25Z auto_close2 start pod=ymh3a3f41on6va waiting /workspace/ink3d/runs/final_adamw_6h/ENSEMBLE_DONE
+2026-12-31T05:35:26Z state: TRAIN_RUNNING
+2026-12-31T05:58:55Z state: TRAIN_RUNNING HAS_BEST
+2026-12-31T09:00:40Z state: EXECERR RuntimeError("exec HTTP 503: {'detail': 'Command execution is temporarily unavailable. Please try again.', 'status': 503, 'title': 'Service Unavailable'}")
+2026-12-31T09:01:50Z state: TRAIN_RUNNING HAS_BEST
+2026-12-31T09:03:00Z state: EXECERR JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+2026-12-31T09:04:01Z state: TRAIN_RUNNING HAS_BEST
+2026-12-31T09:05:13Z state: EXECERR JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+2026-12-31T09:06:14Z state: TRAIN_RUNNING HAS_BEST
+2026-12-31T11:55:33Z state: FINALIZATION_DONE TRAIN_RUNNING HAS_BEST
+2026-12-31T11:56:34Z state: FINALIZATION_DONE FULL_EVAL_DONE TRAIN_RUNNING HAS_BEST
+2026-12-31T11:57:36Z state: ENSEMBLE_DONE FINALIZATION_DONE FULL_EVAL_DONE TRAIN_RUNNING HAS_BEST
+2026-12-31T11:57:36Z ENSEMBLE_DONE detected
+2026-12-31T11:57:51Z found 54 files
+2026-12-31T12:01:53Z downloaded 49 files 52745001 bytes failed 0: []
+2026-12-31T12:01:54Z pods before terminate: {"ymh3a3f41on6va": {"id": "ymh3a3f41on6va", "name": "ink3d-a4000-retry2", "status": "RUNNING", "cost": 0.19}, "3lo4fzf7xivo8o": {"id": "3lo4fzf7xivo8o", "name": "papyrus-cuda-replica-0-rtx-3090", "status": "EXITED", "cost": 0.22}, "xe779it4hwei4j": {"id": "xe779it4hwei4j", "name": "papyrus-gpu-replication", "status": "EXITED", "cost": 0.2}, "3hk5lnxhsj2vr5": {"id": "3hk5lnxhsj2vr5", "name": "pag1000-ink-train", "status": "EXITED", "cost": 0.72}, "m8p32or7ddrqc4": {"id": "m8p32or7ddrqc4", "name": "stardust-10k-test", "status": "RUNNING", "cost": 0.34}}
+2026-12-31T12:01:54Z terminate own pod ymh3a3f41on6va: HTTP 204 {}
+2026-12-31T12:02:00Z pods after terminate: {"3lo4fzf7xivo8o": {"id": "3lo4fzf7xivo8o", "name": "papyrus-cuda-replica-0-rtx-3090", "status": "EXITED", "cost": 0.22}, "xe779it4hwei4j": {"id": "xe779it4hwei4j", "name": "papyrus-gpu-replication", "status": "EXITED", "cost": 0.2}, "3hk5lnxhsj2vr5": {"id": "3hk5lnxhsj2vr5", "name": "pag1000-ink-train", "status": "EXITED", "cost": 0.72}, "m8p32or7ddrqc4": {"id": "m8p32or7ddrqc4", "name": "stardust-10k-test", "status": "RUNNING", "cost": 0.34}}
+2026-12-31T12:02:00Z AUTO_CLOSE2_DONE {"downloaded_files": 49, "downloaded_bytes": 52745001, "critical_ok": true, "terminated": true, "own_pod_still_running": false, "stardust_untouched": true}

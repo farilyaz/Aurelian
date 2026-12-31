@@ -1,0 +1,12 @@
+{
+  "purpose": "validation selection",
+  "weights_sha256": "67e7671bf3147f83ee0f35753db818908b18340db14c5e31b34d866cc26df90a",
+  "manifest_sha256": "b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c",
+  "best_step": 6750,
+  "range_on_one_training_cube": [
+    1.1296623636525283e-09,
+    0.9907659292221069
+  ],
+  "warnings": [],
+  "gpu_authorized": false
+}

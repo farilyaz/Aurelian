@@ -1,0 +1,388 @@
+{
+  "stage": "probe",
+  "totals": {
+    "unique_tiles": 550,
+    "executed_tiles": 550,
+    "batches": 550,
+    "output_bytes": 335544320,
+    "padded_output_bytes": 377487360,
+    "input_tile_bytes": 486604800,
+    "unique_source_bytes": 637534208,
+    "uncached_source_bytes": 5351931904,
+    "mac_total": 1333844582400,
+    "peak_planning_bytes": 989855744,
+    "peak_accumulator_bytes": 56623104
+  },
+  "regions": [
+    {
+      "scroll": "PHerc0125",
+      "id": "20250821151825",
+      "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/0/.zarray",
+      "um": 9.362,
+      "shape": [
+        20840,
+        8387,
+        8387
+      ],
+      "metadata_sha256": "ae9b954b9e3c9155a39c716afab5b133eb87d546a4b6dc6ded77abae4c71c613",
+      "mode": "blend",
+      "fmt": "f32",
+      "block": 288,
+      "batch": 1,
+      "roi": [
+        [
+          17238,
+          17494
+        ],
+        [
+          5742,
+          5998
+        ],
+        [
+          4065,
+          4321
+        ]
+      ],
+      "extent": [
+        256,
+        256,
+        256
+      ],
+      "reference_tiles": 100,
+      "unique_tiles": 100,
+      "executed_tiles": 100,
+      "batches": 100,
+      "input_tile_bytes": 88473600,
+      "unique_source_chunks": 48,
+      "unique_source_bytes": 100663296,
+      "uncached_source_bytes": 805306368,
+      "source_chunks": [
+        128,
+        128,
+        128
+      ],
+      "read_bounds": [
+        [
+          17208,
+          17520
+        ],
+        [
+          5688,
+          6072
+        ],
+        [
+          4032,
+          4416
+        ]
+      ],
+      "output_bytes": 67108864,
+      "output_chunks": [
+        72,
+        256,
+        256
+      ],
+      "output_writes": 4,
+      "padded_output_bytes": 75497472,
+      "accumulator_bound_bytes": 56623104,
+      "ram_planning_bytes": 855638016,
+      "mac_per_tile": 2425171968,
+      "mac_total": 242517196800
+    },
+    {
+      "scroll": "PHerc0191",
+      "id": "20250821151635",
+      "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/0/.zarray",
+      "um": 9.362,
+      "shape": [
+        18977,
+        8387,
+        8387
+      ],
+      "metadata_sha256": "0b44cc0ee481c25d50f6817dcab06a642fd1a2b87bd704459f0569e49ca40d34",
+      "mode": "blend",
+      "fmt": "f32",
+      "block": 288,
+      "batch": 1,
+      "roi": [
+        [
+          15686,
+          15942
+        ],
+        [
+          5742,
+          5998
+        ],
+        [
+          4065,
+          4321
+        ]
+      ],
+      "extent": [
+        256,
+        256,
+        256
+      ],
+      "reference_tiles": 125,
+      "unique_tiles": 125,
+      "executed_tiles": 125,
+      "batches": 125,
+      "input_tile_bytes": 110592000,
+      "unique_source_chunks": 64,
+      "unique_source_bytes": 134217728,
+      "uncached_source_bytes": 1073741824,
+      "source_chunks": [
+        128,
+        128,
+        128
+      ],
+      "read_bounds": [
+        [
+          15624,
+          16008
+        ],
+        [
+          5688,
+          6072
+        ],
+        [
+          4032,
+          4416
+        ]
+      ],
+      "output_bytes": 67108864,
+      "output_chunks": [
+        72,
+        256,
+        256
+      ],
+      "output_writes": 4,
+      "padded_output_bytes": 75497472,
+      "accumulator_bound_bytes": 56623104,
+      "ram_planning_bytes": 855638016,
+      "mac_per_tile": 2425171968,
+      "mac_total": 303146496000
+    },
+    {
+      "scroll": "PHerc0211",
+      "id": "20250821151803",
+      "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/.zarray",
+      "um": 9.362,
+      "shape": [
+        19416,
+        7948,
+        7948
+      ],
+      "metadata_sha256": "c754c949661243c8e60a4b3212d924882908f480c8249d8f9557eb83c84856c4",
+      "mode": "blend",
+      "fmt": "f32",
+      "block": 288,
+      "batch": 1,
+      "roi": [
+        [
+          16052,
+          16308
+        ],
+        [
+          5435,
+          5691
+        ],
+        [
+          3846,
+          4102
+        ]
+      ],
+      "extent": [
+        256,
+        256,
+        256
+      ],
+      "reference_tiles": 100,
+      "unique_tiles": 100,
+      "executed_tiles": 100,
+      "batches": 100,
+      "input_tile_bytes": 88473600,
+      "unique_source_chunks": 64,
+      "unique_source_bytes": 134217728,
+      "uncached_source_bytes": 1207959552,
+      "source_chunks": [
+        128,
+        128,
+        128
+      ],
+      "read_bounds": [
+        [
+          15984,
+          16368
+        ],
+        [
+          5400,
+          5784
+        ],
+        [
+          3816,
+          4128
+        ]
+      ],
+      "output_bytes": 67108864,
+      "output_chunks": [
+        72,
+        256,
+        256
+      ],
+      "output_writes": 4,
+      "padded_output_bytes": 75497472,
+      "accumulator_bound_bytes": 56623104,
+      "ram_planning_bytes": 855638016,
+      "mac_per_tile": 2425171968,
+      "mac_total": 242517196800
+    },
+    {
+      "scroll": "PHerc0268",
+      "id": "20251110183117",
+      "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked.zarr/0/.zarray",
+      "um": 8.64,
+      "shape": [
+        14833,
+        12145,
+        12145
+      ],
+      "metadata_sha256": "b792d52773157be52423d952dbb54af27b9862dfed13649bde3d0bbd44c6fd8e",
+      "mode": "blend",
+      "fmt": "f32",
+      "block": 288,
+      "batch": 1,
+      "roi": [
+        [
+          12232,
+          12488
+        ],
+        [
+          8373,
+          8629
+        ],
+        [
+          5944,
+          6200
+        ]
+      ],
+      "extent": [
+        256,
+        256,
+        256
+      ],
+      "reference_tiles": 125,
+      "unique_tiles": 125,
+      "executed_tiles": 125,
+      "batches": 125,
+      "input_tile_bytes": 110592000,
+      "unique_source_chunks": 64,
+      "unique_source_bytes": 134217728,
+      "uncached_source_bytes": 1207959552,
+      "source_chunks": [
+        128,
+        128,
+        128
+      ],
+      "read_bounds": [
+        [
+          12168,
+          12552
+        ],
+        [
+          8280,
+          8664
+        ],
+        [
+          5904,
+          6288
+        ]
+      ],
+      "output_bytes": 67108864,
+      "output_chunks": [
+        72,
+        256,
+        256
+      ],
+      "output_writes": 4,
+      "padded_output_bytes": 75497472,
+      "accumulator_bound_bytes": 56623104,
+      "ram_planning_bytes": 855638016,
+      "mac_per_tile": 2425171968,
+      "mac_total": 303146496000
+    },
+    {
+      "scroll": "PHerc0800",
+      "id": "20250521135224",
+      "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0/.zarray",
+      "um": 8.64,
+      "shape": [
+        24298,
+        9867,
+        9867
+      ],
+      "metadata_sha256": "0dc78ab465bc614b960cfb86b235e6405ed8e54efc450eb7d1e7d213f5409d18",
+      "mode": "blend",
+      "fmt": "f32",
+      "block": 288,
+      "batch": 1,
+      "roi": [
+        [
+          20120,
+          20376
+        ],
+        [
+          6778,
+          7034
+        ],
+        [
+          4805,
+          5061
+        ]
+      ],
+      "extent": [
+        256,
+        256,
+        256
+      ],
+      "reference_tiles": 100,
+      "unique_tiles": 100,
+      "executed_tiles": 100,
+      "batches": 100,
+      "input_tile_bytes": 88473600,
+      "unique_source_chunks": 64,
+      "unique_source_bytes": 134217728,
+      "uncached_source_bytes": 1056964608,
+      "source_chunks": [
+        128,
+        128,
+        128
+      ],
+      "read_bounds": [
+        [
+          20088,
+          20400
+        ],
+        [
+          6696,
+          7080
+        ],
+        [
+          4752,
+          5136
+        ]
+      ],
+      "output_bytes": 67108864,
+      "output_chunks": [
+        72,
+        256,
+        256
+      ],
+      "output_writes": 4,
+      "padded_output_bytes": 75497472,
+      "accumulator_bound_bytes": 56623104,
+      "ram_planning_bytes": 855638016,
+      "mac_per_tile": 2425171968,
+      "mac_total": 242517196800
+    }
+  ]
+}

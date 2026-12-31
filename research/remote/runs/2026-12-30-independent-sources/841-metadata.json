@@ -1,0 +1,460 @@
+[
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00.zarr/.zattrs",
+    "metadata": {
+      "canvas_size": [
+        18944,
+        15872
+      ],
+      "chunk_size": [
+        65,
+        128,
+        128
+      ],
+      "multiscales": [
+        {
+          "axes": [
+            {
+              "name": "z",
+              "type": "space"
+            },
+            {
+              "name": "y",
+              "type": "space"
+            },
+            {
+              "name": "x",
+              "type": "space"
+            }
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "type": "scale"
+                },
+                {
+                  "translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "type": "translation"
+                }
+              ],
+              "path": "0"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    2.0,
+                    2.0
+                  ],
+                  "type": "scale"
+                },
+                {
+                  "translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "type": "translation"
+                }
+              ],
+              "path": "1"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    4.0,
+                    4.0
+                  ],
+                  "type": "scale"
+                },
+                {
+                  "translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "type": "translation"
+                }
+              ],
+              "path": "2"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    8.0,
+                    8.0
+                  ],
+                  "type": "scale"
+                },
+                {
+                  "translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "type": "translation"
+                }
+              ],
+              "path": "3"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    16.0,
+                    16.0
+                  ],
+                  "type": "scale"
+                },
+                {
+                  "translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "type": "translation"
+                }
+              ],
+              "path": "4"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    32.0,
+                    32.0
+                  ],
+                  "type": "scale"
+                },
+                {
+                  "translation": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "type": "translation"
+                }
+              ],
+              "path": "5"
+            }
+          ],
+          "metadata": {
+            "downsampling_method": "mean"
+          },
+          "name": "render",
+          "version": "0.4"
+        }
+      ],
+      "note_axes_order": "ZYX (slice, row, col)",
+      "num_slices": 65,
+      "slice_step": 1.0,
+      "source_group": 0,
+      "source_zarr": "/volpkgs/volumes/s3_volumes/esrf/20250717/sam2long-16xdown/SCROLLS_HEL_2.403um_77keV_0.22m_PHerc_0841_B_TA3_0001_masked.zarr/"
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00.zarr/0/.zarray",
+    "metadata": {
+      "chunks": [
+        65,
+        128,
+        128
+      ],
+      "compressor": null,
+      "dimension_separator": ".",
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        65,
+        15872,
+        18944
+      ],
+      "zarr_format": 2
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_inklabels.zarr/.zattrs",
+    "metadata": {
+      "multiscales": [
+        {
+          "axes": [
+            {
+              "name": "z",
+              "type": "space"
+            },
+            {
+              "name": "y",
+              "type": "space"
+            },
+            {
+              "name": "x",
+              "type": "space"
+            }
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "0"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    2.0,
+                    2.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "1"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    4.0,
+                    4.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "2"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    8.0,
+                    8.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "3"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    16.0,
+                    16.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "4"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    32.0,
+                    32.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "5"
+            }
+          ],
+          "name": "w00_inklabels",
+          "version": "0.4"
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_inklabels.zarr/0/.zarray",
+    "metadata": {
+      "chunks": [
+        65,
+        128,
+        128
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 5,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dimension_separator": "/",
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        65,
+        15872,
+        18944
+      ],
+      "zarr_format": 2
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_inklabels_v2.zarr/.zattrs",
+    "metadata": {
+      "multiscales": [
+        {
+          "axes": [
+            {
+              "name": "z",
+              "type": "space"
+            },
+            {
+              "name": "y",
+              "type": "space"
+            },
+            {
+              "name": "x",
+              "type": "space"
+            }
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "0"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    2.0,
+                    2.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "1"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    4.0,
+                    4.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "2"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    8.0,
+                    8.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "3"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    16.0,
+                    16.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "4"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    32.0,
+                    32.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "5"
+            }
+          ],
+          "name": "w00_inklabels_v2",
+          "version": "0.4"
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_inklabels_v2.zarr/0/.zarray",
+    "metadata": {
+      "chunks": [
+        65,
+        128,
+        128
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 3,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dimension_separator": "/",
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        65,
+        15872,
+        18944
+      ],
+      "zarr_format": 2
+    }
+  }
+]

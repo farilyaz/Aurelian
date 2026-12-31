@@ -1,0 +1,224 @@
+{
+ "finished_utc": "2026-12-31T05:20:53Z",
+ "downloaded_files": 0,
+ "downloaded_bytes": 0,
+ "download_failures": [
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/ENSEMBLE_DONE",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/FINALIZATION_DONE",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/FULL_EVAL_DONE",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/best_valmask.pt",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/ensemble_final_tta.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/ensemble_final_tta.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/ensemble_selection.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-030000.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-030000.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-060000.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-060000.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-090000.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-090000.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-120000.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_step-120000.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/eval_trajectory.csv",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_best_notta.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_best_notta.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_best_tta.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_best_tta.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_full_notta.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_full_notta.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_full_tta.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_full_tta.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_last_tta.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_eval_last_tta.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/final_metrics.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/history.jsonl",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/last.pt",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/log.txt",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/samples_tta/holdout_pherc0139-w043__r34_c16.png",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/samples_tta/holdout_pherc1667-w031__r37_c14.png",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/samples_tta/holdout_phercparis4-w09__r11_c61.png",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/samples_tta/valmask_pherc0139-w016__r40_c15.png",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/samples_tta/valmask_pherc0814-46527__r14_c5.png",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/samples_tta/valmask_pherc1667-w029__r25_c55.png",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/summarize.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/summary.json",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ],
+  [
+   "/workspace/ink3d/runs/final_adamw_6h/train_stdout.log",
+   "RuntimeError(\"exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}\")"
+  ]
+ ],
+ "terminate_http": 204,
+ "pods_before": {
+  "o6u6lhsfwja4z0": {
+   "id": "o6u6lhsfwja4z0",
+   "name": "ink3d-a4000-train",
+   "status": "EXITED",
+   "cost": 0.17
+  },
+  "3lo4fzf7xivo8o": {
+   "id": "3lo4fzf7xivo8o",
+   "name": "papyrus-cuda-replica-0-rtx-3090",
+   "status": "EXITED",
+   "cost": 0.22
+  },
+  "xe779it4hwei4j": {
+   "id": "xe779it4hwei4j",
+   "name": "papyrus-gpu-replication",
+   "status": "EXITED",
+   "cost": 0.2
+  },
+  "3hk5lnxhsj2vr5": {
+   "id": "3hk5lnxhsj2vr5",
+   "name": "pag1000-ink-train",
+   "status": "EXITED",
+   "cost": 0.72
+  },
+  "m8p32or7ddrqc4": {
+   "id": "m8p32or7ddrqc4",
+   "name": "stardust-10k-test",
+   "status": "RUNNING",
+   "cost": 0.34
+  }
+ },
+ "pods_after": {
+  "3lo4fzf7xivo8o": {
+   "id": "3lo4fzf7xivo8o",
+   "name": "papyrus-cuda-replica-0-rtx-3090",
+   "status": "EXITED",
+   "cost": 0.22
+  },
+  "xe779it4hwei4j": {
+   "id": "xe779it4hwei4j",
+   "name": "papyrus-gpu-replication",
+   "status": "EXITED",
+   "cost": 0.2
+  },
+  "3hk5lnxhsj2vr5": {
+   "id": "3hk5lnxhsj2vr5",
+   "name": "pag1000-ink-train",
+   "status": "EXITED",
+   "cost": 0.72
+  },
+  "m8p32or7ddrqc4": {
+   "id": "m8p32or7ddrqc4",
+   "name": "stardust-10k-test",
+   "status": "RUNNING",
+   "cost": 0.34
+  }
+ },
+ "own_pod_still_running": false,
+ "stardust_untouched": true
+}

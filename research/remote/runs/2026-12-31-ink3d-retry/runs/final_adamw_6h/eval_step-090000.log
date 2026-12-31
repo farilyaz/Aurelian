@@ -1,0 +1,8 @@
+loaded /workspace/ink3d/runs/final_adamw_6h/step-090000.pt step 90000 params 6320130
+[final] valmask:pherc0139-w016: n=166028 pos=41253 AP=0.5288 AUROC=0.6724 bal=0.6750 bal05=0.6597 meanP+=0.444 meanP-=0.266 (0.6s)
+[final] holdout:pherc0139-w043: n=433168 pos=193692 AP=0.8245 AUROC=0.8451 bal=0.7752 bal05=0.7742 meanP+=0.645 meanP-=0.333 (0.6s)
+[final] valmask:pherc0814-46527: n=148727 pos=60127 AP=0.8174 AUROC=0.8557 bal=0.7675 bal05=0.7254 meanP+=0.540 meanP-=0.280 (0.2s)
+[final] valmask:pherc1667-w029: n=278055 pos=88034 AP=0.8040 AUROC=0.8921 bal=0.8355 bal05=0.7754 meanP+=0.586 meanP-=0.274 (0.3s)
+[final] holdout:pherc1667-w031: n=2621780 pos=624019 AP=0.6710 AUROC=0.7967 bal=0.7455 bal05=0.7246 meanP+=0.518 meanP-=0.260 (2.9s)
+[final] holdout:phercparis4-w09: n=5238005 pos=1487875 AP=0.8716 AUROC=0.9415 bal=0.8754 bal05=0.8665 meanP+=0.678 meanP-=0.279 (5.7s)
+WROTE /workspace/ink3d/runs/final_adamw_6h/eval_step-090000.json

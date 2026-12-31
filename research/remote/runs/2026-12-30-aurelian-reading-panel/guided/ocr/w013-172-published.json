@@ -1,0 +1,293 @@
+{
+  "note": "Model output: letter hypotheses from a learned line reader, not a reading. A papyrologist decides what is legible.",
+  "schema": 1,
+  "reader": {
+    "module": "kit.letterread",
+    "version": "0.4.1"
+  },
+  "weights": {
+    "name": "letters-v2-real",
+    "file": "letters-v2-real-step030000.npz",
+    "sha256": "44946dadf0195ddb565f097acec0dd1d777af9b6c66d83995c1f4497aa587477",
+    "format": "linenet-v1"
+  },
+  "seed": 601,
+  "engine": "linenet",
+  "letter_px": 172.0,
+  "working_scale": 0.09302,
+  "deskew_deg": 0.0,
+  "p_min": 0.849,
+  "lines": [
+    {
+      "line": 0,
+      "column": 0,
+      "y": 91.8,
+      "ink_only": "·Α·Ν·",
+      "letters": [
+        {
+          "glyph": "Κ",
+          "p": 0.494,
+          "kept": false,
+          "box": [
+            5.8,
+            177.8,
+            77.4,
+            223.6
+          ]
+        },
+        {
+          "glyph": "Α",
+          "p": 0.996,
+          "kept": true,
+          "box": [
+            5.8,
+            177.8,
+            292.4,
+            438.6
+          ]
+        },
+        {
+          "glyph": "Ω",
+          "p": 0.825,
+          "kept": false,
+          "box": [
+            5.8,
+            177.8,
+            851.4,
+            997.6
+          ]
+        },
+        {
+          "glyph": "Ν",
+          "p": 1.0,
+          "kept": true,
+          "box": [
+            5.8,
+            177.8,
+            1109.4,
+            1255.6
+          ]
+        },
+        {
+          "glyph": "Θ",
+          "p": 0.435,
+          "kept": false,
+          "box": [
+            5.8,
+            177.8,
+            1367.4,
+            1513.6
+          ]
+        }
+      ],
+      "n_kept": 2,
+      "chance": 0.42
+    },
+    {
+      "line": 1,
+      "column": 0,
+      "y": 414.2,
+      "ink_only": "ΝΤ·ϹϹ·",
+      "letters": [
+        {
+          "glyph": "Ν",
+          "p": 0.997,
+          "kept": true,
+          "box": [
+            328.2,
+            500.2,
+            163.4,
+            309.6
+          ]
+        },
+        {
+          "glyph": "Τ",
+          "p": 0.994,
+          "kept": true,
+          "box": [
+            328.2,
+            500.2,
+            550.4,
+            696.6
+          ]
+        },
+        {
+          "glyph": "Ι",
+          "p": 0.385,
+          "kept": false,
+          "box": [
+            328.2,
+            500.2,
+            808.4,
+            954.6
+          ]
+        },
+        {
+          "glyph": "Ϲ",
+          "p": 0.863,
+          "kept": true,
+          "box": [
+            328.2,
+            500.2,
+            937.4,
+            1083.6
+          ]
+        },
+        {
+          "glyph": "Ϲ",
+          "p": 0.981,
+          "kept": true,
+          "box": [
+            328.2,
+            500.2,
+            1152.4,
+            1298.6
+          ]
+        },
+        {
+          "glyph": "Τ",
+          "p": 0.731,
+          "kept": false,
+          "box": [
+            328.2,
+            500.2,
+            1367.4,
+            1513.6
+          ]
+        }
+      ],
+      "n_kept": 4,
+      "chance": 0.42
+    }
+  ],
+  "columns": [
+    {
+      "x0": 0.0,
+      "x1": 1537.2,
+      "deskew_deg": 0.0,
+      "deskew_at_limit": false,
+      "lines": 2,
+      "control": {
+        "letters_kept": 6,
+        "null_letters_kept": [
+          1,
+          1,
+          0,
+          0,
+          3,
+          0
+        ],
+        "min_letters": 10,
+        "ratio": 2.0,
+        "status": "too_few",
+        "status_text": "Too few confident letters to judge (fewer than 10).",
+        "chance": 0.83
+      }
+    }
+  ],
+  "control": {
+    "letters_kept": 6,
+    "null_letters_kept": [
+      1,
+      1,
+      0,
+      0,
+      3,
+      0
+    ],
+    "nulls": [
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 1
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 1
+      },
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 0
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 0
+      },
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 3
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 0
+      }
+    ],
+    "verdict": "more confident letters than every null, but within a factor of three",
+    "min_letters": 10,
+    "ratio": 2.0,
+    "status": "too_few",
+    "status_text": "Too few confident letters to judge (fewer than 10)."
+  },
+  "input_shape": [
+    512,
+    1536
+  ],
+  "input_scale": 1,
+  "letter_px_from": "given",
+  "letter_px_estimated": false,
+  "deskew_max_deg": 6.0,
+  "shear_fill": 0.0,
+  "polarity": {
+    "asked": "bright",
+    "used": "bright",
+    "background": 0.014,
+    "trial": {
+      "rule": "auto: the image is read quickly as bright ink and as dark ink (one step of the scale search: up to 8 lines at the letter size, 2 nulls each), and the polarity whose letters kept exceed its own largest null by more is used; bright on a tie",
+      "letter_px": 172.0,
+      "bright": {
+        "letters_kept": 5,
+        "null_letters_kept": [
+          2,
+          0
+        ],
+        "margin": 3,
+        "status": "too_few"
+      },
+      "dark": {
+        "letters_kept": 0,
+        "null_letters_kept": [
+          1,
+          1
+        ],
+        "margin": -1,
+        "status": "none"
+      },
+      "choice": "bright"
+    }
+  },
+  "options": {
+    "letter_px": 172,
+    "polarity": "bright",
+    "nulls": 6,
+    "seed": 601,
+    "deskew_deg": 6.0,
+    "lines": [
+      91.80000000000018,
+      414.1999999999998
+    ],
+    "p_min": null,
+    "null_rate": 0.05,
+    "lm_weight": null,
+    "beam": 32,
+    "scale_search": false,
+    "columns": 1,
+    "input_scale": 1,
+    "letter_px_fallback": false,
+    "min_letters": 10,
+    "shear_fill": null,
+    "lm": null,
+    "rotate": 0,
+    "mirror": false,
+    "orientation": false,
+    "control_map": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "rotate",
+  "device": "cuda",
+  "requested": 8544,
+  "completed": 8544,
+  "train_crops": 1068,
+  "elapsed_seconds": 126.96850922890007,
+  "updates_per_second": 67.29227626510753,
+  "best_validation_loss": 1.4001963138580322
+}

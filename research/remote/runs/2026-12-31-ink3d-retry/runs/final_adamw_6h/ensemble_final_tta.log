@@ -1,0 +1,24 @@
+available checkpoints: ['best_valmask.pt', 'last.pt', 'step-030000.pt', 'step-060000.pt', 'step-090000.pt', 'step-120000.pt', 'step-150000.pt']
+[ensemble-select] best models=['best_valmask.pt'] valmask_AP=0.7448 AUROC=0.8602 bal=0.7844 (1.5s)
+[ensemble-select] last models=['last.pt'] valmask_AP=0.6876 AUROC=0.7970 bal=0.7367 (0.7s)
+[ensemble-select] best+last models=['best_valmask.pt', 'last.pt'] valmask_AP=0.7506 AUROC=0.8597 bal=0.7773 (0.8s)
+[ensemble-select] steps_all models=['step-030000.pt', 'step-060000.pt', 'step-090000.pt', 'step-120000.pt', 'step-150000.pt'] valmask_AP=0.7422 AUROC=0.8215 bal=0.7641 (1.1s)
+[ensemble-select] steps_last2 models=['step-120000.pt', 'step-150000.pt'] valmask_AP=0.7015 AUROC=0.8085 bal=0.7477 (0.8s)
+[ensemble-select] steps_last3 models=['step-090000.pt', 'step-120000.pt', 'step-150000.pt'] valmask_AP=0.7114 AUROC=0.8117 bal=0.7594 (0.9s)
+[ensemble-select] single_step-030000 models=['step-030000.pt'] valmask_AP=0.7294 AUROC=0.8141 bal=0.7597 (0.7s)
+[ensemble-select] single_step-060000 models=['step-060000.pt'] valmask_AP=0.6919 AUROC=0.7950 bal=0.7459 (0.7s)
+[ensemble-select] single_step-090000 models=['step-090000.pt'] valmask_AP=0.7168 AUROC=0.8068 bal=0.7593 (0.7s)
+[ensemble-select] single_step-120000 models=['step-120000.pt'] valmask_AP=0.6999 AUROC=0.8057 bal=0.7445 (0.7s)
+[ensemble-select] single_step-150000 models=['step-150000.pt'] valmask_AP=0.6969 AUROC=0.8079 bal=0.7498 (0.7s)
+[ensemble-select] all models=['best_valmask.pt', 'last.pt', 'step-030000.pt', 'step-060000.pt', 'step-090000.pt', 'step-120000.pt', 'step-150000.pt'] valmask_AP=0.7548 AUROC=0.8484 bal=0.7675 (1.3s)
+CHOSEN all ['best_valmask.pt', 'last.pt', 'step-030000.pt', 'step-060000.pt', 'step-090000.pt', 'step-120000.pt', 'step-150000.pt']
+[ensemble-final] valmask:pherc0139-w016: AP=0.4907 AUROC=0.7043 bal=0.6395 (0.9s)
+[ensemble-final] holdout:pherc0139-w043: AP=0.7076 AUROC=0.7475 bal=0.6740 (2.5s)
+[ensemble-final] valmask:pherc0814-46527: AP=0.7506 AUROC=0.7896 bal=0.7112 (0.7s)
+[ensemble-final] valmask:pherc1667-w029: AP=0.6396 AUROC=0.7985 bal=0.7276 (1.2s)
+[ensemble-final] holdout:pherc1667-w031: AP=0.5768 AUROC=0.7994 bal=0.7213 (11.8s)
+[ensemble-final] holdout:phercparis4-w09: AP=0.6806 AUROC=0.8535 bal=0.7781 (22.9s)
+[ensemble-fullval] valmask:pherc0139-w016: n=178146 pos=41253 AP=0.4816 AUROC=0.7117
+[ensemble-fullval] valmask:pherc0814-46527: n=161051 pos=60127 AP=0.7113 AUROC=0.7622
+[ensemble-fullval] valmask:pherc1667-w029: n=382353 pos=88034 AP=0.5708 AUROC=0.8019
+WROTE /workspace/ink3d/runs/final_adamw_6h/ensemble_final_tta.json chosen all valmask_AP 0.6269684715666077 holdout_AP 0.6550187391604578 fullval_AP 0.5879086025963954

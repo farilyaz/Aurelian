@@ -1,0 +1,12 @@
+{
+  "segment": "w013",
+  "reader_rows": [
+    91.80000000000018,
+    414.1999999999998
+  ],
+  "origin_yx": [
+    4224,
+    384
+  ],
+  "reference_map_sha256": "03f5c756a6cec903f4891ef3675c233ae581510f9fa0ea9a637abf8c3d317bb9"
+}

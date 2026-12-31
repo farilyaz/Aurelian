@@ -1,0 +1,9 @@
+PHerc0139 registration {'n': 200, 'median_r': 0.9956750344926444, 'p10_r': 0.9625036993203132, 'median_lag': 0.0} 0.04961567076943818
+PHerc0139 crop 1 {'origin_zyx': [4438, 2448, 3100], 'ink': 109, 'blank': 901}
+PHerc0139 crop 2 {'origin_zyx': [4590, 2857, 4262], 'ink': 0, 'blank': 959}
+PHerc0139 crop 3 {'origin_zyx': [4409, 2480, 3731], 'ink': 686, 'blank': 325}
+PHerc0139 crop 4 {'origin_zyx': [4369, 2637, 4074], 'ink': 0, 'blank': 1010}
+PHerc0139 crop 5 {'origin_zyx': [7493, 4605, 3079], 'ink': 15, 'blank': 999}
+PHerc0139 crop 6 {'origin_zyx': [4689, 2512, 2854], 'ink': 596, 'blank': 425}
+PHerc0139 crop 7 {'origin_zyx': [4648, 2533, 3872], 'ink': 0, 'blank': 1017}
+PHerc0139 crop 8 {'origin_zyx': [4685, 2484, 3109], 'ink': 0, 'blank': 1014}

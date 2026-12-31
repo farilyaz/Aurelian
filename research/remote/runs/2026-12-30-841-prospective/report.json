@@ -1,0 +1,243 @@
+{
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/",
+  "ct_shape": [
+    65,
+    15872,
+    18944
+  ],
+  "coarse_mask_shape": [
+    65,
+    3968,
+    4736
+  ],
+  "mask_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_supervision_mask_v2.zarr",
+  "mask_role": "supervision",
+  "sampling": {
+    "seed": 83017,
+    "max_candidate_cells": 192,
+    "max_accepted_crops": 6
+  },
+  "protocol_sha256": "cf8b058f84779e97dc95b6236fc996dd39b6ccb72029faa698731bc969de7610",
+  "transport_resume": true,
+  "current_attempt_cap_mib": 128,
+  "cumulative_transfer_bound_mib": 384,
+  "transport_note": "connection reset; resumed after last saved accepted crop; prior attempt byte count unavailable",
+  "forced_origin_coarse_yx": null,
+  "reduction": "native center plane 32, mean 4x4 CT; all 16 pixels reviewed and agreeing label",
+  "ink_fill_policy": "404 chunks use declared Zarr zero fill inside explicitly reviewed mask; other HTTP failures raise",
+  "candidate_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "tiles": [
+    {
+      "origin_native_yx": [
+        9728,
+        13312
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 1589,
+      "blank": 14708,
+      "native_sha256": "19befb1f8bfde3c29ace1ae1490c5179dbe568b08d79c1f789e3974c4a3abac6",
+      "per_crop": {
+        "ink": 1589,
+        "blank": 14708,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.07650376676532343,
+            "balanced_ap": 0.07650376676227588,
+            "auc": 0.42298561996373973
+          },
+          "original": {
+            "ap": 0.0825729971178514,
+            "balanced_ap": 0.0825729970730322,
+            "auc": 0.4547517454528713
+          },
+          "texture": {
+            "ap": 0.09463029757540534,
+            "balanced_ap": 0.09463029757540427,
+            "auc": 0.5007108378533202
+          },
+          "uniform": {
+            "ap": 0.0975026078419341,
+            "balanced_ap": 0.09750260784194542,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "origin_native_yx": [
+        12800,
+        10752
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 14722,
+      "native_sha256": "b63600ec21d037fd12eddb185949dfe911db71952c47ed6ea4391004d7187c5d",
+      "per_crop": {
+        "ink": 0,
+        "blank": 14722,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "origin_native_yx": [
+        2560,
+        15360
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 15057,
+      "native_sha256": "7d6b6c2d815484304ffa72397690bc8909422b8e01c0af2f2715c461e94cdc44",
+      "per_crop": {
+        "ink": 0,
+        "blank": 15057,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "origin_native_yx": [
+        7168,
+        13824
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 6191,
+      "blank": 10034,
+      "native_sha256": "9701fe206a4f2e8b9524506a7364445262d42cdd7d21e9d8e13caf34288029a8",
+      "per_crop": {
+        "ink": 6191,
+        "blank": 10034,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.5241590817259355,
+            "balanced_ap": 0.5241590812822845,
+            "auc": 0.655208013960739
+          },
+          "original": {
+            "ap": 0.4508243306780959,
+            "balanced_ap": 0.45082433060168253,
+            "auc": 0.5826930803222524
+          },
+          "texture": {
+            "ap": 0.4607672612594036,
+            "balanced_ap": 0.4607672612593912,
+            "auc": 0.5926777240374167
+          },
+          "uniform": {
+            "ap": 0.38157164869029275,
+            "balanced_ap": 0.3815716486902712,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "origin_native_yx": [
+        3584,
+        14848
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 2572,
+      "blank": 13708,
+      "native_sha256": "b99d65d717fc22f114d100d84246aaa3b43e92024420e66fa07843fe189f7c7e",
+      "per_crop": {
+        "ink": 2572,
+        "blank": 13708,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.1558351870468376,
+            "balanced_ap": 0.15583518662503987,
+            "auc": 0.5111851481533753
+          },
+          "original": {
+            "ap": 0.19796400303314377,
+            "balanced_ap": 0.19796400306150036,
+            "auc": 0.48684155442032234
+          },
+          "texture": {
+            "ap": 0.15415394222293682,
+            "balanced_ap": 0.15415394222295636,
+            "auc": 0.48442502556089895
+          },
+          "uniform": {
+            "ap": 0.15798525798525798,
+            "balanced_ap": 0.15798525798529933,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "origin_native_yx": [
+        11264,
+        11776
+      ],
+      "native_shape": [
+        512,
+        512
+      ],
+      "depth_index": 32,
+      "ink": 0,
+      "blank": 16384,
+      "native_sha256": "d338f444c7e8bf27715257d884777f5c9dcb4c017a1703fe6c61f8abcd886d13",
+      "per_crop": {
+        "ink": 0,
+        "blank": 16384,
+        "crops": 1,
+        "metrics": {}
+      }
+    }
+  ],
+  "bytes": 51146831,
+  "metrics": {
+    "ink": 10352,
+    "blank": 84613,
+    "crops": 6,
+    "metrics": {
+      "context": {
+        "ap": 0.0859155107422836,
+        "balanced_ap": 0.083796477987688,
+        "auc": 0.41526175345825367
+      },
+      "original": {
+        "ap": 0.1107560232543649,
+        "balanced_ap": 0.10821087534431809,
+        "auc": 0.46219959668724286
+      },
+      "texture": {
+        "ap": 0.10734941364949309,
+        "balanced_ap": 0.10372402159113456,
+        "auc": 0.47617322552533986
+      },
+      "uniform": {
+        "ap": 0.10900858210919813,
+        "balanced_ap": 0.10617658575284962,
+        "auc": 0.5
+      }
+    }
+  },
+  "limitation": "pilot alignment follows packaged native array coordinates; physical spacing and scan-reference discrepancy unresolved"
+}

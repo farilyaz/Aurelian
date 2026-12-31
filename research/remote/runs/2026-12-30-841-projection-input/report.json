@@ -1,0 +1,375 @@
+{
+  "candidate_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "texture_sha256": "69d74ed819051e68c95007c147998652fbd4937b3f159e34b80fbe1d2673c8c6",
+  "projection_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_max_22_42.zarr/0/",
+  "per_cohort": {
+    "aurelian-841-supervision-pilot": {
+      "ink": 9057,
+      "blank": 38222,
+      "crops": 3,
+      "metrics": {
+        "context_center": {
+          "ap": 0.11174597123527336,
+          "balanced_ap": 0.12266455402112673,
+          "auc": 0.15602949498726162
+        },
+        "context_projection": {
+          "ap": 0.29686205451143666,
+          "balanced_ap": 0.30849600818620515,
+          "auc": 0.658582857525684
+        },
+        "intensity_center": {
+          "ap": 0.1365667844105406,
+          "balanced_ap": 0.1497415912370826,
+          "auc": 0.31610318528296827
+        },
+        "intensity_projection": {
+          "ap": 0.13289558115149758,
+          "balanced_ap": 0.14594852713258452,
+          "auc": 0.2867175424833819
+        },
+        "uniform": {
+          "ap": 0.1915649654180503,
+          "balanced_ap": 0.20804906622563027,
+          "auc": 0.5
+        },
+        "texture_center": {
+          "ap": 0.3042851350013859,
+          "balanced_ap": 0.3217464819428686,
+          "auc": 0.6277244666533752
+        },
+        "texture_projection": {
+          "ap": 0.17299421290951944,
+          "balanced_ap": 0.18893108152466098,
+          "auc": 0.4473481680829927
+        }
+      }
+    },
+    "aurelian-841-prospective": {
+      "ink": 10352,
+      "blank": 84613,
+      "crops": 6,
+      "metrics": {
+        "context_center": {
+          "ap": 0.0859155107422836,
+          "balanced_ap": 0.083796477987688,
+          "auc": 0.41526175345825367
+        },
+        "context_projection": {
+          "ap": 0.11905618451074781,
+          "balanced_ap": 0.11734255274134743,
+          "auc": 0.5121649725029556
+        },
+        "intensity_center": {
+          "ap": 0.1020849485756675,
+          "balanced_ap": 0.09964266421408294,
+          "auc": 0.4616812853962922
+        },
+        "intensity_projection": {
+          "ap": 0.10604121772322081,
+          "balanced_ap": 0.10351096043008773,
+          "auc": 0.47135334699884884
+        },
+        "uniform": {
+          "ap": 0.10900858210919813,
+          "balanced_ap": 0.10617658575284962,
+          "auc": 0.5
+        },
+        "texture_center": {
+          "ap": 0.10734941376809987,
+          "balanced_ap": 0.10372402171185421,
+          "auc": 0.47617322666700473
+        },
+        "texture_projection": {
+          "ap": 0.14815135824269393,
+          "balanced_ap": 0.14477153582250663,
+          "auc": 0.5206230487462958
+        }
+      }
+    }
+  },
+  "per_tile": [
+    {
+      "cohort": "aurelian-841-supervision-pilot",
+      "native_origin_yx": [
+        11776,
+        10240
+      ],
+      "saved_tile_sha256": "1337084cb8c63ef947ad3024b8d715914890da60c80c74c622d4ea992b638e0c",
+      "native_projection_sha256": "ecc82d699835c41def2a09aee428b68483731fa5d689573d90d01f0610cd9a3d",
+      "result": {
+        "ink": 9057,
+        "blank": 5454,
+        "crops": 1,
+        "metrics": {
+          "context_center": {
+            "ap": 0.5346950882217046,
+            "balanced_ap": 0.5346950883488426,
+            "auc": 0.42959505457004793
+          },
+          "context_projection": {
+            "ap": 0.5254548672889888,
+            "balanced_ap": 0.5254548673711813,
+            "auc": 0.41488545085784573
+          },
+          "intensity_center": {
+            "ap": 0.63351510382103,
+            "balanced_ap": 0.6335151038210284,
+            "auc": 0.4645172008643947
+          },
+          "intensity_projection": {
+            "ap": 0.6492083843697787,
+            "balanced_ap": 0.6492083843697743,
+            "auc": 0.5118051792665925
+          },
+          "uniform": {
+            "ap": 0.6241471986768659,
+            "balanced_ap": 0.6241471986768843,
+            "auc": 0.5
+          },
+          "texture_center": {
+            "ap": 0.6385879112598811,
+            "balanced_ap": 0.6385879112598758,
+            "auc": 0.5240077520688655
+          },
+          "texture_projection": {
+            "ap": 0.6659538745594074,
+            "balanced_ap": 0.6659538745594005,
+            "auc": 0.5460987433254385
+          }
+        }
+      }
+    },
+    {
+      "cohort": "aurelian-841-supervision-pilot",
+      "native_origin_yx": [
+        8704,
+        13824
+      ],
+      "saved_tile_sha256": "c1f8e5b2a592226ee3564cebc569c23466410963fcc0ff772c2984cc14b098a4",
+      "native_projection_sha256": "e626745284bbdbfd02ee31781ab4431c6ba959c00734bd213508828aeafc9cae",
+      "result": {
+        "ink": 0,
+        "blank": 16384,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "cohort": "aurelian-841-supervision-pilot",
+      "native_origin_yx": [
+        10240,
+        11776
+      ],
+      "saved_tile_sha256": "d7f414fd52c4b7b5d92fd5fc625af6fc32363116005208045dc0f886651cdbe3",
+      "native_projection_sha256": "a5c43dd295e884cb4c478370f27efb89ba6c4dcecbb22f719e9bb82ea0897145",
+      "result": {
+        "ink": 0,
+        "blank": 16384,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "cohort": "aurelian-841-prospective",
+      "native_origin_yx": [
+        9728,
+        13312
+      ],
+      "saved_tile_sha256": "94a725b42166729052672f8e960838960c906924f07cfe120a31f79472197ac5",
+      "native_projection_sha256": "7e5656f44ec8a993f9c977e71a7862b245f0901fb80e6628753e9c848a60d8af",
+      "result": {
+        "ink": 1589,
+        "blank": 14708,
+        "crops": 1,
+        "metrics": {
+          "context_center": {
+            "ap": 0.07650376676532343,
+            "balanced_ap": 0.07650376676227588,
+            "auc": 0.42298561996373973
+          },
+          "context_projection": {
+            "ap": 0.054454776078636406,
+            "balanced_ap": 0.054454776106243295,
+            "auc": 0.14853130878543042
+          },
+          "intensity_center": {
+            "ap": 0.08315928240238638,
+            "balanced_ap": 0.08315928240238518,
+            "auc": 0.45611050133387465
+          },
+          "intensity_projection": {
+            "ap": 0.07258275642299855,
+            "balanced_ap": 0.07258275642300008,
+            "auc": 0.3682474040918724
+          },
+          "uniform": {
+            "ap": 0.0975026078419341,
+            "balanced_ap": 0.09750260784194542,
+            "auc": 0.5
+          },
+          "texture_center": {
+            "ap": 0.09463029757540534,
+            "balanced_ap": 0.09463029757540427,
+            "auc": 0.5007108378533202
+          },
+          "texture_projection": {
+            "ap": 0.1042183216840149,
+            "balanced_ap": 0.10421832168401371,
+            "auc": 0.5251684437113806
+          }
+        }
+      }
+    },
+    {
+      "cohort": "aurelian-841-prospective",
+      "native_origin_yx": [
+        12800,
+        10752
+      ],
+      "saved_tile_sha256": "03b132f410e4f427f7e06f47954aea08ddd7f9329fe11462e9c6715add0c12e4",
+      "native_projection_sha256": "dbfae9ba61fd1a852d422472a5290cbd4e3d342dabd546c338b10539b680cef6",
+      "result": {
+        "ink": 0,
+        "blank": 14722,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "cohort": "aurelian-841-prospective",
+      "native_origin_yx": [
+        2560,
+        15360
+      ],
+      "saved_tile_sha256": "4fdadaebb1de277c8a6714efb2a989b4d1db4cde74d41b0e59c860e9efa10c09",
+      "native_projection_sha256": "50b1a7d4392437e346ae997e1efccfed79cf227e933dd549a1db47e86cbfaa8d",
+      "result": {
+        "ink": 0,
+        "blank": 15057,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "cohort": "aurelian-841-prospective",
+      "native_origin_yx": [
+        7168,
+        13824
+      ],
+      "saved_tile_sha256": "9bcb8256903ad117292d93fef8d0f21ee2d7eaa338c41c94aca7d7c5123dcea1",
+      "native_projection_sha256": "057878ab044555953bbdcc078d1712b02c07204c9cd3205fdb1eaae965911269",
+      "result": {
+        "ink": 6191,
+        "blank": 10034,
+        "crops": 1,
+        "metrics": {
+          "context_center": {
+            "ap": 0.5241590817259355,
+            "balanced_ap": 0.5241590812822845,
+            "auc": 0.655208013960739
+          },
+          "context_projection": {
+            "ap": 0.47956146642738173,
+            "balanced_ap": 0.4795614662872561,
+            "auc": 0.5933910232587655
+          },
+          "intensity_center": {
+            "ap": 0.4209000011265005,
+            "balanced_ap": 0.4209000011264865,
+            "auc": 0.5525399556545703
+          },
+          "intensity_projection": {
+            "ap": 0.425855576084707,
+            "balanced_ap": 0.42585557608469615,
+            "auc": 0.557900070788233
+          },
+          "uniform": {
+            "ap": 0.38157164869029275,
+            "balanced_ap": 0.3815716486902712,
+            "auc": 0.5
+          },
+          "texture_center": {
+            "ap": 0.46076726125940365,
+            "balanced_ap": 0.4607672612593912,
+            "auc": 0.5926777240374167
+          },
+          "texture_projection": {
+            "ap": 0.4545384043675788,
+            "balanced_ap": 0.4545384043675653,
+            "auc": 0.5544794363676504
+          }
+        }
+      }
+    },
+    {
+      "cohort": "aurelian-841-prospective",
+      "native_origin_yx": [
+        3584,
+        14848
+      ],
+      "saved_tile_sha256": "8f6558a1b25697cca045854f2394c2776e35bf7ddc07956a6f6b309096fe485c",
+      "native_projection_sha256": "8fccbc4094822f767e66cd9e06ab70d927edfef65cb8117694faeaf71bea0067",
+      "result": {
+        "ink": 2572,
+        "blank": 13708,
+        "crops": 1,
+        "metrics": {
+          "context_center": {
+            "ap": 0.1558351870468376,
+            "balanced_ap": 0.15583518662503987,
+            "auc": 0.5111851481533753
+          },
+          "context_projection": {
+            "ap": 0.24000729617299657,
+            "balanced_ap": 0.24000729600654014,
+            "auc": 0.5539534360519178
+          },
+          "intensity_center": {
+            "ap": 0.18653041067326084,
+            "balanced_ap": 0.18653041067327963,
+            "auc": 0.5112620691008781
+          },
+          "intensity_projection": {
+            "ap": 0.18672811184299862,
+            "balanced_ap": 0.18672811184301663,
+            "auc": 0.505038761690736
+          },
+          "uniform": {
+            "ap": 0.15798525798525798,
+            "balanced_ap": 0.15798525798529933,
+            "auc": 0.5
+          },
+          "texture_center": {
+            "ap": 0.15415394222293682,
+            "balanced_ap": 0.15415394222295636,
+            "auc": 0.48442502556089895
+          },
+          "texture_projection": {
+            "ap": 0.16806863973113004,
+            "balanced_ap": 0.1680686397311486,
+            "auc": 0.49055162870462854
+          }
+        }
+      }
+    },
+    {
+      "cohort": "aurelian-841-prospective",
+      "native_origin_yx": [
+        11264,
+        11776
+      ],
+      "saved_tile_sha256": "deed55ddbeed0d6e96c01bf2ee8daac55287b89065285aa631dbc18c04720d07",
+      "native_projection_sha256": "19f4cd6c84cf8bac1791ef2c9926cbb876c0b4f5a7c3c7334574d5689d3f69af",
+      "result": {
+        "ink": 0,
+        "blank": 16384,
+        "crops": 1,
+        "metrics": {}
+      }
+    }
+  ],
+  "bytes": 1727581,
+  "design": "fixed center-trained detectors, native depth-max before lateral 4x4 averaging, same labels and crop weights",
+  "limitation": "post-hoc representation experiment on previously examined regions"
+}

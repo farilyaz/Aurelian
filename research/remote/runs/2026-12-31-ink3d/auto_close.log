@@ -1,0 +1,151 @@
+2026-12-30T19:56:38Z auto_close start waiting for /workspace/ink3d/runs/final_adamw_6h/FULL_EVAL_DONE
+2026-12-30T19:56:40Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T19:58:42Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:00:43Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:02:44Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:04:45Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:06:47Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:08:49Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:10:50Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:12:51Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:14:52Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:16:54Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:18:55Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:20:57Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:24:26Z auto_close start waiting for /workspace/ink3d/runs/final_adamw_6h/ENSEMBLE_DONE
+2026-12-30T20:24:27Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:26:28Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:28:29Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:30:30Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:32:31Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:34:32Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:36:35Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:38:36Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:40:37Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:42:38Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:44:40Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:46:41Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:48:42Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:50:43Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:52:46Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:54:47Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:56:48Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T20:58:49Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:00:51Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:02:52Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:04:53Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:06:54Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:08:56Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:10:57Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:12:59Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:15:01Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:17:03Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:19:04Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:21:05Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:23:07Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:25:08Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:27:10Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:29:11Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:31:12Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:33:13Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:35:14Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:37:16Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:39:17Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:41:18Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:43:20Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:45:20Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:47:21Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:49:22Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:51:24Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:53:25Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:55:26Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:57:27Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T21:59:28Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:01:29Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:03:30Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:05:32Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:07:34Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:09:35Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:11:36Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:13:38Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:15:39Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:17:40Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:19:42Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:21:43Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:23:45Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:25:47Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:27:48Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:29:49Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:31:50Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:33:52Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:35:53Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:37:54Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:39:55Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:41:57Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:43:58Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:46:00Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:48:00Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:50:04Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:52:07Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:54:09Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:56:10Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T22:58:11Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:00:12Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:02:14Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:04:15Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:06:16Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:08:18Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:10:19Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:12:20Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:14:22Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:16:23Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:18:24Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:20:26Z state: TRAIN_RUNNING HAS_BEST
+2026-12-30T23:22:28Z state: TRAIN_RUNNING HAS_BEST
+2026-12-31T00:42:08Z state: TRAIN_RUNNING HAS_BEST
+2026-12-31T02:12:28Z ENSEMBLE_DONE detected
+2026-12-31T05:20:25Z found 43 artifact files on pod
+2026-12-31T05:20:26Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/ENSEMBLE_DONE: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:27Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/FINALIZATION_DONE: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:27Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/FULL_EVAL_DONE: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:28Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/best_valmask.pt: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:28Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/ensemble_final_tta.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:29Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/ensemble_final_tta.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:29Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/ensemble_selection.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:30Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-030000.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:30Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-030000.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:31Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-060000.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:32Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-060000.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:32Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-090000.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:33Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-090000.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:33Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-120000.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:34Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_step-120000.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:34Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/eval_trajectory.csv: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:35Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_best_notta.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:35Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_best_notta.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:36Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_best_tta.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:36Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_best_tta.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:37Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_full_notta.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:37Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_full_notta.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:38Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_full_tta.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:39Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_full_tta.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:39Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_last_tta.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:40Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_eval_last_tta.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:40Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/final_metrics.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:41Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/history.jsonl: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:41Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/last.pt: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:42Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/log.txt: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:42Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/samples_tta/holdout_pherc0139-w043__r34_c16.png: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:43Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/samples_tta/holdout_pherc1667-w031__r37_c14.png: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:43Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/samples_tta/holdout_phercparis4-w09__r11_c61.png: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:44Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/samples_tta/valmask_pherc0139-w016__r40_c15.png: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:44Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/samples_tta/valmask_pherc0814-46527__r14_c5.png: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:45Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/samples_tta/valmask_pherc1667-w029__r25_c55.png: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:45Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/summarize.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:46Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/summary.json: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:46Z DOWNLOAD FAILED /workspace/ink3d/runs/final_adamw_6h/train_stdout.log: RuntimeError("exec HTTP 409: {'detail': 'Pod is not running', 'status': 409, 'title': 'Conflict'}")
+2026-12-31T05:20:46Z downloaded 0 files 0 bytes, failed 39
+2026-12-31T05:20:47Z pods before terminate: {"o6u6lhsfwja4z0": {"id": "o6u6lhsfwja4z0", "name": "ink3d-a4000-train", "status": "EXITED", "cost": 0.17}, "3lo4fzf7xivo8o": {"id": "3lo4fzf7xivo8o", "name": "papyrus-cuda-replica-0-rtx-3090", "status": "EXITED", "cost": 0.22}, "xe779it4hwei4j": {"id": "xe779it4hwei4j", "name": "papyrus-gpu-replication", "status": "EXITED", "cost": 0.2}, "3hk5lnxhsj2vr5": {"id": "3hk5lnxhsj2vr5", "name": "pag1000-ink-train", "status": "EXITED", "cost": 0.72}, "m8p32or7ddrqc4": {"id": "m8p32or7ddrqc4", "name": "stardust-10k-test", "status": "RUNNING", "cost": 0.34}}
+2026-12-31T05:20:48Z terminate own pod o6u6lhsfwja4z0: HTTP 204 {}
+2026-12-31T05:20:53Z pods after terminate: {"3lo4fzf7xivo8o": {"id": "3lo4fzf7xivo8o", "name": "papyrus-cuda-replica-0-rtx-3090", "status": "EXITED", "cost": 0.22}, "xe779it4hwei4j": {"id": "xe779it4hwei4j", "name": "papyrus-gpu-replication", "status": "EXITED", "cost": 0.2}, "3hk5lnxhsj2vr5": {"id": "3hk5lnxhsj2vr5", "name": "pag1000-ink-train", "status": "EXITED", "cost": 0.72}, "m8p32or7ddrqc4": {"id": "m8p32or7ddrqc4", "name": "stardust-10k-test", "status": "RUNNING", "cost": 0.34}}
+2026-12-31T05:20:53Z AUTO_CLOSE_DONE {"downloaded_files": 0, "downloaded_bytes": 0, "own_pod_still_running": false, "stardust_untouched": true}

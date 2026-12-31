@@ -1,0 +1,194 @@
+{
+  "note": "Model output: letter hypotheses from a learned line reader, not a reading. A papyrologist decides what is legible.",
+  "schema": 1,
+  "reader": {
+    "module": "kit.letterread",
+    "version": "0.4.1"
+  },
+  "weights": {
+    "name": "letters-v2-real",
+    "file": "letters-v2-real-step030000.npz",
+    "sha256": "44946dadf0195ddb565f097acec0dd1d777af9b6c66d83995c1f4497aa587477",
+    "format": "linenet-v1"
+  },
+  "seed": 601,
+  "engine": "linenet",
+  "letter_px": 172.0,
+  "working_scale": 0.09302,
+  "deskew_deg": -6.0,
+  "p_min": 0.5,
+  "lines": [
+    {
+      "line": 0,
+      "column": 0,
+      "y": 91.8,
+      "ink_only": "",
+      "letters": [],
+      "n_kept": 0,
+      "chance": 0.25
+    },
+    {
+      "line": 1,
+      "column": 0,
+      "y": 414.2,
+      "ink_only": "··",
+      "letters": [
+        {
+          "glyph": "Δ",
+          "p": 0.303,
+          "kept": false,
+          "box": [
+            325.4,
+            497.4,
+            722.4,
+            868.6
+          ]
+        },
+        {
+          "glyph": "Ϲ",
+          "p": 0.102,
+          "kept": false,
+          "box": [
+            302.8,
+            474.8,
+            937.4,
+            1083.6
+          ]
+        }
+      ],
+      "n_kept": 0,
+      "chance": 0.25
+    }
+  ],
+  "columns": [
+    {
+      "x0": 0.0,
+      "x1": 1537.2,
+      "deskew_deg": -6.0,
+      "deskew_at_limit": true,
+      "lines": 2,
+      "control": {
+        "letters_kept": 0,
+        "null_letters_kept": [
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "min_letters": 10,
+        "ratio": 0.0,
+        "status": "none",
+        "status_text": "Confident letters NOT above the controls: treat every letter here as noise.",
+        "chance": 0.5
+      }
+    }
+  ],
+  "control": {
+    "letters_kept": 0,
+    "null_letters_kept": [
+      1,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "nulls": [
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 1
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 0
+      },
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 2
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 0
+      },
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 0
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 0
+      }
+    ],
+    "verdict": "confident letters NOT above the nulls: treat every letter here as noise",
+    "min_letters": 10,
+    "ratio": 0.0,
+    "status": "none",
+    "status_text": "Confident letters NOT above the controls: treat every letter here as noise."
+  },
+  "input_shape": [
+    512,
+    1536
+  ],
+  "input_scale": 1,
+  "letter_px_from": "given",
+  "letter_px_estimated": false,
+  "deskew_max_deg": 6.0,
+  "shear_fill": 0.0,
+  "deskew_warning": "the deskew angle is the limit of its search (6 degrees either way), so the lines may be tilted more: read again with a larger --deskew (such as --deskew 12), or turn the image with --rotate when its lines run up and down",
+  "polarity": {
+    "asked": "bright",
+    "used": "bright",
+    "background": 0.471,
+    "trial": {
+      "rule": "auto: the image is read quickly as bright ink and as dark ink (one step of the scale search: up to 8 lines at the letter size, 2 nulls each), and the polarity whose letters kept exceed its own largest null by more is used; bright on a tie",
+      "letter_px": 172.0,
+      "bright": {
+        "letters_kept": 0,
+        "null_letters_kept": [
+          1,
+          0
+        ],
+        "margin": -1,
+        "status": "none"
+      },
+      "dark": {
+        "letters_kept": 0,
+        "null_letters_kept": [
+          0,
+          0
+        ],
+        "margin": 0,
+        "status": "none"
+      },
+      "choice": "dark"
+    }
+  },
+  "options": {
+    "letter_px": 172,
+    "polarity": "bright",
+    "nulls": 6,
+    "seed": 601,
+    "deskew_deg": 6.0,
+    "lines": [
+      91.80000000000018,
+      414.1999999999998
+    ],
+    "p_min": null,
+    "null_rate": 0.05,
+    "lm_weight": null,
+    "beam": 32,
+    "scale_search": false,
+    "columns": 1,
+    "input_scale": 1,
+    "letter_px_fallback": false,
+    "min_letters": 10,
+    "shear_fill": null,
+    "lm": null,
+    "rotate": 0,
+    "mirror": false,
+    "orientation": false,
+    "control_map": false
+  }
+}

@@ -1,0 +1,1196 @@
+{
+  "checkpoint_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "pilot_file_hashes": {
+    "tile-01.npz": "1337084cb8c63ef947ad3024b8d715914890da60c80c74c622d4ea992b638e0c",
+    "tile-02.npz": "c1f8e5b2a592226ee3564cebc569c23466410963fcc0ff772c2984cc14b098a4",
+    "tile-03.npz": "d7f414fd52c4b7b5d92fd5fc625af6fc32363116005208045dc0f886651cdbe3"
+  },
+  "seed": 7411,
+  "per_group": {
+    "pherc1667-w013": {
+      "ink": 8613,
+      "blank": 46751,
+      "crops": 6,
+      "metrics": {
+        "context": {
+          "ap": 0.13375826711024258,
+          "balanced_ap": 0.09741640490444618,
+          "auc": 0.2144447772013179
+        },
+        "score_complement": {
+          "ap": 0.6274216415607483,
+          "balanced_ap": 0.4880548402944719,
+          "auc": 0.7855551929973351
+        },
+        "inverted_ct": {
+          "ap": 0.6167833882005527,
+          "balanced_ap": 0.47698900809566136,
+          "auc": 0.7758036906102335
+        },
+        "shuffled_ct": {
+          "ap": 0.10884424781728758,
+          "balanced_ap": 0.0748934189103542,
+          "auc": 0.29658487888147733
+        },
+        "intensity": {
+          "ap": 0.13623266226132003,
+          "balanced_ap": 0.08651562629550137,
+          "auc": 0.3143808525670171
+        },
+        "inverse_intensity": {
+          "ap": 0.2845508744409305,
+          "balanced_ap": 0.16946156907307486,
+          "auc": 0.6856191474329828
+        },
+        "uniform": {
+          "ap": 0.15557040676251715,
+          "balanced_ap": 0.08761596679687135,
+          "auc": 0.5
+        }
+      }
+    },
+    "pherc1667-w018": {
+      "ink": 18103,
+      "blank": 29888,
+      "crops": 6,
+      "metrics": {
+        "context": {
+          "ap": 0.3662241207996756,
+          "balanced_ap": 0.28792200877663243,
+          "auc": 0.48403055917772925
+        },
+        "score_complement": {
+          "ap": 0.37629420101935196,
+          "balanced_ap": 0.2658607573962827,
+          "auc": 0.5159694084785006
+        },
+        "inverted_ct": {
+          "ap": 0.37058346093676375,
+          "balanced_ap": 0.2621511960395712,
+          "auc": 0.5067082125290436
+        },
+        "shuffled_ct": {
+          "ap": 0.3141771169541502,
+          "balanced_ap": 0.20772213948571128,
+          "auc": 0.4293835683637444
+        },
+        "intensity": {
+          "ap": 0.39450679622277063,
+          "balanced_ap": 0.3210594227305263,
+          "auc": 0.4760055356566003
+        },
+        "inverse_intensity": {
+          "ap": 0.4256595137757595,
+          "balanced_ap": 0.27970136531000445,
+          "auc": 0.5239944643433997
+        },
+        "uniform": {
+          "ap": 0.37721656143860305,
+          "balanced_ap": 0.27991602482847283,
+          "auc": 0.5
+        }
+      }
+    },
+    "pherc1667-w023": {
+      "ink": 6081,
+      "blank": 23401,
+      "crops": 6,
+      "metrics": {
+        "context": {
+          "ap": 0.6085982147067325,
+          "balanced_ap": 0.5993771030543606,
+          "auc": 0.8389812752546124
+        },
+        "score_complement": {
+          "ap": 0.12077901032303465,
+          "balanced_ap": 0.05620336800588918,
+          "auc": 0.16101890745606504
+        },
+        "inverted_ct": {
+          "ap": 0.12114361017444027,
+          "balanced_ap": 0.05618875504187859,
+          "auc": 0.16369844386932275
+        },
+        "shuffled_ct": {
+          "ap": 0.4337566352036736,
+          "balanced_ap": 0.4018882680849,
+          "auc": 0.7826094410078557
+        },
+        "intensity": {
+          "ap": 0.255345208318261,
+          "balanced_ap": 0.13867978780994253,
+          "auc": 0.6405403574120215
+        },
+        "inverse_intensity": {
+          "ap": 0.1518860723731602,
+          "balanced_ap": 0.07255779025872247,
+          "auc": 0.3594596425879784
+        },
+        "uniform": {
+          "ap": 0.2062614476629808,
+          "balanced_ap": 0.10384364107391443,
+          "auc": 0.5
+        }
+      }
+    },
+    "pherc1667-w028": {
+      "ink": 28023,
+      "blank": 43310,
+      "crops": 6,
+      "metrics": {
+        "context": {
+          "ap": 0.5364208179765748,
+          "balanced_ap": 0.4790528168003798,
+          "auc": 0.6297140724848894
+        },
+        "score_complement": {
+          "ap": 0.313782467777042,
+          "balanced_ap": 0.24566006265332263,
+          "auc": 0.3702859200996233
+        },
+        "inverted_ct": {
+          "ap": 0.3131749333213546,
+          "balanced_ap": 0.24516569820107365,
+          "auc": 0.3695255409694842
+        },
+        "shuffled_ct": {
+          "ap": 0.3884649847426863,
+          "balanced_ap": 0.34825264025453445,
+          "auc": 0.5029756933589853
+        },
+        "intensity": {
+          "ap": 0.44512054521680117,
+          "balanced_ap": 0.3843514069769651,
+          "auc": 0.5710790587930572
+        },
+        "inverse_intensity": {
+          "ap": 0.34995361952713355,
+          "balanced_ap": 0.2802136048722958,
+          "auc": 0.4289209412069429
+        },
+        "uniform": {
+          "ap": 0.3928476301291128,
+          "balanced_ap": 0.3236831600923888,
+          "auc": 0.5
+        }
+      }
+    },
+    "pherc0841-pilot": {
+      "ink": 9057,
+      "blank": 38222,
+      "crops": 3,
+      "metrics": {
+        "context": {
+          "ap": 0.11174597123527336,
+          "balanced_ap": 0.12266455402112673,
+          "auc": 0.15602949498726162
+        },
+        "score_complement": {
+          "ap": 0.4705670628858081,
+          "balanced_ap": 0.4802679260722702,
+          "auc": 0.8439705281223269
+        },
+        "inverted_ct": {
+          "ap": 0.4592975258352953,
+          "balanced_ap": 0.4692556928483907,
+          "auc": 0.8344443657948117
+        },
+        "shuffled_ct": {
+          "ap": 0.10792720957086094,
+          "balanced_ap": 0.11860216965135321,
+          "auc": 0.07578821447618476
+        },
+        "intensity": {
+          "ap": 0.1365667844105406,
+          "balanced_ap": 0.1497415912370826,
+          "auc": 0.31610318528296827
+        },
+        "inverse_intensity": {
+          "ap": 0.33713682419255697,
+          "balanced_ap": 0.3566157803081622,
+          "auc": 0.6838968147170317
+        },
+        "uniform": {
+          "ap": 0.1915649654180503,
+          "balanced_ap": 0.20804906622563027,
+          "auc": 0.5
+        }
+      }
+    }
+  },
+  "per_tile": [
+    {
+      "metadata": {
+        "segment": "pherc1667-w013",
+        "split": "test",
+        "y": 6912,
+        "x": 4352,
+        "resolution_um": 9.596,
+        "raw_sha256": "5d82ce4b3f15f26d10045782e77cc841ec960ca82de74079dddaf51497fd0b56",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 1211,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w013",
+        "split": "test",
+        "y": 896,
+        "x": 2816,
+        "resolution_um": 9.596,
+        "raw_sha256": "0616947b347ce898b6654bb9b59ff8a5522a727fd2ee5f95b0fafae63c2465cd",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 235,
+        "blank": 16149,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.010456870840870183,
+            "balanced_ap": 0.010456870883953074,
+            "auc": 0.35401322524416895
+          },
+          "score_complement": {
+            "ap": 0.01854925054858862,
+            "balanced_ap": 0.018549250511091412,
+            "auc": 0.6459871700111858
+          },
+          "inverted_ct": {
+            "ap": 0.01957788413212318,
+            "balanced_ap": 0.01957788408504305,
+            "auc": 0.6643758983824833
+          },
+          "shuffled_ct": {
+            "ap": 0.009877262862515633,
+            "balanced_ap": 0.009877262854533286,
+            "auc": 0.3478735920674885
+          },
+          "intensity": {
+            "ap": 0.011968081642958046,
+            "balanced_ap": 0.011968081642958046,
+            "auc": 0.37884224436530556
+          },
+          "inverse_intensity": {
+            "ap": 0.02180765999251189,
+            "balanced_ap": 0.02180765999251189,
+            "auc": 0.6211577556346944
+          },
+          "uniform": {
+            "ap": 0.01434326171875,
+            "balanced_ap": 0.01434326171875,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w013",
+        "split": "test",
+        "y": 6272,
+        "x": 3328,
+        "resolution_um": 9.596,
+        "raw_sha256": "d232ef0de7e2ed62265950298c2e7c8b24bf772ddfca5cd8ec79532c5660abb6",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 3937,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w013",
+        "split": "test",
+        "y": 6272,
+        "x": 640,
+        "resolution_um": 9.596,
+        "raw_sha256": "d9f5242c4b1c2b3513b76aca0da22705fc190da5e2aea3f714a564dbef39d30d",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 1406,
+        "blank": 14978,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.30930118832154707,
+            "balanced_ap": 0.30930118850226496,
+            "auc": 0.6910964435843029
+          },
+          "score_complement": {
+            "ap": 0.05686755857916076,
+            "balanced_ap": 0.05686755851282877,
+            "auc": 0.30890327150280344
+          },
+          "inverted_ct": {
+            "ap": 0.05262576639502134,
+            "balanced_ap": 0.05262576633027295,
+            "auc": 0.24838205090557666
+          },
+          "shuffled_ct": {
+            "ap": 0.09135455884130413,
+            "balanced_ap": 0.09135455875590812,
+            "auc": 0.5172152205406241
+          },
+          "intensity": {
+            "ap": 0.24482690586491085,
+            "balanced_ap": 0.24482690586491085,
+            "auc": 0.6130108416953685
+          },
+          "inverse_intensity": {
+            "ap": 0.0794794084941634,
+            "balanced_ap": 0.0794794084941634,
+            "auc": 0.38698915830463154
+          },
+          "uniform": {
+            "ap": 0.0858154296875,
+            "balanced_ap": 0.0858154296875,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w013",
+        "split": "test",
+        "y": 6528,
+        "x": 3328,
+        "resolution_um": 9.596,
+        "raw_sha256": "afb5c6166caf4175a76161dc972c6f8a2fe8215ec56c696a6fbe46a877419663",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 6972,
+        "blank": 9412,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.26277778910860583,
+            "balanced_ap": 0.26277778902972515,
+            "auc": 0.10409908104276741
+          },
+          "score_complement": {
+            "ap": 0.8471356833234913,
+            "balanced_ap": 0.8471356832517459,
+            "auc": 0.8959010408704211
+          },
+          "inverted_ct": {
+            "ap": 0.8398592516737116,
+            "balanced_ap": 0.8398592518360072,
+            "auc": 0.8884234802119045
+          },
+          "shuffled_ct": {
+            "ap": 0.3927484121545486,
+            "balanced_ap": 0.3927484120375865,
+            "auc": 0.4375757385683832
+          },
+          "intensity": {
+            "ap": 0.3157557218969893,
+            "balanced_ap": 0.3157557218969893,
+            "auc": 0.27185168181681874
+          },
+          "inverse_intensity": {
+            "ap": 0.6076220448248202,
+            "balanced_ap": 0.6076220448248202,
+            "auc": 0.7281483181831814
+          },
+          "uniform": {
+            "ap": 0.425537109375,
+            "balanced_ap": 0.425537109375,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w013",
+        "split": "test",
+        "y": 4992,
+        "x": 2816,
+        "resolution_um": 9.596,
+        "raw_sha256": "61147ba2e42f80008adc138348e14e072fd0ca4508abfe90f958338f4de1ecae",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 1064,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w018",
+        "split": "test",
+        "y": 4992,
+        "x": 640,
+        "resolution_um": 9.596,
+        "raw_sha256": "cc7caa9cd0a9396521cf0031e28380784853d865b24e11316b9e6ee0cef88a7c",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 4469,
+        "blank": 5891,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.36403253042600037,
+            "balanced_ap": 0.36403253021727666,
+            "auc": 0.42822916837198977
+          },
+          "score_complement": {
+            "ap": 0.4438808133895059,
+            "balanced_ap": 0.44388081332526375,
+            "auc": 0.5717707936440168
+          },
+          "inverted_ct": {
+            "ap": 0.4477769775374064,
+            "balanced_ap": 0.4477769771741812,
+            "auc": 0.5788860882446415
+          },
+          "shuffled_ct": {
+            "ap": 0.37335430439806155,
+            "balanced_ap": 0.37335430418065657,
+            "auc": 0.4141362901390628
+          },
+          "intensity": {
+            "ap": 0.419979434637052,
+            "balanced_ap": 0.4199794346370525,
+            "auc": 0.4811072554403429
+          },
+          "inverse_intensity": {
+            "ap": 0.43238083469163135,
+            "balanced_ap": 0.4323808346916314,
+            "auc": 0.5188927445596571
+          },
+          "uniform": {
+            "ap": 0.43137065637065636,
+            "balanced_ap": 0.43137065637064687,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w018",
+        "split": "test",
+        "y": 5504,
+        "x": 17408,
+        "resolution_um": 9.596,
+        "raw_sha256": "63f610059a530fa6fe432d0162e243c8540527f3cfb3326e945600d2bc028674",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 7521,
+        "blank": 8863,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.38519795056270784,
+            "balanced_ap": 0.3851979505325155,
+            "auc": 0.3994785265816247
+          },
+          "score_complement": {
+            "ap": 0.5476183719250965,
+            "balanced_ap": 0.5476183715856611,
+            "auc": 0.6005215334256154
+          },
+          "inverted_ct": {
+            "ap": 0.5407975806919544,
+            "balanced_ap": 0.5407975805114236,
+            "auc": 0.5884564552136038
+          },
+          "shuffled_ct": {
+            "ap": 0.4387911054898419,
+            "balanced_ap": 0.4387911056632029,
+            "auc": 0.4876762530783152
+          },
+          "intensity": {
+            "ap": 0.41847477645843134,
+            "balanced_ap": 0.41847477645843134,
+            "auc": 0.41738438701321506
+          },
+          "inverse_intensity": {
+            "ap": 0.5464981179922813,
+            "balanced_ap": 0.5464981179922813,
+            "auc": 0.5826156129867849
+          },
+          "uniform": {
+            "ap": 0.45904541015625,
+            "balanced_ap": 0.45904541015625,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w018",
+        "split": "test",
+        "y": 896,
+        "x": 8960,
+        "resolution_um": 9.596,
+        "raw_sha256": "4406e3949700154f7d7dbb7a15a3e9b33bba57cf2b7fb5c52d19eef30ddbd813",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 4754,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w018",
+        "split": "test",
+        "y": 4096,
+        "x": 18304,
+        "resolution_um": 9.596,
+        "raw_sha256": "8f5728234e7dd057c1eb35195c79a233c310fa278f84ae0c45e2b9dfcd65fd27",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 857,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w018",
+        "split": "test",
+        "y": 6400,
+        "x": 7936,
+        "resolution_um": 9.596,
+        "raw_sha256": "4c230c753c8aadb1256f20ae35b73d48536cd824fd1b5c0cbe68c4a089e4a1a0",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 2596,
+        "blank": 3692,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.9139289019699426,
+            "balanced_ap": 0.913928901647511,
+            "auc": 0.92103402684687
+          },
+          "score_complement": {
+            "ap": 0.24881248114844381,
+            "balanced_ap": 0.248812480894364,
+            "auc": 0.07896607748899465
+          },
+          "inverted_ct": {
+            "ap": 0.24857749766705758,
+            "balanced_ap": 0.24857749768539697,
+            "auc": 0.07753057249506282
+          },
+          "shuffled_ct": {
+            "ap": 0.3812105853016117,
+            "balanced_ap": 0.3812105851038002,
+            "auc": 0.46036207466441403
+          },
+          "intensity": {
+            "ap": 0.6099876214620567,
+            "balanced_ap": 0.609987621462043,
+            "auc": 0.6624611661911733
+          },
+          "inverse_intensity": {
+            "ap": 0.3500175592777428,
+            "balanced_ap": 0.3500175592777349,
+            "auc": 0.3375388338088266
+          },
+          "uniform": {
+            "ap": 0.4128498727735369,
+            "balanced_ap": 0.4128498727735294,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w018",
+        "split": "test",
+        "y": 1280,
+        "x": 4992,
+        "resolution_um": 9.596,
+        "raw_sha256": "326bdfdcf4a73e110f2e04d695b64d9acebf334cd4ee8ec468a31526216f29cc",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 3517,
+        "blank": 5831,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.5811539597316449,
+            "balanced_ap": 0.5811539595647555,
+            "auc": 0.6497332919113459
+          },
+          "score_complement": {
+            "ap": 0.286692767255724,
+            "balanced_ap": 0.2866927671800593,
+            "auc": 0.3502670981874207
+          },
+          "inverted_ct": {
+            "ap": 0.28218626400097574,
+            "balanced_ap": 0.2821862639454837,
+            "auc": 0.3367065336228321
+          },
+          "shuffled_ct": {
+            "ap": 0.43704995540967884,
+            "balanced_ap": 0.43704995548429193,
+            "auc": 0.5577382258805468
+          },
+          "intensity": {
+            "ap": 0.46754801736326024,
+            "balanced_ap": 0.4675480173632775,
+            "auc": 0.5167307021919211
+          },
+          "inverse_intensity": {
+            "ap": 0.44579436602833294,
+            "balanced_ap": 0.4457943660283504,
+            "auc": 0.4832692978080789
+          },
+          "uniform": {
+            "ap": 0.37623020967051773,
+            "balanced_ap": 0.37623020967053283,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 7040,
+        "x": 4992,
+        "resolution_um": 9.596,
+        "raw_sha256": "950b74342f82d887647e653ad3115596a2493fd6ae0f759355a3f5a4a3d86070",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 1629,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 5888,
+        "x": 24064,
+        "resolution_um": 9.596,
+        "raw_sha256": "14867d4a9464cf7577fb4e1483dad58b6fa3c92eb0bb03309a622ee902d96ea1",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 644,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 7424,
+        "x": 12032,
+        "resolution_um": 9.596,
+        "raw_sha256": "bb8ea865dab58befcf005dceb2c3cd361ad0391eeea29b6a54c54acbdcb7b39b",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 957,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 7808,
+        "x": 3200,
+        "resolution_um": 9.596,
+        "raw_sha256": "48c538590d615a031cfb8186290a5324b38ff40515cd18a62dae7962455876c7",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 1584,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 7168,
+        "x": 11776,
+        "resolution_um": 9.596,
+        "raw_sha256": "10f8372818184848e691236cceedcd49c78d1de97c77eca22bef6f86b801d9a9",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 1860,
+        "blank": 14524,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.3063992594570726,
+            "balanced_ap": 0.306399258672872,
+            "auc": 0.8113677805811959
+          },
+          "score_complement": {
+            "ap": 0.0662374431966938,
+            "balanced_ap": 0.06623744313008192,
+            "auc": 0.18863233046970088
+          },
+          "inverted_ct": {
+            "ap": 0.06713015452469169,
+            "balanced_ap": 0.06713015454543708,
+            "auc": 0.1996335690573704
+          },
+          "shuffled_ct": {
+            "ap": 0.11719355116894029,
+            "balanced_ap": 0.11719355117646149,
+            "auc": 0.5201421155343917
+          },
+          "intensity": {
+            "ap": 0.14914435095255585,
+            "balanced_ap": 0.14914435095255585,
+            "auc": 0.6489671156084257
+          },
+          "inverse_intensity": {
+            "ap": 0.08128071975216941,
+            "balanced_ap": 0.08128071975216941,
+            "auc": 0.3510328843915743
+          },
+          "uniform": {
+            "ap": 0.113525390625,
+            "balanced_ap": 0.113525390625,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 7680,
+        "x": 4992,
+        "resolution_um": 9.596,
+        "raw_sha256": "8b2bb21c4a0c351bb7b85e27be3c91100f2479f01d3f32594ad20ad09d00019c",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 4221,
+        "blank": 4063,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.7036810730156156,
+            "balanced_ap": 0.703681072240728,
+            "auc": 0.6646050830665537
+          },
+          "score_complement": {
+            "ap": 0.44363662472042403,
+            "balanced_ap": 0.44363662475344867,
+            "auc": 0.33539550002644325
+          },
+          "inverted_ct": {
+            "ap": 0.44041601450976303,
+            "balanced_ap": 0.4404160144366548,
+            "auc": 0.33318942598167933
+          },
+          "shuffled_ct": {
+            "ap": 0.486873221324027,
+            "balanced_ap": 0.4868732209767038,
+            "auc": 0.47516886810512216
+          },
+          "intensity": {
+            "ap": 0.5590796724907108,
+            "balanced_ap": 0.5590796724907089,
+            "auc": 0.5625311262330448
+          },
+          "inverse_intensity": {
+            "ap": 0.48212266415324173,
+            "balanced_ap": 0.48212266415324123,
+            "auc": 0.43746887376695515
+          },
+          "uniform": {
+            "ap": 0.5095364558184452,
+            "balanced_ap": 0.5095364558184461,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w028",
+        "split": "test",
+        "y": 4096,
+        "x": 1408,
+        "resolution_um": 9.596,
+        "raw_sha256": "aab7a42a21a62036b35cea9a7a80014d9a30073aea24518a13db076946f0f670",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 5265,
+        "blank": 6005,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.3200005135797272,
+            "balanced_ap": 0.3200005135993298,
+            "auc": 0.21761861949483377
+          },
+          "score_complement": {
+            "ap": 0.6974766805589369,
+            "balanced_ap": 0.6974766803410599,
+            "auc": 0.7823813330613221
+          },
+          "inverted_ct": {
+            "ap": 0.7045913110612927,
+            "balanced_ap": 0.7045913114187984,
+            "auc": 0.7847233035465064
+          },
+          "shuffled_ct": {
+            "ap": 0.3760687845208731,
+            "balanced_ap": 0.3760687845777323,
+            "auc": 0.35340073522144017
+          },
+          "intensity": {
+            "ap": 0.392547323721225,
+            "balanced_ap": 0.3925473237212261,
+            "auc": 0.35328245771765054
+          },
+          "inverse_intensity": {
+            "ap": 0.6141318232548062,
+            "balanced_ap": 0.6141318232548045,
+            "auc": 0.6467175422823495
+          },
+          "uniform": {
+            "ap": 0.4671694764862467,
+            "balanced_ap": 0.4671694764862374,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w028",
+        "split": "test",
+        "y": 3840,
+        "x": 1792,
+        "resolution_um": 9.596,
+        "raw_sha256": "5257f7a5d8a479b6f54fe84e3a8be0864e349fd78df380b0b6bbca31f7704522",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 10948,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w028",
+        "split": "test",
+        "y": 4992,
+        "x": 7040,
+        "resolution_um": 9.596,
+        "raw_sha256": "ee2d573f697a2b1bfe206289de23ae6e3161af19f60ff5676abffb51ec6ac701",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 2671,
+        "blank": 9894,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.9007562521726111,
+            "balanced_ap": 0.9007562496244648,
+            "auc": 0.9671211017996303
+          },
+          "score_complement": {
+            "ap": 0.11580672067411356,
+            "balanced_ap": 0.11580672072055548,
+            "auc": 0.03287882251983341
+          },
+          "inverted_ct": {
+            "ap": 0.11615143338494993,
+            "balanced_ap": 0.11615143337881682,
+            "auc": 0.03865493133996854
+          },
+          "shuffled_ct": {
+            "ap": 0.18181008601969972,
+            "balanced_ap": 0.18181008607863253,
+            "auc": 0.41918018756210057
+          },
+          "intensity": {
+            "ap": 0.4784380944038123,
+            "balanced_ap": 0.47843809440380464,
+            "auc": 0.799787708527312
+          },
+          "inverse_intensity": {
+            "ap": 0.13134953355636095,
+            "balanced_ap": 0.13134953355637602,
+            "auc": 0.200212291472688
+          },
+          "uniform": {
+            "ap": 0.21257461201750896,
+            "balanced_ap": 0.21257461201753627,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w028",
+        "split": "test",
+        "y": 2432,
+        "x": 5632,
+        "resolution_um": 9.596,
+        "raw_sha256": "5fb667ab2ee594486d4255af636d90f622e4b9db822fb793ed1aa7b87e7bbe08",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 11838,
+        "blank": 4546,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.9483392149213601,
+            "balanced_ap": 0.9483392151447475,
+            "auc": 0.8837248856036921
+          },
+          "score_complement": {
+            "ap": 0.5344785807352969,
+            "balanced_ap": 0.5344785808121366,
+            "auc": 0.11627512368730315
+          },
+          "inverted_ct": {
+            "ap": 0.534872220635844,
+            "balanced_ap": 0.5348722206151356,
+            "auc": 0.11702503707664558
+          },
+          "shuffled_ct": {
+            "ap": 0.627492729827716,
+            "balanced_ap": 0.6274927297341271,
+            "auc": 0.3280731527624693
+          },
+          "intensity": {
+            "ap": 0.8149176313439142,
+            "balanced_ap": 0.8149176313439142,
+            "auc": 0.6743286438335628
+          },
+          "inverse_intensity": {
+            "ap": 0.625735417930432,
+            "balanced_ap": 0.625735417930432,
+            "auc": 0.3256713561664373
+          },
+          "uniform": {
+            "ap": 0.7225341796875,
+            "balanced_ap": 0.7225341796875,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w028",
+        "split": "test",
+        "y": 2432,
+        "x": 5888,
+        "resolution_um": 9.596,
+        "raw_sha256": "f5e95092fce9c03b02e4e6d20c48bdb0aa1bcd29ca49b7e3b72a9874759a433d",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 8249,
+        "blank": 7032,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.7722077855688525,
+            "balanced_ap": 0.7722077853464446,
+            "auc": 0.6880714830673444
+          },
+          "score_complement": {
+            "ap": 0.4333326714535168,
+            "balanced_ap": 0.433332671256118,
+            "auc": 0.3119284479754225
+          },
+          "inverted_ct": {
+            "ap": 0.4284565085556701,
+            "balanced_ap": 0.42845650840759913,
+            "auc": 0.3008114645812896
+          },
+          "shuffled_ct": {
+            "ap": 0.548601666174586,
+            "balanced_ap": 0.5486016662206001,
+            "auc": 0.5100405609891556
+          },
+          "intensity": {
+            "ap": 0.6442693231609268,
+            "balanced_ap": 0.6442693231609238,
+            "auc": 0.6098769634020522
+          },
+          "inverse_intensity": {
+            "ap": 0.4705452754016781,
+            "balanced_ap": 0.4705452754016841,
+            "auc": 0.39012303659794806
+          },
+          "uniform": {
+            "ap": 0.5398206923630653,
+            "balanced_ap": 0.5398206923630721,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc1667-w028",
+        "split": "test",
+        "y": 2944,
+        "x": 640,
+        "resolution_um": 9.596,
+        "raw_sha256": "c4af50b641dcd3cecac8348d4efac88772fc862d6fdb4e47abe5a08d222d7079",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 4885,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc0841-pilot",
+        "file": "tile-01.npz"
+      },
+      "result": {
+        "ink": 9057,
+        "blank": 5454,
+        "crops": 1,
+        "metrics": {
+          "context": {
+            "ap": 0.5346950882217046,
+            "balanced_ap": 0.5346950883488426,
+            "auc": 0.42959505457004793
+          },
+          "score_complement": {
+            "ap": 0.6025904665742439,
+            "balanced_ap": 0.6025904662089708,
+            "auc": 0.5704048846973689
+          },
+          "inverted_ct": {
+            "ap": 0.5967746656919966,
+            "balanced_ap": 0.596774665484951,
+            "auc": 0.5575781530160672
+          },
+          "shuffled_ct": {
+            "ap": 0.6396876443289534,
+            "balanced_ap": 0.6396876442499069,
+            "auc": 0.5311283539012324
+          },
+          "intensity": {
+            "ap": 0.63351510382103,
+            "balanced_ap": 0.6335151038210284,
+            "auc": 0.4645172008643947
+          },
+          "inverse_intensity": {
+            "ap": 0.6856241230365552,
+            "balanced_ap": 0.6856241230365496,
+            "auc": 0.5354827991356053
+          },
+          "uniform": {
+            "ap": 0.6241471986768659,
+            "balanced_ap": 0.6241471986768843,
+            "auc": 0.5
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc0841-pilot",
+        "file": "tile-02.npz"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 16384,
+        "crops": 1,
+        "metrics": {}
+      }
+    },
+    {
+      "metadata": {
+        "segment": "pherc0841-pilot",
+        "file": "tile-03.npz"
+      },
+      "result": {
+        "ink": 0,
+        "blank": 16384,
+        "crops": 1,
+        "metrics": {}
+      }
+    }
+  ],
+  "interpretation": "post-hoc diagnostic on examined data; complements and polarity choices were not selected independently"
+}

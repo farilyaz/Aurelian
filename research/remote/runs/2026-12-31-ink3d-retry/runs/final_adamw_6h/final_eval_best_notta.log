@@ -1,0 +1,8 @@
+loaded /workspace/ink3d/runs/final_adamw_6h/best_valmask.pt step 21000 params 6320130
+[final] valmask:pherc0139-w016: n=166028 pos=41253 AP=0.6403 AUROC=0.8390 bal=0.7672 bal05=0.7216 meanP+=0.605 meanP-=0.363 (0.7s)
+[final] holdout:pherc0139-w043: n=433168 pos=193692 AP=0.8622 AUROC=0.8828 bal=0.7947 bal05=0.7897 meanP+=0.672 meanP-=0.384 (0.6s)
+[final] valmask:pherc0814-46527: n=148727 pos=60127 AP=0.8381 AUROC=0.8828 bal=0.7984 bal05=0.7778 meanP+=0.599 meanP-=0.339 (0.2s)
+[final] valmask:pherc1667-w029: n=278055 pos=88034 AP=0.7562 AUROC=0.8588 bal=0.7876 bal05=0.7876 meanP+=0.604 meanP-=0.353 (0.3s)
+[final] holdout:pherc1667-w031: n=2621780 pos=624019 AP=0.7092 AUROC=0.8476 bal=0.7779 bal05=0.7545 meanP+=0.565 meanP-=0.314 (2.9s)
+[final] holdout:phercparis4-w09: n=5238005 pos=1487875 AP=0.8186 AUROC=0.9134 bal=0.8414 bal05=0.8412 meanP+=0.685 meanP-=0.347 (5.7s)
+WROTE /workspace/ink3d/runs/final_adamw_6h/final_eval_best_notta.json

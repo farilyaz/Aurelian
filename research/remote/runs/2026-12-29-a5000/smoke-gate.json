@@ -1,0 +1,12 @@
+{
+  "purpose": "mechanical smoke only",
+  "weights_sha256": "97955fc432da5c29aa4d45037ac48fce0520d3b3223c6db4ff45d05eea83abb6",
+  "manifest_sha256": "b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c",
+  "best_step": 1,
+  "range_on_one_training_cube": [
+    0.041393715888261795,
+    0.8629248738288879
+  ],
+  "warnings": [],
+  "gpu_authorized": false
+}

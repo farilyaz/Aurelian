@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "purpose": "Prospective spatial follow-up on an already examined external scroll",
+  "candidate_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "texture_sha256": "69d74ed819051e68c95007c147998652fbd4937b3f159e34b80fbe1d2673c8c6",
+  "mask": "supervision",
+  "seed": 83017,
+  "max_candidate_cells": 192,
+  "max_accepted_crops": 6,
+  "exclusion_margin_native_pixels": 128,
+  "excluded_native_origins_yx": [[11264,9216],[10240,17920],[12800,8192],[11776,10240],[8704,13824],[10240,11776],[4096,4096]],
+  "geometry": "native plane 32, 512 by 512 CT crops, lateral 4 by 4 mean reduction, labels unanimous and organizer mask present on all 16 pixels",
+  "transfer_cap_mib": 256,
+  "primary_metric": "crop-balanced AP of fixed context CNN minus fixed original texture on all accepted crops",
+  "secondary_metrics": ["per-crop AP when both classes exist", "ROC AUC", "class counts", "uniform-score AP"],
+  "selection": "shuffled grid cells, excluded rectangles checked before payload access, mask-only occupancy hint, no ink-count preference",
+  "decision": "report all accepted crops and retain current models regardless of target performance; no polarity tuning or refit",
+  "limitations": "same scroll as an earlier pilot, sparse organizer labels, unresolved scan-reference metadata, spatially correlated data"
+}

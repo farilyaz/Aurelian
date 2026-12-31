@@ -1,0 +1,66 @@
+{
+  "identity": [
+    "b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c",
+    "67e7671bf3147f83ee0f35753db818908b18340db14c5e31b34d866cc26df90a",
+    "f3017dfb1f0fd4217ba9c52bf1021a4fbba0ee60878fb6c8e8a7aa9a55bd66de",
+    "de9645c1bfb27647821d5647d0593a770086aeac3cd814d6482e3bfffec2a24e",
+    "5756251ebfe412432698d45485f49629de5bc790d6e2dbf430f728047cf984f5",
+    "a0fb4761553c5f029155dd7739449a001d1fe39a365d20b2068a061f9bde1f20",
+    "42f5af91e4b158238d2e5a3ae75d546708061c06a7272a21ba3c64894a58737f",
+    "cdbae54c4a67828d7a8b2ac69a855baddcf18a436f45a9dfc253f8a4887567bc",
+    "3557c32d4eb67af4833caa3aa2a87a3b46618922ca171c90d8c520e23dd22323",
+    "1bdbde9d80e6cfac297c41da15e20fbd9ab9e6e0a660050609eec1e79427b659"
+  ],
+  "completed": 8544,
+  "split": "val",
+  "steps": {
+    "center": 6750,
+    "rotate": 2250
+  },
+  "segments": {
+    "Paris4-val": {
+      "intensity": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.572736520854527,
+        "recall_at_cut": 0.5068119891008175,
+        "validation_candidate_cut": 0.46666666865348816,
+        "ap": 0.23329908775431205,
+        "precision_at_50_recall": 0.24833110814419226,
+        "blank_mean": 0.4941655323439915,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.4192411573799325
+      },
+      "center": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.2950152594099695,
+        "recall_at_cut": 0.5013623978201635,
+        "validation_candidate_cut": 0.4720757305622101,
+        "ap": 0.3753608279112337,
+        "precision_at_50_recall": 0.3881856540084388,
+        "blank_mean": 0.2979579594445256,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.5728934291500087
+      },
+      "rotate": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.2726347914547304,
+        "recall_at_cut": 0.5013623978201635,
+        "validation_candidate_cut": 0.41611653566360474,
+        "ap": 0.36116386659666094,
+        "precision_at_50_recall": 0.40707964601769914,
+        "blank_mean": 0.30043533580974147,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.4744013411724369
+      }
+    }
+  },
+  "cuts": {
+    "intensity": 0.46666666865348816,
+    "center": 0.4720757305622101,
+    "rotate": 0.41611653566360474
+  },
+  "selected": "center"
+}

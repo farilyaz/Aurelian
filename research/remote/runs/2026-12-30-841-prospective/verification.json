@@ -1,0 +1,73 @@
+{
+  "protocol_sha256": "cf8b058f84779e97dc95b6236fc996dd39b6ccb72029faa698731bc969de7610",
+  "spatial_and_budget_checks": "passed",
+  "amendment_sha256": "6d579c6d5fce8aa0d96ed12603ff842e42e6715a7051872fc7b99a265c0e3e2c",
+  "transfer_bound_mib": 384,
+  "recomputed_balanced_ap": {
+    "context": 0.083796477987688,
+    "texture": 0.10372402159113456
+  },
+  "primary_delta": -0.019927543603446563,
+  "artifact_ledger": [
+    {
+      "file": "tile-01.npz",
+      "sha256": "94a725b42166729052672f8e960838960c906924f07cfe120a31f79472197ac5",
+      "known_sha256": "773c8187be7b998d7c07de60bd48df9ac29aa652ad11d4b04ff4fc4aeabf9b94",
+      "label_sha256": "812f30aeb40322a7890cd5524b3f00f86fce409645b221a1abeaaa23bb572b82",
+      "origin_native_yx": [
+        9728,
+        13312
+      ]
+    },
+    {
+      "file": "tile-02.npz",
+      "sha256": "03b132f410e4f427f7e06f47954aea08ddd7f9329fe11462e9c6715add0c12e4",
+      "known_sha256": "1bb2b2cde3a7fbc577438437ecc76071c0977eeb2b3b23be3342734bab1859e1",
+      "label_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "origin_native_yx": [
+        12800,
+        10752
+      ]
+    },
+    {
+      "file": "tile-03.npz",
+      "sha256": "4fdadaebb1de277c8a6714efb2a989b4d1db4cde74d41b0e59c860e9efa10c09",
+      "known_sha256": "30b8525a24b523a8e96ec550499b165c732e32890294acd9637cfcbf0a8ee36c",
+      "label_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "origin_native_yx": [
+        2560,
+        15360
+      ]
+    },
+    {
+      "file": "tile-04.npz",
+      "sha256": "9bcb8256903ad117292d93fef8d0f21ee2d7eaa338c41c94aca7d7c5123dcea1",
+      "known_sha256": "f2c059034a4e9c2da598753c0f5238c678e9e2e7b26dca4e42cb60d1308fc216",
+      "label_sha256": "39995edb495e1e50ef8196a5a60886fd7f88b14fbbc7f1ed1e13c51f7f67de48",
+      "origin_native_yx": [
+        7168,
+        13824
+      ]
+    },
+    {
+      "file": "tile-05.npz",
+      "sha256": "8f6558a1b25697cca045854f2394c2776e35bf7ddc07956a6f6b309096fe485c",
+      "known_sha256": "e6c8fb7b7b3995e97e5c9bb64a34390bd6dc478f60350bc8cd7d28f919b6fa30",
+      "label_sha256": "77954e14fe076d95dca0cc3dd74a811fd1874f8443939209c885f53e1d73e153",
+      "origin_native_yx": [
+        3584,
+        14848
+      ]
+    },
+    {
+      "file": "tile-06.npz",
+      "sha256": "deed55ddbeed0d6e96c01bf2ee8daac55287b89065285aa631dbc18c04720d07",
+      "known_sha256": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f",
+      "label_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "origin_native_yx": [
+        11264,
+        11776
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/meta.json",
+    "metadata": {
+      "bbox": [
+        [
+          7123.02783203125,
+          9748.8828125,
+          -612.018798828125
+        ],
+        [
+          17689.25390625,
+          19278.84765625,
+          13444.810546875
+        ]
+      ],
+      "format": "tifxyz",
+      "scale": [
+        0.04956714527027027,
+        0.049647177419354836
+      ],
+      "scroll_source": "PHerc0841",
+      "type": "seg",
+      "uuid": "w00_transformed",
+      "volume": "4.681um_113keV_1.2m_binmean_2_PHerc_0841"
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00.zarr/2/.zarray",
+    "metadata": {
+      "chunks": [
+        17,
+        128,
+        128
+      ],
+      "compressor": null,
+      "dimension_separator": ".",
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        17,
+        3968,
+        4736
+      ],
+      "zarr_format": 2
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_inklabels_v2.zarr/2/.zarray",
+    "metadata": {
+      "chunks": [
+        65,
+        128,
+        128
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 3,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dimension_separator": "/",
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        65,
+        3968,
+        4736
+      ],
+      "zarr_format": 2
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_validation_mask_v2.zarr/2/.zarray",
+    "metadata": {
+      "chunks": [
+        65,
+        128,
+        128
+      ],
+      "compressor": {
+        "blocksize": 0,
+        "clevel": 3,
+        "cname": "zstd",
+        "id": "blosc",
+        "shuffle": 2
+      },
+      "dimension_separator": "/",
+      "dtype": "|u1",
+      "fill_value": 0,
+      "filters": null,
+      "order": "C",
+      "shape": [
+        65,
+        3968,
+        4736
+      ],
+      "zarr_format": 2
+    }
+  },
+  {
+    "url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/w00_supervision_mask_v2.zarr/.zattrs",
+    "metadata": {
+      "multiscales": [
+        {
+          "axes": [
+            {
+              "name": "z",
+              "type": "space"
+            },
+            {
+              "name": "y",
+              "type": "space"
+            },
+            {
+              "name": "x",
+              "type": "space"
+            }
+          ],
+          "datasets": [
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "0"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    2.0,
+                    2.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "1"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    4.0,
+                    4.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "2"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    8.0,
+                    8.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "3"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    16.0,
+                    16.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "4"
+            },
+            {
+              "coordinateTransformations": [
+                {
+                  "scale": [
+                    1.0,
+                    32.0,
+                    32.0
+                  ],
+                  "type": "scale"
+                }
+              ],
+              "path": "5"
+            }
+          ],
+          "name": "w00_supervision_mask_v2",
+          "version": "0.4"
+        }
+      ]
+    }
+  }
+]

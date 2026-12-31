@@ -1,0 +1,18 @@
+waiting for pid 3163 at Thu Dec 31 05:51:46 UTC 2026
+training process ended at Thu Dec 31 11:52:17 UTC 2026
+11:51:24 TRAIN {"step": 165100, "elapsed_s": 21576.1, "lr": 0.0, "loss": 0.6827, "bce": 0.591, "dice": 0.3668, "steps_per_s": 4.422, "samples_per_s": 141.5}
+11:51:36 TRAIN {"step": 165200, "elapsed_s": 21588.8, "lr": 0.0, "loss": 0.6809, "bce": 0.5901, "dice": 0.3633, "steps_per_s": 7.883, "samples_per_s": 252.2}
+11:51:48 TIME LIMIT reached 21600.0
+11:51:48 DONE steps 165288 elapsed_s 21600.0 best_step 21000 best_valmask_ap 0.7448
+11:51:48 FINAL WROTE /workspace/ink3d/runs/final_adamw_6h/final_metrics.json
+checkpoint exists: /workspace/ink3d/runs/final_adamw_6h/best_valmask.pt 25308433 bytes
+checkpoint exists: /workspace/ink3d/runs/final_adamw_6h/last.pt 25303329 bytes
+best_notta done Thu Dec 31 11:52:37 UTC 2026
+best_tta done Thu Dec 31 11:53:15 UTC 2026
+last_notta done Thu Dec 31 11:53:34 UTC 2026
+step eval step-030000 done Thu Dec 31 11:53:54 UTC 2026
+step eval step-060000 done Thu Dec 31 11:54:13 UTC 2026
+step eval step-090000 done Thu Dec 31 11:54:33 UTC 2026
+step eval step-120000 done Thu Dec 31 11:54:51 UTC 2026
+step eval step-150000 done Thu Dec 31 11:55:10 UTC 2026
+FINALIZATION COMPLETE Thu Dec 31 11:55:10 UTC 2026

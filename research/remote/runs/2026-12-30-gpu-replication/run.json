@@ -1,0 +1,15 @@
+{
+  "mode": "center",
+  "device": "cuda",
+  "requested": 8544,
+  "completed": 8544,
+  "train_crops": 1125,
+  "source_updates": {
+    "20250728140407": 4272,
+    "20260411134726": 4272
+  },
+  "volume_balanced": true,
+  "elapsed_seconds": 135.5042652701959,
+  "updates_per_second": 63.05336575910167,
+  "best_validation_loss": 1.3222813606262207
+}

@@ -1,0 +1,94 @@
+05:35:03 pending 61 chunks 18495
+05:35:45 saved pherc1667-w018 supervision_mask chunks 1248 nonzero 13899340 t 41.8
+05:35:52 saved phercparis4-w07 supervision_mask chunks 1445 nonzero 16003870 t 49.2
+05:36:05 saved phercparis4-w05 supervision_mask chunks 2320 nonzero 31930770 t 61.6
+05:36:21 saved phercparis4-w06 supervision_mask chunks 1000 nonzero 11074717 t 28.3
+05:36:23 saved phercparis4-w05 inklabels chunks 1191 nonzero 6737328 t 38.0
+05:36:43 saved phercparis4-w07 inklabels chunks 971 nonzero 5022838 t 38.3
+05:36:43 saved phercparis4-w01 supervision_mask chunks 774 nonzero 8268843 t 22.7
+05:36:51 saved pherc1667-w018 inklabels chunks 683 nonzero 3580927 t 27.9
+05:37:02 saved phercparis4-w03 supervision_mask chunks 573 nonzero 6169508 t 19.0
+05:37:05 saved phercparis4-w06 inklabels chunks 667 nonzero 3443040 t 21.9
+05:37:08 saved phercparis4-w00 supervision_mask chunks 530 nonzero 5798902 t 17.1
+05:37:23 saved phercparis4-w09 supervision_mask chunks 466 nonzero 5238005 t 18.1
+05:37:25 saved phercparis4-w01 inklabels chunks 439 nonzero 2163941 t 17.5
+05:37:26 saved pherc1667-w023 supervision_mask chunks 510 nonzero 5404437 t 23.8
+05:37:38 saved phercparis4-w02 supervision_mask chunks 435 nonzero 4647609 t 15.5
+05:37:41 saved phercparis4-w03 inklabels chunks 402 nonzero 2125255 t 15.2
+05:37:43 saved pherc1667-w013 supervision_mask chunks 316 nonzero 3358655 t 16.7
+05:37:53 saved phercparis4-w09 inklabels chunks 288 nonzero 1487875 t 14.6
+05:39:58 saved phercparis4-w00 inklabels chunks 274 nonzero 1335408 t 137.7
+05:40:00 saved pherc1667-w031 supervision_mask chunks 247 nonzero 2621780 t 126.7
+05:40:13 saved pherc1667-w023 inklabels chunks 259 nonzero 1419591 t 150.2
+05:40:30 saved phercparis4-w02 inklabels chunks 235 nonzero 1087282 t 31.5
+05:40:37 saved pherc1667-w013 inklabels chunks 197 nonzero 1012042 t 37.5
+05:40:42 saved pherc0139-w040 supervision_mask chunks 184 nonzero 1548394 t 28.9
+05:41:02 saved w040 supervision_mask chunks 182 nonzero 1629734 t 32.1
+05:41:07 saved w040 inklabels chunks 153 nonzero 745657 t 29.6
+05:41:09 saved pherc0139-w040 inklabels chunks 149 nonzero 687679 t 27.0
+05:41:20 saved pherc1667-w031 inklabels chunks 148 nonzero 778204 t 18.6
+05:41:21 saved pherc0139-w028 supervision_mask chunks 142 nonzero 1756635 t 13.7
+05:41:24 saved pherc1667-w029 supervision_mask chunks 139 nonzero 1213836 t 15.5
+05:41:30 saved pherc0139-w035 supervision_mask chunks 121 nonzero 1018807 t 9.4
+05:41:31 saved w035 supervision_mask chunks 122 nonzero 1071121 t 10.3
+05:41:35 saved w044 supervision_mask chunks 110 nonzero 1190307 t 11.1
+05:41:39 saved pherc0139-w028 inklabels chunks 100 nonzero 501452 t 9.0
+05:41:40 saved w035 inklabels chunks 89 nonzero 396164 t 8.8
+05:41:44 saved w044 inklabels chunks 89 nonzero 455469 t 9.1
+05:41:49 saved pherc1667-w028 supervision_mask chunks 86 nonzero 844786 t 10.2
+05:41:52 saved pherc1667-w029 inklabels chunks 85 nonzero 444385 t 12.5
+05:41:56 saved pherc0139-w017 supervision_mask chunks 82 nonzero 760923 t 11.3
+05:41:59 saved pherc0139-w035 inklabels chunks 74 nonzero 321475 t 9.9
+05:42:03 saved pherc1667-w028 inklabels chunks 70 nonzero 331857 t 10.6
+05:42:05 saved w039 supervision_mask chunks 68 nonzero 576220 t 8.8
+05:42:05 saved pherc0139-w039 supervision_mask chunks 61 nonzero 546650 t 6.2
+05:42:09 saved w041 supervision_mask chunks 57 nonzero 555629 t 6.4
+05:42:10 saved pherc0139-w041 supervision_mask chunks 56 nonzero 526815 t 5.8
+05:42:11 saved pherc0139-w017 inklabels chunks 55 nonzero 236885 t 6.0
+05:42:15 saved pherc0139-w029 supervision_mask chunks 54 nonzero 478776 t 6.2
+05:42:16 saved pherc0139-w043 supervision_mask chunks 53 nonzero 433168 t 6.1
+05:42:18 saved pherc0139-w016 supervision_mask chunks 52 nonzero 500381 t 6.6
+05:42:21 saved pherc0139-w041 inklabels chunks 45 nonzero 219913 t 6.0
+05:42:23 saved pherc0139-w016 inklabels chunks 43 nonzero 157837 t 6.5
+05:42:24 saved pherc0139-w043 inklabels chunks 43 nonzero 193692 t 5.9
+05:42:27 saved pherc0814-46527 supervision_mask chunks 39 nonzero 428993 t 3.6
+05:42:29 saved w041 inklabels chunks 42 nonzero 231421 t 5.8
+05:42:29 saved pherc1667-w029 validation_mask chunks 42 nonzero 382353 t 7.6
+05:42:33 saved pherc0814-46527 inklabels chunks 37 nonzero 187170 t 4.5
+05:42:35 saved w039 inklabels chunks 39 nonzero 184948 t 7.1
+05:42:35 saved pherc0139-w039 inklabels chunks 38 nonzero 175085 t 6.3
+05:42:39 saved pherc0814-46527 validation_mask chunks 17 nonzero 161051 t 3.6
+05:42:39 saved pherc0139-w029 inklabels chunks 36 nonzero 143662 t 5.7
+05:44:46 saved pherc0139-w016 validation_mask chunks 23 nonzero 178146 t 131.4
+05:44:46 done pending 61 errors 0 t 582.9
+05:44:46 building survey...
+05:44:48 SURVEY pherc0139-w016 shape [7020, 7220] tiles 60 known 500381 ink 116584 ink_tiles 43 val 178146
+05:44:49 SURVEY pherc0139-w017 shape [6940, 7260] tiles 82 known 760923 ink 236885 ink_tiles 55 val 0
+05:44:50 SURVEY pherc0139-w028 shape [5880, 7940] tiles 155 known 1756635 ink 438217 ink_tiles 100 val 0
+05:44:52 SURVEY pherc0139-w029 shape [5820, 8020] tiles 58 known 478776 ink 122659 ink_tiles 36 val 0
+05:44:53 SURVEY pherc0139-w035 shape [5660, 5100] tiles 121 known 1018807 ink 321475 ink_tiles 74 val 0
+05:44:54 SURVEY pherc0139-w039 shape [8320, 7500] tiles 61 known 546650 ink 175085 ink_tiles 38 val 0
+05:44:56 SURVEY pherc0139-w040 shape [6220, 7760] tiles 184 known 1548394 ink 687679 ink_tiles 149 val 0
+05:44:57 SURVEY pherc0139-w041 shape [6020, 7800] tiles 56 known 526815 ink 219913 ink_tiles 45 val 0
+05:44:59 SURVEY pherc0139-w043 shape [5940, 7900] tiles 53 known 433168 ink 193692 ink_tiles 43 val 0
+05:44:59 SURVEY pherc0814-46527 shape [2130, 3455] tiles 48 known 428993 ink 127043 ink_tiles 37 val 161051
+05:45:06 SURVEY pherc1667-w013 shape [10400, 19900] tiles 316 known 3358655 ink 1012042 ink_tiles 197 val 0
+05:45:14 SURVEY pherc1667-w018 shape [10595, 24525] tiles 1321 known 13899340 ink 3165510 ink_tiles 683 val 0
+05:45:23 SURVEY pherc1667-w023 shape [10465, 25590] tiles 532 known 5404437 ink 1295831 ink_tiles 259 val 0
+05:45:25 SURVEY pherc1667-w028 shape [9355, 7585] tiles 106 known 844786 ink 230544 ink_tiles 70 val 0
+05:45:27 SURVEY pherc1667-w029 shape [9500, 7830] tiles 158 known 1213836 ink 356351 ink_tiles 85 val 382353
+05:45:29 SURVEY pherc1667-w031 shape [9370, 8045] tiles 276 known 2621780 ink 624019 ink_tiles 148 val 0
+05:45:32 SURVEY phercparis4-w00 shape [7990, 12990] tiles 530 known 5798902 ink 1335408 ink_tiles 274 val 0
+05:45:36 SURVEY phercparis4-w01 shape [12650, 9100] tiles 770 known 8259384 ink 2161149 ink_tiles 438 val 0
+05:45:39 SURVEY phercparis4-w02 shape [8545, 11005] tiles 430 known 4621941 ink 1071378 ink_tiles 231 val 0
+05:45:42 SURVEY phercparis4-w03 shape [8575, 12810] tiles 573 known 6169508 ink 2125255 ink_tiles 402 val 0
+05:45:50 SURVEY phercparis4-w05 shape [12700, 18930] tiles 2320 known 31930770 ink 6737328 ink_tiles 1191 val 0
+05:45:54 SURVEY phercparis4-w06 shape [12750, 9995] tiles 1000 known 11074717 ink 3443040 ink_tiles 667 val 0
+05:46:05 SURVEY phercparis4-w07 shape [13010, 27035] tiles 1445 known 16003870 ink 5022838 ink_tiles 971 val 0
+05:46:10 SURVEY phercparis4-w09 shape [8020, 18950] tiles 466 known 5238005 ink 1487875 ink_tiles 288 val 0
+05:46:11 SURVEY w035 shape [5820, 5240] tiles 133 known 1071121 ink 334035 ink_tiles 89 val 0
+05:46:13 SURVEY w039 shape [8560, 7720] tiles 68 known 576220 ink 182429 ink_tiles 39 val 0
+05:46:15 SURVEY w040 shape [6400, 7980] tiles 184 known 1629734 ink 716725 ink_tiles 153 val 0
+05:46:16 SURVEY w041 shape [6200, 8020] tiles 57 known 555629 ink 229884 ink_tiles 42 val 0
+05:46:18 SURVEY w044 shape [6040, 8160] tiles 110 known 1190307 ink 451297 ink_tiles 89 val 0
+05:46:18 ALL DONE 674.6

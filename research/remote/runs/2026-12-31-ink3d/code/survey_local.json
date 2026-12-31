@@ -1,0 +1,742 @@
+{
+ "pherc0139-w016": {
+  "name": "pherc0139-w016",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   7020,
+   7220
+  ],
+  "mask_values": {
+   "0": 50184019,
+   "1": 500381
+  },
+  "ink_values": {
+   "0": 50526563,
+   "1": 157837
+  },
+  "known_px": 500381,
+  "ink_px": 116584,
+  "known_px_raw": 500381,
+  "ink_px_raw": 157837,
+  "n_tiles": 60,
+  "known_tiles": 52,
+  "ink_tiles": 43,
+  "validation": {
+   "px": 178146,
+   "tiles_in_list": 19,
+   "overlap_known": 0,
+   "overlap_ink": 41253
+  }
+ },
+ "pherc0139-w017": {
+  "name": "pherc0139-w017",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   6940,
+   7260
+  ],
+  "mask_values": {
+   "0": 49623477,
+   "1": 760923
+  },
+  "ink_values": {
+   "0": 50147515,
+   "1": 236885
+  },
+  "known_px": 760923,
+  "ink_px": 236885,
+  "known_px_raw": 760923,
+  "ink_px_raw": 236885,
+  "n_tiles": 82,
+  "known_tiles": 82,
+  "ink_tiles": 55,
+  "validation": null
+ },
+ "pherc0139-w028": {
+  "name": "pherc0139-w028",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   5880,
+   7940
+  ],
+  "mask_values": {
+   "0": 44930565,
+   "1": 1756635
+  },
+  "ink_values": {
+   "0": 46185748,
+   "1": 501452
+  },
+  "known_px": 1756635,
+  "ink_px": 438217,
+  "known_px_raw": 1756635,
+  "ink_px_raw": 501452,
+  "n_tiles": 155,
+  "known_tiles": 142,
+  "ink_tiles": 100,
+  "validation": null
+ },
+ "pherc0139-w029": {
+  "name": "pherc0139-w029",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   5820,
+   8020
+  ],
+  "mask_values": {
+   "0": 46197624,
+   "1": 478776
+  },
+  "ink_values": {
+   "0": 46532738,
+   "1": 143662
+  },
+  "known_px": 478776,
+  "ink_px": 122659,
+  "known_px_raw": 478776,
+  "ink_px_raw": 143662,
+  "n_tiles": 58,
+  "known_tiles": 54,
+  "ink_tiles": 36,
+  "validation": null
+ },
+ "pherc0139-w035": {
+  "name": "pherc0139-w035",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   5660,
+   5100
+  ],
+  "mask_values": {
+   "0": 27847193,
+   "1": 1018807
+  },
+  "ink_values": {
+   "0": 28544525,
+   "1": 321475
+  },
+  "known_px": 1018807,
+  "ink_px": 321475,
+  "known_px_raw": 1018807,
+  "ink_px_raw": 321475,
+  "n_tiles": 121,
+  "known_tiles": 121,
+  "ink_tiles": 74,
+  "validation": null
+ },
+ "pherc0139-w039": {
+  "name": "pherc0139-w039",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   8320,
+   7500
+  ],
+  "mask_values": {
+   "0": 61853350,
+   "1": 546650
+  },
+  "ink_values": {
+   "0": 62224915,
+   "1": 175085
+  },
+  "known_px": 546650,
+  "ink_px": 175085,
+  "known_px_raw": 546650,
+  "ink_px_raw": 175085,
+  "n_tiles": 61,
+  "known_tiles": 61,
+  "ink_tiles": 38,
+  "validation": null
+ },
+ "pherc0139-w040": {
+  "name": "pherc0139-w040",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   6220,
+   7760
+  ],
+  "mask_values": {
+   "0": 46718806,
+   "1": 1548394
+  },
+  "ink_values": {
+   "0": 47579521,
+   "1": 687679
+  },
+  "known_px": 1548394,
+  "ink_px": 687679,
+  "known_px_raw": 1548394,
+  "ink_px_raw": 687679,
+  "n_tiles": 184,
+  "known_tiles": 184,
+  "ink_tiles": 149,
+  "validation": null
+ },
+ "pherc0139-w041": {
+  "name": "pherc0139-w041",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   6020,
+   7800
+  ],
+  "mask_values": {
+   "0": 46429185,
+   "1": 526815
+  },
+  "ink_values": {
+   "0": 46736087,
+   "1": 219913
+  },
+  "known_px": 526815,
+  "ink_px": 219913,
+  "known_px_raw": 526815,
+  "ink_px_raw": 219913,
+  "n_tiles": 56,
+  "known_tiles": 56,
+  "ink_tiles": 45,
+  "validation": null
+ },
+ "pherc0139-w043": {
+  "name": "pherc0139-w043",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   5940,
+   7900
+  ],
+  "mask_values": {
+   "0": 46492832,
+   "1": 433168
+  },
+  "ink_values": {
+   "0": 46732308,
+   "1": 193692
+  },
+  "known_px": 433168,
+  "ink_px": 193692,
+  "known_px_raw": 433168,
+  "ink_px_raw": 193692,
+  "n_tiles": 53,
+  "known_tiles": 53,
+  "ink_tiles": 43,
+  "validation": null
+ },
+ "pherc0814-46527": {
+  "name": "pherc0814-46527",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   2130,
+   3455
+  ],
+  "mask_values": {
+   "0": 6930157,
+   "1": 428993
+  },
+  "ink_values": {
+   "0": 7171980,
+   "1": 187170
+  },
+  "known_px": 428993,
+  "ink_px": 127043,
+  "known_px_raw": 428993,
+  "ink_px_raw": 187170,
+  "n_tiles": 48,
+  "known_tiles": 39,
+  "ink_tiles": 37,
+  "validation": {
+   "px": 161051,
+   "tiles_in_list": 15,
+   "overlap_known": 0,
+   "overlap_ink": 60127
+  }
+ },
+ "pherc1667-w013": {
+  "name": "pherc1667-w013",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   10400,
+   19900
+  ],
+  "mask_values": {
+   "0": 203601345,
+   "1": 3358655
+  },
+  "ink_values": {
+   "0": 205947958,
+   "1": 1012042
+  },
+  "known_px": 3358655,
+  "ink_px": 1012042,
+  "known_px_raw": 3358655,
+  "ink_px_raw": 1012042,
+  "n_tiles": 316,
+  "known_tiles": 316,
+  "ink_tiles": 197,
+  "validation": null
+ },
+ "pherc1667-w018": {
+  "name": "pherc1667-w018",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   10595,
+   24525
+  ],
+  "mask_values": {
+   "0": 245943035,
+   "1": 13899340
+  },
+  "ink_values": {
+   "0": 256261448,
+   "1": 3580927
+  },
+  "known_px": 13899340,
+  "ink_px": 3165510,
+  "known_px_raw": 13899340,
+  "ink_px_raw": 3580927,
+  "n_tiles": 1321,
+  "known_tiles": 1248,
+  "ink_tiles": 683,
+  "validation": null
+ },
+ "pherc1667-w023": {
+  "name": "pherc1667-w023",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   10465,
+   25590
+  ],
+  "mask_values": {
+   "0": 262394913,
+   "1": 5404437
+  },
+  "ink_values": {
+   "0": 266379759,
+   "1": 1419591
+  },
+  "known_px": 5404437,
+  "ink_px": 1295831,
+  "known_px_raw": 5404437,
+  "ink_px_raw": 1419591,
+  "n_tiles": 532,
+  "known_tiles": 510,
+  "ink_tiles": 259,
+  "validation": null
+ },
+ "pherc1667-w028": {
+  "name": "pherc1667-w028",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   9355,
+   7585
+  ],
+  "mask_values": {
+   "0": 70112889,
+   "1": 844786
+  },
+  "ink_values": {
+   "0": 70625818,
+   "1": 331857
+  },
+  "known_px": 844786,
+  "ink_px": 230544,
+  "known_px_raw": 844786,
+  "ink_px_raw": 331857,
+  "n_tiles": 106,
+  "known_tiles": 86,
+  "ink_tiles": 70,
+  "validation": null
+ },
+ "pherc1667-w029": {
+  "name": "pherc1667-w029",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   9500,
+   7830
+  ],
+  "mask_values": {
+   "0": 73171164,
+   "1": 1213836
+  },
+  "ink_values": {
+   "0": 73940615,
+   "1": 444385
+  },
+  "known_px": 1213836,
+  "ink_px": 356351,
+  "known_px_raw": 1213836,
+  "ink_px_raw": 444385,
+  "n_tiles": 158,
+  "known_tiles": 139,
+  "ink_tiles": 85,
+  "validation": {
+   "px": 382353,
+   "tiles_in_list": 26,
+   "overlap_known": 0,
+   "overlap_ink": 88034
+  }
+ },
+ "pherc1667-w031": {
+  "name": "pherc1667-w031",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   9370,
+   8045
+  ],
+  "mask_values": {
+   "0": 72759870,
+   "1": 2621780
+  },
+  "ink_values": {
+   "0": 74603446,
+   "1": 778204
+  },
+  "known_px": 2621780,
+  "ink_px": 624019,
+  "known_px_raw": 2621780,
+  "ink_px_raw": 778204,
+  "n_tiles": 276,
+  "known_tiles": 247,
+  "ink_tiles": 148,
+  "validation": null
+ },
+ "phercparis4-w00": {
+  "name": "phercparis4-w00",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   7990,
+   12990
+  ],
+  "mask_values": {
+   "0": 97991198,
+   "1": 5798902
+  },
+  "ink_values": {
+   "0": 102454692,
+   "1": 1335408
+  },
+  "known_px": 5798902,
+  "ink_px": 1335408,
+  "known_px_raw": 5798902,
+  "ink_px_raw": 1335408,
+  "n_tiles": 530,
+  "known_tiles": 530,
+  "ink_tiles": 274,
+  "validation": null
+ },
+ "phercparis4-w01": {
+  "name": "phercparis4-w01",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   12650,
+   9100
+  ],
+  "mask_values": {
+   "0": 106846157,
+   "1": 8268843
+  },
+  "ink_values": {
+   "0": 112951059,
+   "1": 2163941
+  },
+  "known_px": 8259384,
+  "ink_px": 2161149,
+  "known_px_raw": 8268843,
+  "ink_px_raw": 2163941,
+  "n_tiles": 770,
+  "known_tiles": 770,
+  "ink_tiles": 438,
+  "validation": null
+ },
+ "phercparis4-w02": {
+  "name": "phercparis4-w02",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   8545,
+   11005
+  ],
+  "mask_values": {
+   "0": 89390116,
+   "1": 4647609
+  },
+  "ink_values": {
+   "0": 92950443,
+   "1": 1087282
+  },
+  "known_px": 4621941,
+  "ink_px": 1071378,
+  "known_px_raw": 4647609,
+  "ink_px_raw": 1087282,
+  "n_tiles": 430,
+  "known_tiles": 430,
+  "ink_tiles": 231,
+  "validation": null
+ },
+ "phercparis4-w03": {
+  "name": "phercparis4-w03",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   8575,
+   12810
+  ],
+  "mask_values": {
+   "0": 103676242,
+   "1": 6169508
+  },
+  "ink_values": {
+   "0": 107720495,
+   "1": 2125255
+  },
+  "known_px": 6169508,
+  "ink_px": 2125255,
+  "known_px_raw": 6169508,
+  "ink_px_raw": 2125255,
+  "n_tiles": 573,
+  "known_tiles": 573,
+  "ink_tiles": 402,
+  "validation": null
+ },
+ "phercparis4-w05": {
+  "name": "phercparis4-w05",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   12700,
+   18930
+  ],
+  "mask_values": {
+   "0": 208480230,
+   "1": 31930770
+  },
+  "ink_values": {
+   "0": 233673672,
+   "1": 6737328
+  },
+  "known_px": 31930770,
+  "ink_px": 6737328,
+  "known_px_raw": 31930770,
+  "ink_px_raw": 6737328,
+  "n_tiles": 2320,
+  "known_tiles": 2320,
+  "ink_tiles": 1191,
+  "validation": null
+ },
+ "phercparis4-w06": {
+  "name": "phercparis4-w06",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   12750,
+   9995
+  ],
+  "mask_values": {
+   "0": 116361533,
+   "1": 11074717
+  },
+  "ink_values": {
+   "0": 123993210,
+   "1": 3443040
+  },
+  "known_px": 11074717,
+  "ink_px": 3443040,
+  "known_px_raw": 11074717,
+  "ink_px_raw": 3443040,
+  "n_tiles": 1000,
+  "known_tiles": 1000,
+  "ink_tiles": 667,
+  "validation": null
+ },
+ "phercparis4-w07": {
+  "name": "phercparis4-w07",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   13010,
+   27035
+  ],
+  "mask_values": {
+   "0": 335721480,
+   "1": 16003870
+  },
+  "ink_values": {
+   "0": 346702512,
+   "1": 5022838
+  },
+  "known_px": 16003870,
+  "ink_px": 5022838,
+  "known_px_raw": 16003870,
+  "ink_px_raw": 5022838,
+  "n_tiles": 1445,
+  "known_tiles": 1445,
+  "ink_tiles": 971,
+  "validation": null
+ },
+ "phercparis4-w09": {
+  "name": "phercparis4-w09",
+  "folder": "aligned-scrollprizeorg-21slices",
+  "zplane": 10,
+  "shape": [
+   8020,
+   18950
+  ],
+  "mask_values": {
+   "0": 146740995,
+   "1": 5238005
+  },
+  "ink_values": {
+   "0": 150491125,
+   "1": 1487875
+  },
+  "known_px": 5238005,
+  "ink_px": 1487875,
+  "known_px_raw": 5238005,
+  "ink_px_raw": 1487875,
+  "n_tiles": 466,
+  "known_tiles": 466,
+  "ink_tiles": 288,
+  "validation": null
+ },
+ "w035": {
+  "name": "w035",
+  "folder": "native9-scrollprizeorg-21slices",
+  "zplane": 14,
+  "shape": [
+   5820,
+   5240
+  ],
+  "mask_values": {
+   "0": 29425679,
+   "255": 1071121
+  },
+  "ink_values": {
+   "0": 30100636,
+   "255": 396164
+  },
+  "known_px": 1071121,
+  "ink_px": 334035,
+  "known_px_raw": 1071121,
+  "ink_px_raw": 396164,
+  "n_tiles": 133,
+  "known_tiles": 122,
+  "ink_tiles": 89,
+  "validation": null
+ },
+ "w039": {
+  "name": "w039",
+  "folder": "native9-scrollprizeorg-21slices",
+  "zplane": 14,
+  "shape": [
+   8560,
+   7720
+  ],
+  "mask_values": {
+   "0": 65506980,
+   "255": 576220
+  },
+  "ink_values": {
+   "0": 65898252,
+   "255": 184948
+  },
+  "known_px": 576220,
+  "ink_px": 182429,
+  "known_px_raw": 576220,
+  "ink_px_raw": 184948,
+  "n_tiles": 68,
+  "known_tiles": 68,
+  "ink_tiles": 39,
+  "validation": null
+ },
+ "w040": {
+  "name": "w040",
+  "folder": "native9-scrollprizeorg-21slices",
+  "zplane": 14,
+  "shape": [
+   6400,
+   7980
+  ],
+  "mask_values": {
+   "0": 49442266,
+   "255": 1629734
+  },
+  "ink_values": {
+   "0": 50326343,
+   "255": 745657
+  },
+  "known_px": 1629734,
+  "ink_px": 716725,
+  "known_px_raw": 1629734,
+  "ink_px_raw": 745657,
+  "n_tiles": 184,
+  "known_tiles": 182,
+  "ink_tiles": 153,
+  "validation": null
+ },
+ "w041": {
+  "name": "w041",
+  "folder": "native9-scrollprizeorg-21slices",
+  "zplane": 14,
+  "shape": [
+   6200,
+   8020
+  ],
+  "mask_values": {
+   "0": 49168371,
+   "255": 555629
+  },
+  "ink_values": {
+   "0": 49492579,
+   "255": 231421
+  },
+  "known_px": 555629,
+  "ink_px": 229884,
+  "known_px_raw": 555629,
+  "ink_px_raw": 231421,
+  "n_tiles": 57,
+  "known_tiles": 57,
+  "ink_tiles": 42,
+  "validation": null
+ },
+ "w044": {
+  "name": "w044",
+  "folder": "native9-scrollprizeorg-21slices",
+  "zplane": 14,
+  "shape": [
+   6040,
+   8160
+  ],
+  "mask_values": {
+   "0": 48096093,
+   "255": 1190307
+  },
+  "ink_values": {
+   "0": 48830931,
+   "255": 455469
+  },
+  "known_px": 1190307,
+  "ink_px": 451297,
+  "known_px_raw": 1190307,
+  "ink_px_raw": 455469,
+  "n_tiles": 110,
+  "known_tiles": 110,
+  "ink_tiles": 89,
+  "validation": null
+ }
+}

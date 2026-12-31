@@ -1,0 +1,49 @@
+{
+  "reports": [
+    {
+      "segment": "pherc1667-w013",
+      "origin_yx": [
+        4224,
+        384
+      ],
+      "shape": [
+        1024,
+        3072
+      ],
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+      "mask_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray",
+      "label_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_inklabels.zarr/0/.zarray",
+      "ct_sha256": "b8fb4cadda1a32767f6a1ca4118ac033033b8aa5a4ffe839e80e0e5c4d151f2d",
+      "center_checkpoint_sha256": "dfea15aa4e39e9175a222de00de07fda3835a4a2c4631e4f2e1804b6f88e2840",
+      "selected_tile": null,
+      "forced_origin": [
+        4224,
+        384
+      ],
+      "reviewed_ink": 140382,
+      "reviewed_blank": 302882,
+      "valid_prediction": 3145728,
+      "metrics": {
+        "center_cnn": {
+          "ink_detected": 16463,
+          "blank_flagged": 18233
+        },
+        "depth_cnn": {
+          "ink_detected": 12225,
+          "blank_flagged": 15246
+        },
+        "texture": {
+          "ink_detected": 29538,
+          "blank_flagged": 58656
+        },
+        "cnn_sham": {
+          "ink_detected": 0,
+          "blank_flagged": 0
+        }
+      },
+      "center_components": 1055
+    }
+  ],
+  "bytes": 340274467,
+  "spacing_um": 9.596
+}

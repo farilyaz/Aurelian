@@ -1,0 +1,134 @@
+{
+  "reader": "letters-v2-real",
+  "expected_weights_sha256": "44946dadf0195ddb565f097acec0dd1d777af9b6c66d83995c1f4497aa587477",
+  "runs": [
+    {
+      "winding": "w023",
+      "arm": "center_cnn",
+      "letter_pixels": 110,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 0,
+      "null_letters_kept": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "texture",
+      "letter_pixels": 110,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 0,
+      "null_letters_kept": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "cnn_sham",
+      "letter_pixels": 110,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 0,
+      "null_letters_kept": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "published",
+      "letter_pixels": 110,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 1,
+      "null_letters_kept": [
+        0,
+        1,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "center_cnn",
+      "letter_pixels": 170,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 0,
+      "null_letters_kept": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "texture",
+      "letter_pixels": 170,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 0,
+      "null_letters_kept": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "cnn_sham",
+      "letter_pixels": 170,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 0,
+      "null_letters_kept": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "winding": "w023",
+      "arm": "published",
+      "letter_pixels": 170,
+      "status": "none",
+      "control_status": null,
+      "letters_kept": 2,
+      "null_letters_kept": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    }
+  ]
+}

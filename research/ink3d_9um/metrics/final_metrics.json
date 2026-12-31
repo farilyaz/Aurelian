@@ -1,0 +1,128 @@
+{
+ "best_step": 21000,
+ "best_valmask_ap": 0.7448348631098091,
+ "best_metrics": {
+  "groups": {
+   "valmask:pherc0139-w016": {
+    "n": 166028,
+    "pos": 41253,
+    "prevalence": 0.24847013756715736,
+    "ap": 0.6402606613085376,
+    "auroc": 0.8390371620022626,
+    "bal_acc": 0.7651939439649649,
+    "bal_thr": 0.35,
+    "bal_acc_05": 0.7216286550901797,
+    "mean_prob_pos": 0.604641318321228,
+    "mean_prob_neg": 0.3633948564529419
+   },
+   "holdout:pherc0139-w043": {
+    "n": 433168,
+    "pos": 193692,
+    "prevalence": 0.4471521442027112,
+    "ap": 0.8621999526862618,
+    "auroc": 0.8827740696063695,
+    "bal_acc": 0.7947016651863318,
+    "bal_thr": 0.44999999999999996,
+    "bal_acc_05": 0.7896568515263103,
+    "mean_prob_pos": 0.6719581484794617,
+    "mean_prob_neg": 0.38444027304649353
+   },
+   "valmask:pherc0814-46527": {
+    "n": 148727,
+    "pos": 60127,
+    "prevalence": 0.4042776362059344,
+    "ap": 0.8380825593209063,
+    "auroc": 0.8827576905407257,
+    "bal_acc": 0.7983624413351409,
+    "bal_thr": 0.35,
+    "bal_acc_05": 0.777830057022643,
+    "mean_prob_pos": 0.5987089276313782,
+    "mean_prob_neg": 0.3387085199356079
+   },
+   "valmask:pherc1667-w029": {
+    "n": 278055,
+    "pos": 88034,
+    "prevalence": 0.3166064267860675,
+    "ap": 0.7561613686999834,
+    "auroc": 0.8587833370433338,
+    "bal_acc": 0.7875690042098538,
+    "bal_thr": 0.49999999999999994,
+    "bal_acc_05": 0.7875690042098538,
+    "mean_prob_pos": 0.6039978265762329,
+    "mean_prob_neg": 0.35313987731933594
+   },
+   "holdout:pherc1667-w031": {
+    "n": 2621780,
+    "pos": 624019,
+    "prevalence": 0.23801348702026867,
+    "ap": 0.7091776403065765,
+    "auroc": 0.8476442114115011,
+    "bal_acc": 0.7764055797304346,
+    "bal_thr": 0.35,
+    "bal_acc_05": 0.7545216244468498,
+    "mean_prob_pos": 0.5653187036514282,
+    "mean_prob_neg": 0.3140614926815033
+   },
+   "holdout:phercparis4-w09": {
+    "n": 5238005,
+    "pos": 1487875,
+    "prevalence": 0.28405375710790653,
+    "ap": 0.8186051088318633,
+    "auroc": 0.9134225992524941,
+    "bal_acc": 0.8412302111329601,
+    "bal_thr": 0.49999999999999994,
+    "bal_acc_05": 0.8412302111329601,
+    "mean_prob_pos": 0.6850479245185852,
+    "mean_prob_neg": 0.34676533937454224
+   }
+  },
+  "valmask_macro_ap": 0.7448348631098091,
+  "valmask_macro_auroc": 0.8601927298621073,
+  "valmask_macro_bal": 0.7837084631699865,
+  "holdout_macro_ap": 0.7966609006082339,
+  "holdout_macro_auroc": 0.8812802934234548,
+  "holdout_macro_bal": 0.804112485349909,
+  "all_macro_ap": 0.7707478818590215
+ },
+ "config": {
+  "run_dir": "/workspace/ink3d/runs/final_adamw_6h",
+  "seconds": 21600.0,
+  "batch_size": 32,
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "momentum": 0.99,
+  "warmup_steps": 1000,
+  "min_lr_frac": 0.02,
+  "eval_every": 3000,
+  "log_every": 100,
+  "workers": 8,
+  "seed": 42,
+  "max_steps": 0,
+  "channels": [
+   32,
+   64,
+   128,
+   256
+  ],
+  "stem": 16,
+  "bottleneck": 384,
+  "bce_smooth": 0.5,
+  "dice_weight": 0.25,
+  "no_eval": false,
+  "eval_only": false,
+  "resume": "",
+  "train_tiles": 10697,
+  "val_groups": {
+   "valmask:pherc0139-w016": 19,
+   "holdout:pherc0139-w043": 53,
+   "valmask:pherc0814-46527": 15,
+   "valmask:pherc1667-w029": 26,
+   "holdout:pherc1667-w031": 247,
+   "holdout:phercparis4-w09": 466
+  }
+ },
+ "total_steps": 165288,
+ "total_elapsed_s": 21600.0,
+ "final_time": "2026-12-31T11:51:48Z"
+}

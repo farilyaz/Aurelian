@@ -1,0 +1,251 @@
+{
+  "note": "Model output: letter hypotheses from a learned line reader, not a reading. A papyrologist decides what is legible.",
+  "schema": 1,
+  "reader": {
+    "module": "kit.letterread",
+    "version": "0.4.1"
+  },
+  "weights": {
+    "name": "letters-v2-real",
+    "file": "letters-v2-real-step030000.npz",
+    "sha256": "44946dadf0195ddb565f097acec0dd1d777af9b6c66d83995c1f4497aa587477",
+    "format": "linenet-v1"
+  },
+  "seed": 601,
+  "engine": "linenet",
+  "letter_px": 170.0,
+  "working_scale": 0.09412,
+  "deskew_deg": -4.5,
+  "p_min": 0.722,
+  "lines": [
+    {
+      "line": 0,
+      "column": 0,
+      "y": 63.8,
+      "ink_only": "Ο··Η",
+      "letters": [
+        {
+          "glyph": "Ο",
+          "p": 0.854,
+          "kept": true,
+          "box": [
+            7.2,
+            177.2,
+            76.5,
+            221.0
+          ]
+        },
+        {
+          "glyph": "Ι",
+          "p": 0.249,
+          "kept": false,
+          "box": [
+            -9.5,
+            160.5,
+            289.0,
+            433.5
+          ]
+        },
+        {
+          "glyph": "Β",
+          "p": 0.314,
+          "kept": false,
+          "box": [
+            -19.6,
+            150.4,
+            416.5,
+            561.0
+          ]
+        },
+        {
+          "glyph": "Η",
+          "p": 0.756,
+          "kept": true,
+          "box": [
+            -33.0,
+            137.0,
+            586.5,
+            731.0
+          ]
+        }
+      ],
+      "n_kept": 2,
+      "chance": 0.33
+    },
+    {
+      "line": 1,
+      "column": 0,
+      "y": 318.8,
+      "ink_only": "··",
+      "letters": [
+        {
+          "glyph": "Ξ",
+          "p": 0.509,
+          "kept": false,
+          "box": [
+            255.5,
+            425.5,
+            161.5,
+            306.0
+          ]
+        },
+        {
+          "glyph": "Ι",
+          "p": 0.235,
+          "kept": false,
+          "box": [
+            235.4,
+            405.4,
+            416.5,
+            561.0
+          ]
+        }
+      ],
+      "n_kept": 0,
+      "chance": 0.33
+    }
+  ],
+  "columns": [
+    {
+      "x0": 0.0,
+      "x1": 1020.0,
+      "deskew_deg": -4.5,
+      "deskew_at_limit": false,
+      "lines": 2,
+      "control": {
+        "letters_kept": 2,
+        "null_letters_kept": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        "min_letters": 10,
+        "ratio": 1.0,
+        "status": "none",
+        "status_text": "Confident letters NOT above the controls: treat every letter here as noise.",
+        "chance": 0.67
+      }
+    }
+  ],
+  "control": {
+    "letters_kept": 2,
+    "null_letters_kept": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      2
+    ],
+    "nulls": [
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 0
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 0
+      },
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 1
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 1
+      },
+      {
+        "kind": "tile_shuffle",
+        "letters_kept": 0
+      },
+      {
+        "kind": "phase",
+        "letters_kept": 2
+      }
+    ],
+    "verdict": "confident letters NOT above the nulls: treat every letter here as noise",
+    "min_letters": 10,
+    "ratio": 1.0,
+    "status": "none",
+    "status_text": "Confident letters NOT above the controls: treat every letter here as noise."
+  },
+  "input_shape": [
+    384,
+    1024
+  ],
+  "input_scale": 1,
+  "letter_px_from": "given",
+  "letter_px_estimated": false,
+  "deskew_max_deg": 6.0,
+  "shear_fill": 0.0,
+  "orientation": {
+    "letters_kept": {
+      "as_is": 2,
+      "mirrored": 1,
+      "rot180": 1,
+      "rot90": 0,
+      "rot270": 0
+    },
+    "best": "as_is",
+    "note": "text the right way round should keep the most letters as_is",
+    "turns": "mirrored flips the image as read left to right; rot90, rot180 and rot270 turn it clockwise",
+    "best_view": {
+      "rotate": 0,
+      "mirror": false
+    }
+  },
+  "polarity": {
+    "asked": "bright",
+    "used": "bright",
+    "background": 0.038,
+    "trial": {
+      "rule": "auto: the image is read quickly as bright ink and as dark ink (one step of the scale search: up to 8 lines at the letter size, 2 nulls each), and the polarity whose letters kept exceed its own largest null by more is used; bright on a tie",
+      "letter_px": 170.0,
+      "bright": {
+        "letters_kept": 2,
+        "null_letters_kept": [
+          0,
+          2
+        ],
+        "margin": 0,
+        "status": "none"
+      },
+      "dark": {
+        "letters_kept": 0,
+        "null_letters_kept": [
+          0,
+          0
+        ],
+        "margin": 0,
+        "status": "none"
+      },
+      "choice": "bright"
+    }
+  },
+  "options": {
+    "letter_px": 170,
+    "polarity": "bright",
+    "nulls": 6,
+    "seed": 601,
+    "deskew_deg": 6.0,
+    "lines": null,
+    "p_min": null,
+    "null_rate": 0.05,
+    "lm_weight": null,
+    "beam": 32,
+    "scale_search": false,
+    "columns": 1,
+    "input_scale": 1,
+    "letter_px_fallback": false,
+    "min_letters": 10,
+    "shear_fill": null,
+    "lm": null,
+    "rotate": 0,
+    "mirror": false,
+    "orientation": true,
+    "control_map": false
+  }
+}

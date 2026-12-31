@@ -1,0 +1,112 @@
+{
+  "identity": {
+    "manifest_sha256": "b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c",
+    "files": {
+      "baselines.py": "159713897efbec7832fd0d818a69651be39c01c6fc6aaafacd701d1582650c5b",
+      "compare.py": "a0fb4761553c5f029155dd7739449a001d1fe39a365d20b2068a061f9bde1f20",
+      "train_ink.py": "cdbae54c4a67828d7a8b2ac69a855baddcf18a436f45a9dfc253f8a4887567bc",
+      "paris.py": "1bdbde9d80e6cfac297c41da15e20fbd9ab9e6e0a660050609eec1e79427b659",
+      "ink.py": "42f5af91e4b158238d2e5a3ae75d546708061c06a7272a21ba3c64894a58737f",
+      "sources.json": "b474f25918c01613378658270b3fa8df64aaf09cc6ec0cfc70ca2f82c6e9d323"
+    },
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "torch": "2.8.0+cu128"
+  },
+  "train": {
+    "sites": 5225,
+    "ink": 1256,
+    "blanks": 3969,
+    "prevalence": 0.24038277511961723,
+    "crops": 1068,
+    "crops_with_ink": 514,
+    "crops_with_blanks": 701
+  },
+  "split": "val",
+  "val": {
+    "counts": {
+      "sites": 1350,
+      "ink": 367,
+      "blanks": 983,
+      "prevalence": 0.27185185185185184,
+      "crops": 341,
+      "crops_with_ink": 180,
+      "crops_with_blanks": 225
+    },
+    "metrics": {
+      "train_prior": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 1.0,
+        "recall_at_cut": 1.0,
+        "validation_candidate_cut": 0.24038277511961723,
+        "ap": 0.27185185185185184,
+        "precision_at_50_recall": 0.27185185185185184,
+        "blank_mean": 0.2403827751196172,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.4282849174993356
+      },
+      "intensity": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.572736520854527,
+        "recall_at_cut": 0.5068119891008175,
+        "validation_candidate_cut": 0.4666666666666667,
+        "ap": 0.23329908775431205,
+        "precision_at_50_recall": 0.24833110814419226,
+        "blank_mean": 0.49416551971755135,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.4192411573799325
+      },
+      "contrast": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.37538148524923703,
+        "recall_at_cut": 0.5013623978201635,
+        "validation_candidate_cut": 0.613648857884081,
+        "ap": 0.36151922923207847,
+        "precision_at_50_recall": 0.33273056057866185,
+        "blank_mean": 0.3568104401832839,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.4597891448507378
+      },
+      "intensity_lr": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.44252288911495424,
+        "recall_at_cut": 0.5013623978201635,
+        "validation_candidate_cut": 0.500331444357724,
+        "ap": 0.29171440725357023,
+        "precision_at_50_recall": 0.2972536348949919,
+        "blank_mean": 0.49993603239163253,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.41670190807289675
+      },
+      "texture_lr": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.24313326551373346,
+        "recall_at_cut": 0.5013623978201635,
+        "validation_candidate_cut": 0.5566991689962434,
+        "ap": 0.4948716605542088,
+        "precision_at_50_recall": 0.43498817966903075,
+        "blank_mean": 0.41669541968517615,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.5391230183841185
+      },
+      "texture_trees": {
+        "prevalence": 0.27185185185185184,
+        "fpr_at_50_recall": 0.25737538148524924,
+        "recall_at_cut": 0.5013623978201635,
+        "validation_candidate_cut": 0.4651067027840093,
+        "ap": 0.5199496381773481,
+        "precision_at_50_recall": 0.42105263157894735,
+        "blank_mean": 0.35358249545362974,
+        "n": 1350,
+        "ink": 367,
+        "crop_balanced_ap": 0.5626024338631047
+      }
+    }
+  }
+}

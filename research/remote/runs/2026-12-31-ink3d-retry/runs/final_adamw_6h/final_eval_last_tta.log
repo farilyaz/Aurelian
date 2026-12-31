@@ -1,0 +1,8 @@
+loaded /workspace/ink3d/runs/final_adamw_6h/last.pt step 165000 params 6320130
+[final] valmask:pherc0139-w016: n=166028 pos=41253 AP=0.5030 AUROC=0.6875 bal=0.6748 bal05=0.6709 meanP+=0.470 meanP-=0.272 (0.7s)
+[final] holdout:pherc0139-w043: n=433168 pos=193692 AP=0.8011 AUROC=0.8403 bal=0.7740 bal05=0.7731 meanP+=0.654 meanP-=0.331 (0.6s)
+[final] valmask:pherc0814-46527: n=148727 pos=60127 AP=0.8003 AUROC=0.8383 bal=0.7417 bal05=0.7403 meanP+=0.537 meanP-=0.271 (0.2s)
+[final] valmask:pherc1667-w029: n=278055 pos=88034 AP=0.7594 AUROC=0.8650 bal=0.7935 bal05=0.7356 meanP+=0.543 meanP-=0.273 (0.3s)
+[final] holdout:pherc1667-w031: n=2621780 pos=624019 AP=0.6249 AUROC=0.7706 bal=0.7262 bal05=0.7008 meanP+=0.487 meanP-=0.250 (2.9s)
+[final] holdout:phercparis4-w09: n=5238005 pos=1487875 AP=0.8698 AUROC=0.9421 bal=0.8792 bal05=0.8694 meanP+=0.687 meanP-=0.274 (5.7s)
+WROTE /workspace/ink3d/runs/final_adamw_6h/final_eval_last_tta.json

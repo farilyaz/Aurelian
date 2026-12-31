@@ -1,0 +1,15 @@
+{
+  "mode": "center",
+  "device": "cpu",
+  "requested": 4,
+  "completed": 4,
+  "train_crops": 1125,
+  "source_updates": {
+    "20250728140407": 2,
+    "20260411134726": 2
+  },
+  "volume_balanced": true,
+  "elapsed_seconds": 18.110797974281013,
+  "updates_per_second": 0.22086271436964652,
+  "best_validation_loss": 1.4034385681152344
+}

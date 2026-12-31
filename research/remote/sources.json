@@ -1,0 +1,358 @@
+{
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/README.md",
+  "sha256": "c9a88ff970594fcef3788eb588bb75dbbd0e6436f4812f89074e26c0d9fef7a5",
+  "s3": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/",
+  "raw": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/",
+  "metadata": {
+    "shape": [
+      20974,
+      6621,
+      6621
+    ],
+    "chunks": [
+      128,
+      128,
+      128
+    ],
+    "dtype": "|u1",
+    "fill_value": 0,
+    "order": "C",
+    "filters": null,
+    "dimension_separator": "/",
+    "compressor": null,
+    "zarr_format": 2
+  },
+  "entries": [
+    {
+      "name": "pherc0139-w016",
+      "surface": "PHerc0139/segments/20250108000004-w029_2025010827/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20250108000004-w029_2025010827",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w016/pherc0139-w016_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w016/pherc0139-w016_supervision_mask.zarr/0/.zarray",
+      "validation_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w016/pherc0139-w016_validation_mask.zarr/0/.zarray"
+    },
+    {
+      "name": "pherc0139-w017",
+      "surface": "PHerc0139/segments/20250108000005-w030_2025010818/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20250108000005-w030_2025010818",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w017/pherc0139-w017_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w017/pherc0139-w017_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w028",
+      "surface": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20260115000000-w044_2026011522",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w028/pherc0139-w028_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w028/pherc0139-w028_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w029",
+      "surface": "PHerc0139/segments/20260126000000-w045_2026012619/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20260126000000-w045_2026012619",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w029/pherc0139-w029_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w029/pherc0139-w029_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w035",
+      "surface": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20260317000000-w035_2026031718",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w035/pherc0139-w035_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w035/pherc0139-w035_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w039",
+      "surface": "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20260302000000-w039_2026030210",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w039/pherc0139-w039_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w039/pherc0139-w039_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w040",
+      "surface": "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20250831000000-w040_2025083102",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w040/pherc0139-w040_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w040/pherc0139-w040_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w041",
+      "surface": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20260108000000-w041_2026010816",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w041/pherc0139-w041_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w041/pherc0139-w041_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0139-w043",
+      "surface": "PHerc0139/segments/20260112000000-w043_2026011217/surface-volumes/2.399um-0.22m-78keV-volume-20260102150214.zarr/",
+      "plane": 10,
+      "group": "PHerc0139/segments/20260112000000-w043_2026011217",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w043/pherc0139-w043_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0139-w043/pherc0139-w043_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc0814-46527",
+      "surface": "PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/2.399um-0.22m-78keV-volume-20260309142202.zarr/",
+      "plane": 10,
+      "group": "PHerc0814/segments/20260226000000-46527_2um_try2",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0814-46527/pherc0814-46527_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0814-46527/pherc0814-46527_supervision_mask.zarr/0/.zarray",
+      "validation_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc0814-46527/pherc0814-46527_validation_mask.zarr/0/.zarray"
+    },
+    {
+      "name": "pherc1667-w013",
+      "surface": "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+      "plane": 10,
+      "group": "PHerc1667/segments/20240304141531-w013_20240304141531_flatboi",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w013/pherc1667-w013_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc1667-w018",
+      "surface": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+      "plane": 10,
+      "group": "PHerc1667/segments/20240304144031-w018_20240304144031_flatboi",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w018/pherc1667-w018_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc1667-w023",
+      "surface": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+      "plane": 10,
+      "group": "PHerc1667/segments/20240304161941-w023_20240304161941_flatboi",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc1667-w028",
+      "surface": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+      "plane": 10,
+      "group": "PHerc1667/segments/20251208130119-w028_20251208130119156_flatboi",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w028/pherc1667-w028_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "pherc1667-w029",
+      "surface": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+      "plane": 10,
+      "group": "PHerc1667/segments/20251212185248-w029_20251212185248662_flatboi",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w029/pherc1667-w029_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w029/pherc1667-w029_supervision_mask.zarr/0/.zarray",
+      "validation_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w029/pherc1667-w029_validation_mask.zarr/0/.zarray"
+    },
+    {
+      "name": "pherc1667-w031",
+      "surface": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/",
+      "plane": 10,
+      "group": "PHerc1667/segments/20251223230000-w031_2025122323_flatboi",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w031/pherc1667-w031_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w031/pherc1667-w031_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w00",
+      "surface": "PHercParis4/segments/20231016151002/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20231016151002",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w00/phercparis4-w00_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w00/phercparis4-w00_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w01",
+      "surface": "PHercParis4/segments/20230702185753/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20230702185753",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w01/phercparis4-w01_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w01/phercparis4-w01_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w02",
+      "surface": "PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20231031143852",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w03",
+      "surface": "PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20231106155351",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w05",
+      "surface": "PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20231012184424",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w06",
+      "surface": "PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20231210121321",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w07",
+      "surface": "PHercParis4/segments/20231007101619/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20231007101619",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w07/phercparis4-w07_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w07/phercparis4-w07_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "phercparis4-w09",
+      "surface": "PHercParis4/segments/20230929220926/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/",
+      "plane": 10,
+      "group": "PHercParis4/segments/20230929220926",
+      "inklabels": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w09/phercparis4-w09_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w09/phercparis4-w09_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null
+    },
+    {
+      "name": "w035",
+      "surface": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "plane": 14,
+      "group": "PHerc0139/segments/20260317000000-w035_2026031718",
+      "inklabels": "ink_9um/labels/native9-scrollprizeorg-21slices/w035/w035_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/native9-scrollprizeorg-21slices/w035/w035_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null,
+      "meshes": [
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz/",
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/"
+      ],
+      "inklabels_shape": [
+        28,
+        5820,
+        5240
+      ],
+      "supervision_mask_shape": [
+        28,
+        5820,
+        5240
+      ]
+    },
+    {
+      "name": "w039",
+      "surface": "PHerc0139/segments/20260302000000-w039_2026030210/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "plane": 14,
+      "group": "PHerc0139/segments/20260302000000-w039_2026030210",
+      "inklabels": "ink_9um/labels/native9-scrollprizeorg-21slices/w039/w039_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/native9-scrollprizeorg-21slices/w039/w039_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null,
+      "meshes": [
+        "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um-t2.tifxyz/",
+        "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/"
+      ],
+      "inklabels_shape": [
+        28,
+        8560,
+        7720
+      ],
+      "supervision_mask_shape": [
+        28,
+        8560,
+        7720
+      ]
+    },
+    {
+      "name": "w040",
+      "surface": "PHerc0139/segments/20250831000000-w040_2025083102/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "plane": 14,
+      "group": "PHerc0139/segments/20250831000000-w040_2025083102",
+      "inklabels": "ink_9um/labels/native9-scrollprizeorg-21slices/w040/w040_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/native9-scrollprizeorg-21slices/w040/w040_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null,
+      "meshes": [
+        "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um-t2.tifxyz/",
+        "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/"
+      ],
+      "inklabels_shape": [
+        28,
+        6400,
+        7980
+      ],
+      "supervision_mask_shape": [
+        28,
+        6400,
+        7980
+      ]
+    },
+    {
+      "name": "w041",
+      "surface": "PHerc0139/segments/20260108000000-w041_2026010816/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "plane": 14,
+      "group": "PHerc0139/segments/20260108000000-w041_2026010816",
+      "inklabels": "ink_9um/labels/native9-scrollprizeorg-21slices/w041/w041_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/native9-scrollprizeorg-21slices/w041/w041_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null,
+      "meshes": [
+        "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um-t2.tifxyz/",
+        "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/"
+      ],
+      "inklabels_shape": [
+        28,
+        6200,
+        8020
+      ],
+      "supervision_mask_shape": [
+        28,
+        6200,
+        8020
+      ]
+    },
+    {
+      "name": "w044",
+      "surface": "PHerc0139/segments/20260115000000-w044_2026011522/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+      "plane": 14,
+      "group": "PHerc0139/segments/20260115000000-w044_2026011522",
+      "inklabels": "ink_9um/labels/native9-scrollprizeorg-21slices/w044/w044_inklabels.zarr/0/.zarray",
+      "supervision_mask": "ink_9um/labels/native9-scrollprizeorg-21slices/w044/w044_supervision_mask.zarr/0/.zarray",
+      "validation_mask": null,
+      "meshes": [
+        "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um-t2.tifxyz/",
+        "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/"
+      ],
+      "inklabels_shape": [
+        28,
+        6040,
+        8160
+      ],
+      "supervision_mask_shape": [
+        28,
+        6040,
+        8160
+      ]
+    }
+  ]
+}

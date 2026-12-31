@@ -1,0 +1,15 @@
+loaded /workspace/ink3d/runs/final_adamw_6h/best_valmask.pt step 21000 params 6320130
+[final] valmask:pherc0139-w016: n=166028 pos=41253 AP=0.5226 AUROC=0.7584 bal=0.6939 bal05=0.6730 meanP+=0.515 meanP-=0.393 (0.7s)
+[final] holdout:pherc0139-w043: n=433168 pos=193692 AP=0.7047 AUROC=0.7539 bal=0.6830 bal05=0.6830 meanP+=0.557 meanP-=0.436 (0.8s)
+[final] valmask:pherc0814-46527: n=148727 pos=60127 AP=0.7524 AUROC=0.7729 bal=0.7208 bal05=0.7208 meanP+=0.524 meanP-=0.392 (0.2s)
+[final] valmask:pherc1667-w029: n=278055 pos=88034 AP=0.6391 AUROC=0.7891 bal=0.7215 bal05=0.7092 meanP+=0.505 meanP-=0.379 (0.4s)
+[final] holdout:pherc1667-w031: n=2621780 pos=624019 AP=0.5682 AUROC=0.7956 bal=0.7324 bal05=0.6605 meanP+=0.470 meanP-=0.339 (4.2s)
+[final] holdout:phercparis4-w09: n=5238005 pos=1487875 AP=0.6327 AUROC=0.8230 bal=0.7448 bal05=0.7362 meanP+=0.547 meanP-=0.391 (7.8s)
+[baseline] valmask:pherc0139-w016: intensity(brighter=ink) AP=0.2381 AUROC=0.4737 | inverted-sign AP=0.2528 AUROC=0.5263 | highpass AP=0.2366 AUROC=0.4724
+[baseline] holdout:pherc0139-w043: intensity(brighter=ink) AP=0.4751 AUROC=0.5389 | inverted-sign AP=0.4262 AUROC=0.4611 | highpass AP=0.4623 AUROC=0.5136
+[baseline] valmask:pherc0814-46527: intensity(brighter=ink) AP=0.4353 AUROC=0.5229 | inverted-sign AP=0.3938 AUROC=0.4771 | highpass AP=0.4246 AUROC=0.5029
+[baseline] valmask:pherc1667-w029: intensity(brighter=ink) AP=0.3188 AUROC=0.5036 | inverted-sign AP=0.3200 AUROC=0.4964 | highpass AP=0.3201 AUROC=0.5002
+[baseline] holdout:pherc1667-w031: intensity(brighter=ink) AP=0.2481 AUROC=0.5181 | inverted-sign AP=0.2291 AUROC=0.4819 | highpass AP=0.2450 AUROC=0.5081
+[baseline] holdout:phercparis4-w09: intensity(brighter=ink) AP=0.3022 AUROC=0.5189 | inverted-sign AP=0.2752 AUROC=0.4811 | highpass AP=0.2963 AUROC=0.4996
+WROTE /workspace/ink3d/runs/final_adamw_6h/final_eval_best_tta.json
+saved samples 6

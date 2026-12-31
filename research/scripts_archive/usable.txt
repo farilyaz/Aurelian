@@ -1,0 +1,14 @@
+0125_0Ns   sheets  8 usable 0.37 total 5.0 cm2
+0175A_0Ns  sheets 15 usable 0.62 total 13.4 cm2
+0175B_0Ns  sheets 14 usable 0.48 total 9.7 cm2
+0191_0Ns   sheets 14 usable 0.54 total 12.9 cm2
+0257_0Ns   sheets 12 usable 0.35 total 7.2 cm2
+0483A_0Ns  sheets 13 usable 0.46 total 8.7 cm2
+0483B_0Ns  sheets 14 usable 0.55 total 11.1 cm2
+0490A_0Ns  sheets 14 usable 0.50 total 10.1 cm2
+0800_0Ns   sheets 12 usable 0.58 total 10.1 cm2
+0813_0Ns   sheets 12 usable 0.45 total 9.2 cm2
+0826_0Ns   sheets 12 usable 0.41 total 8.5 cm2
+0841_0Ns   sheets 14 usable 0.49 total 11.8 cm2
+1203_0Ns   sheets 16 usable 0.39 total 10.6 cm2
+1545_0Ns   sheets 10 usable 0.53 total 9.1 cm2

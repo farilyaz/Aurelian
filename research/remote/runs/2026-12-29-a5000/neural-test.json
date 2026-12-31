@@ -1,0 +1,58 @@
+{
+  "identity": [
+    "b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c",
+    "67e7671bf3147f83ee0f35753db818908b18340db14c5e31b34d866cc26df90a",
+    "f3017dfb1f0fd4217ba9c52bf1021a4fbba0ee60878fb6c8e8a7aa9a55bd66de",
+    "de9645c1bfb27647821d5647d0593a770086aeac3cd814d6482e3bfffec2a24e",
+    "5756251ebfe412432698d45485f49629de5bc790d6e2dbf430f728047cf984f5",
+    "a0fb4761553c5f029155dd7739449a001d1fe39a365d20b2068a061f9bde1f20",
+    "42f5af91e4b158238d2e5a3ae75d546708061c06a7272a21ba3c64894a58737f",
+    "cdbae54c4a67828d7a8b2ac69a855baddcf18a436f45a9dfc253f8a4887567bc",
+    "3557c32d4eb67af4833caa3aa2a87a3b46618922ca171c90d8c520e23dd22323",
+    "1bdbde9d80e6cfac297c41da15e20fbd9ab9e6e0a660050609eec1e79427b659"
+  ],
+  "completed": 8544,
+  "split": "test",
+  "steps": {
+    "center": 6750,
+    "rotate": 2250
+  },
+  "segments": {
+    "Paris4-test": {
+      "intensity": {
+        "prevalence": 0.45830639948287005,
+        "ap": 0.5367678711886683,
+        "blank_mean": 0.4004352188142359,
+        "n": 1547,
+        "ink": 709,
+        "crop_balanced_ap": 0.5452871709834581,
+        "frozen_cut": 0.46666666865348816,
+        "recall": 0.4710860366713681,
+        "false_positive_rate": 0.33770883054892603
+      },
+      "center": {
+        "prevalence": 0.45830639948287005,
+        "ap": 0.5731504037969022,
+        "blank_mean": 0.36739174338298614,
+        "n": 1547,
+        "ink": 709,
+        "crop_balanced_ap": 0.5411286756763468,
+        "frozen_cut": 0.4720757305622101,
+        "recall": 0.4809590973201692,
+        "false_positive_rate": 0.3794749403341289
+      },
+      "rotate": {
+        "prevalence": 0.45830639948287005,
+        "ap": 0.5366705974042367,
+        "blank_mean": 0.3587884443692705,
+        "n": 1547,
+        "ink": 709,
+        "crop_balanced_ap": 0.5217682155947247,
+        "frozen_cut": 0.41611653566360474,
+        "recall": 0.5303244005641748,
+        "false_positive_rate": 0.37708830548926014
+      }
+    }
+  },
+  "selected": "center"
+}

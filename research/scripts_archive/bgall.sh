@@ -1,0 +1,1 @@
+env/v/bin/python bgrun.py gr/trtests.json $1 $2; for i in ${2//,/ }; do env/v/bin/python bgan.py gr/trtests.json $1 $i > bg/$1$i.an; ~/.local/bin/aheno run env/v/bin/python bgedge.py gr/trtests.json $1 $i | grep -E '==|0.85 win 3'; done

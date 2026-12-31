@@ -1,0 +1,68 @@
+{
+  "platform": "Linux",
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "parameter_count": 143073,
+  "free_bytes": 25425506304,
+  "version_differences": {},
+  "linux": true,
+  "torch_cpu_smoke_required": true,
+  "data": {
+    "manifest_sha256": "b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c",
+    "rows": 1847,
+    "warnings": [],
+    "inventory": {
+      "axis_zyx": 0,
+      "chunks": 12656,
+      "conflicting_points": 0,
+      "cuts_l1": [
+        25616.17109375,
+        30166.2609375
+      ],
+      "linked_purge": 0,
+      "merged_same_label": 1286,
+      "original_points": 9627,
+      "purged_points": 219,
+      "raw_output_bytes": 1634107392,
+      "retained_points": 9408,
+      "splits": {
+        "test": {
+          "blank": 838,
+          "blank_crops": 264,
+          "components": 1622,
+          "crops": 438,
+          "ink": 709,
+          "ink_crops": 243,
+          "largest_crop_fraction": 0.0982546864899806,
+          "near_face": 339,
+          "prevalence": 0.45830639948287005
+        },
+        "train": {
+          "blank": 3969,
+          "blank_crops": 701,
+          "components": 6054,
+          "crops": 1068,
+          "ink": 1256,
+          "ink_crops": 514,
+          "largest_crop_fraction": 0.026028708133971293,
+          "near_face": 1142,
+          "prevalence": 0.24038277511961723
+        },
+        "val": {
+          "blank": 983,
+          "blank_crops": 225,
+          "components": 1361,
+          "crops": 341,
+          "ink": 367,
+          "ink_crops": 180,
+          "largest_crop_fraction": 0.05851851851851852,
+          "near_face": 336,
+          "prevalence": 0.27185185185185184
+        }
+      },
+      "uncompressed_transfer_bytes": 26541555712
+    },
+    "integrity": "passed",
+    "gpu_authorized": false
+  }
+}

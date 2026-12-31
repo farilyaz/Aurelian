@@ -1,0 +1,2 @@
+from up import *
+X=np.load('ctl/w047_mesh.npy'); V=Vol('PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/'); t=time.time(); A=render(V,X,box=(2400,2640,3600,3840),sign=-1).astype('f'); R=np.load('ctl/w047.npy',mmap_mode='r')[:,864:1104,656:896].astype('f'); print('match, layers -8,0,+8:',[round(float(np.corrcoef(A[12+o].ravel(),R[14+o].ravel())[0,1]),3) for o in(-8,0,8)],round(time.time()-t,1),'s')

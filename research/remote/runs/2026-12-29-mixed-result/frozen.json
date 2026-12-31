@@ -1,0 +1,12 @@
+{
+  "cuts": {
+    "mixed": 0.4347952902317047,
+    "paris_only": 0.5301459431648254,
+    "intensity": 0.4196078431372549,
+    "texture_lr": 0.4844377332160998,
+    "texture_trees": 0.3741404089986911
+  },
+  "mixed_manifest": "0d396b5d51280632e17eefd20b072cec7af5951828345d6f4873c58c275e0e64",
+  "mixed_checkpoint": "fa18bf3cf5857cab747ed5e54131f88654e2bfcc819a4dec1546996719e81252",
+  "paris_checkpoint": "67e7671bf3147f83ee0f35753db818908b18340db14c5e31b34d866cc26df90a"
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "segment": "w035",
+    "shape": [
+      28,
+      5820,
+      5240
+    ],
+    "canvas": [
+      5240,
+      5820
+    ],
+    "axis": "ZYX (slice, row, col)",
+    "step": 1.0,
+    "scale": [
+      9.362,
+      9.362,
+      9.362
+    ]
+  },
+  {
+    "segment": "w039",
+    "shape": [
+      28,
+      8560,
+      7720
+    ],
+    "canvas": [
+      7720,
+      8560
+    ],
+    "axis": "ZYX (slice, row, col)",
+    "step": 1.0,
+    "scale": [
+      9.362,
+      9.362,
+      9.362
+    ]
+  },
+  {
+    "segment": "w040",
+    "shape": [
+      28,
+      6400,
+      7980
+    ],
+    "canvas": [
+      7980,
+      6400
+    ],
+    "axis": "ZYX (slice, row, col)",
+    "step": 1.0,
+    "scale": [
+      9.362,
+      9.362,
+      9.362
+    ]
+  },
+  {
+    "segment": "w041",
+    "shape": [
+      28,
+      6200,
+      8020
+    ],
+    "canvas": [
+      8020,
+      6200
+    ],
+    "axis": "ZYX (slice, row, col)",
+    "step": 1.0,
+    "scale": [
+      9.362,
+      9.362,
+      9.362
+    ]
+  },
+  {
+    "segment": "w044",
+    "shape": [
+      28,
+      6040,
+      8160
+    ],
+    "canvas": [
+      8160,
+      6040
+    ],
+    "axis": "ZYX (slice, row, col)",
+    "step": 1.0,
+    "scale": [
+      9.362,
+      9.362,
+      9.362
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+sheet 0 done
+0306B_0 old_100 AUC 0.999  ink at 2% false alarms 0.99  bright on ink 0.68  off ink 0.0000
+0306B_0 old_80 AUC 0.962  ink at 2% false alarms 0.79  bright on ink 0.36  off ink 0.0001
+0306B_0 old_60 AUC 0.839  ink at 2% false alarms 0.46  bright on ink 0.09  off ink 0.0000
+0306B_0 old_40 AUC 0.674  ink at 2% false alarms 0.15  bright on ink 0.00  off ink 0.0000
+0306B_0 old_20 AUC 0.576  ink at 2% false alarms 0.06  bright on ink 0.00  off ink 0.0000
+0306B_0 old_0 AUC 0.543  ink at 2% false alarms 0.06  bright on ink 0.00  off ink 0.0000
+0306B_0 old_back AUC 0.526  ink at 2% false alarms 0.03  bright on ink 0.04  off ink 0.0243
+0306B_0 new_100 AUC 0.994  ink at 2% false alarms 0.94  bright on ink 0.64  off ink 0.0000
+0306B_0 new_80 AUC 0.974  ink at 2% false alarms 0.79  bright on ink 0.41  off ink 0.0001
+0306B_0 new_60 AUC 0.921  ink at 2% false alarms 0.52  bright on ink 0.15  off ink 0.0000
+0306B_0 new_40 AUC 0.773  ink at 2% false alarms 0.18  bright on ink 0.00  off ink 0.0000
+0306B_0 new_20 AUC 0.571  ink at 2% false alarms 0.04  bright on ink 0.00  off ink 0.0000
+0306B_0 new_0 AUC 0.481  ink at 2% false alarms 0.03  bright on ink 0.00  off ink 0.0000
+0306B_0 new_back AUC 0.526  ink at 2% false alarms 0.03  bright on ink 0.04  off ink 0.0305
+sham before/after {'old_60': [0.0, 0.002], 'old_0': [0.0, 0.0], 'new_60': [0.0, 0.001], 'new_0': [0.0, 0.0]}

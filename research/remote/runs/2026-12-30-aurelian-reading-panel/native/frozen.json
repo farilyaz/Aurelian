@@ -1,0 +1,953 @@
+{
+  "train": [
+    {
+      "segment": "phercparis4-w02",
+      "split": "train",
+      "y": 896,
+      "x": 3584,
+      "resolution_um": 9.6,
+      "raw_sha256": "1d333f401ffa0579485d4a00ed51b93c20e15f6c16fb524bc14dd3a4f890d86b",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w02-00.npz",
+      "ink": 8170,
+      "blank": 3807,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        3584,
+        14336
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "da1b4e8962f3dee588e8ab79ecd7721fe7ef8ac65c6f65d37334a30bae4ba33e",
+      "coarse_plane_correlations": [
+        0.9999668121346948,
+        0.9999617161000708,
+        0.9999522736148214,
+        0.9999512424188989,
+        0.9999548987238657,
+        0.9999594109162124,
+        0.99996426689938,
+        0.9999577876331515,
+        0.9999474015054197
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w02",
+      "split": "train",
+      "y": 2176,
+      "x": 4224,
+      "resolution_um": 9.6,
+      "raw_sha256": "0231c8d8ca35213b5880efb4ba02c8f054bcea5e0987b0939318ce4f5605a6fc",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w02-01.npz",
+      "ink": 687,
+      "blank": 3018,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        8704,
+        16896
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "09ba56c75440eb1117e5e9064503aa9c3ea34f2c28edbaecc4dc0e6dd9cde0a5",
+      "coarse_plane_correlations": [
+        0.9999573004413777,
+        0.999959998451327,
+        0.9999603612845196,
+        0.9999601152736003,
+        0.9999581965649288,
+        0.9999582550361157,
+        0.9999555937228507,
+        0.9999544461375789,
+        0.9999559596029897
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w02",
+      "split": "train",
+      "y": 1920,
+      "x": 3968,
+      "resolution_um": 9.6,
+      "raw_sha256": "b569f66480d11c257cfe84d14189cb729aa84d007405264db5fff7f45b369f84",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w02-02.npz",
+      "ink": 0,
+      "blank": 2159,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        7680,
+        15872
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "58c3c8c444e7a036760b40edaa98f96c3851faa60afa928b7d57e8a911bfccdc",
+      "coarse_plane_correlations": [
+        0.9999629741070523,
+        0.9999619145064079,
+        0.9999572239046866,
+        0.9999589915879613,
+        0.9999605702683017,
+        0.999957781981589,
+        0.9999556607316491,
+        0.9999570292149617,
+        0.9999465835865347
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w02",
+      "split": "train",
+      "y": 7424,
+      "x": 6784,
+      "resolution_um": 9.6,
+      "raw_sha256": "bf2f9e1d332418ec3a5e7bb6cea9f4d84149f6ac2de0a179da8c08a50337963e",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w02-03.npz",
+      "ink": 0,
+      "blank": 11853,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        29696,
+        27136
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "f49ae5ce549b1f50f14836a3f55355695bbcb72a7a75e89f32fb1d05274e6fee",
+      "coarse_plane_correlations": [
+        0.9999600956608562,
+        0.9999538362414585,
+        0.9999388043449277,
+        0.9999235397082917,
+        0.9999258137757154,
+        0.9999363097674977,
+        0.999947851439576,
+        0.9999591872427745,
+        0.9999611651367649
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w02",
+      "split": "train",
+      "y": 6528,
+      "x": 9472,
+      "resolution_um": 9.6,
+      "raw_sha256": "5a9f5722d07148da57a9b245209e30985c886bd3a0f51934fd4ffd9385690dba",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w02-04.npz",
+      "ink": 0,
+      "blank": 342,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        26112,
+        37888
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "e69f181f9855c36c7eef2d60551bc11c155c5ff2d35f3a93ebaffce24be1027f",
+      "coarse_plane_correlations": [
+        0.9999475089822433,
+        0.9999391378368419,
+        0.9999316803839334,
+        0.999947227526425,
+        0.9999550462056511,
+        0.9999489724327951,
+        0.9999543869627479,
+        0.9999550284527188,
+        0.9999470429059548
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w02",
+      "split": "train",
+      "y": 3200,
+      "x": 7552,
+      "resolution_um": 9.6,
+      "raw_sha256": "5721a270bd516ac5f1ac9f13f13a27432aca3038b21f4d26db7553a467b9b954",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w02/phercparis4-w02_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w02-05.npz",
+      "ink": 0,
+      "blank": 16384,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231031143852/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        12800,
+        30208
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "36cf8e34c8f0839a7a4dae7af76932738bd069eb9d9366ed2b329fcd7def1646",
+      "coarse_plane_correlations": [
+        0.9999374585158592,
+        0.999938841827059,
+        0.9999446836828199,
+        0.9999484516371766,
+        0.9999587745435521,
+        0.9999613352728353,
+        0.9999686523717922,
+        0.9999677810858286,
+        0.9999559350875908
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w03",
+      "split": "train",
+      "y": 1152,
+      "x": 5632,
+      "resolution_um": 9.6,
+      "raw_sha256": "7cdd4cfe2fe29af3ef0d3e410a27e091352813821f251cb2b59c87971c58fe83",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w03-00.npz",
+      "ink": 1341,
+      "blank": 2798,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        4608,
+        22528
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "a329e554b1fbd9ea6f03acde61e6b29919be7055fe15eb0a71a149faf55e1831",
+      "coarse_plane_correlations": [
+        0.9999754792348714,
+        0.9999747682625764,
+        0.9999755345268605,
+        0.9999758191275981,
+        0.9999720256415292,
+        0.9999704225733004,
+        0.9999694889931942,
+        0.9999696249839138,
+        0.9999698104200485
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w03",
+      "split": "train",
+      "y": 3968,
+      "x": 4480,
+      "resolution_um": 9.6,
+      "raw_sha256": "43bdf163dab7b25590f9910b7d4cef5586561961c1dc0d463cc37abcdd605860",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w03-01.npz",
+      "ink": 5005,
+      "blank": 11379,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        15872,
+        17920
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "1e0927fedd8032d1c92685c94a3ab3d79a79d6f6198c49b124cce0b91ec17b45",
+      "coarse_plane_correlations": [
+        0.9999690647641722,
+        0.9999711899327276,
+        0.9999704701993843,
+        0.9999702741720096,
+        0.999969936556974,
+        0.9999694929591528,
+        0.9999650481084784,
+        0.9999549684168395,
+        0.9999490738358782
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w03",
+      "split": "train",
+      "y": 1408,
+      "x": 6144,
+      "resolution_um": 9.6,
+      "raw_sha256": "f394314cb3d0da6ea91a95f445e0d86882c5c3f44d299842ee0128177428f52c",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w03-02.npz",
+      "ink": 0,
+      "blank": 2318,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        5632,
+        24576
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "10c6a663871e9b4c992ddf9ba4d49c45fe0fa16fc6f3ee5ba4c5835aac3afa69",
+      "coarse_plane_correlations": [
+        0.9999558990009849,
+        0.9999460123916336,
+        0.9999605164279524,
+        0.9999749370772211,
+        0.9999733542969887,
+        0.9999618962885125,
+        0.9999459276297534,
+        0.9999475148687064,
+        0.9999438004207906
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w03",
+      "split": "train",
+      "y": 2176,
+      "x": 1664,
+      "resolution_um": 9.6,
+      "raw_sha256": "8f13bbad901e9d13b17e70d8d63984f397c57d09bf94ab3b143e39d74a0edb55",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w03-03.npz",
+      "ink": 1239,
+      "blank": 5524,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        8704,
+        6656
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "79e7c80816c4973aaa0ffd15cd0a1f046103aef549c4d50800878b1960644394",
+      "coarse_plane_correlations": [
+        0.9999641891539726,
+        0.9999676820237935,
+        0.9999670954450711,
+        0.9999578464907972,
+        0.9999338749527228,
+        0.9999106142633067,
+        0.9998778435558782,
+        0.999837411293137,
+        0.9998476435822775
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w03",
+      "split": "train",
+      "y": 3072,
+      "x": 7040,
+      "resolution_um": 9.6,
+      "raw_sha256": "669ecd4b5ccb3e9add4ce18dec3fd8e27c65250ca57361e9dd3744dbdf59392f",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w03-04.npz",
+      "ink": 4883,
+      "blank": 11501,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        12288,
+        28160
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "38b0dba0ab0c2f907a24d5b028ba56b74d826e63e69e08f3ebfad5fb70366710",
+      "coarse_plane_correlations": [
+        0.9999480587118834,
+        0.9999527772512932,
+        0.9999557170002574,
+        0.9999603635278294,
+        0.9999636403689627,
+        0.9999633251071003,
+        0.9999582492882834,
+        0.9999386630102838,
+        0.999951663839562
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w03",
+      "split": "train",
+      "y": 6528,
+      "x": 5248,
+      "resolution_um": 9.6,
+      "raw_sha256": "31695ca6a459740b343b11799f35991ad3658c50cd44d7cabe3e85ebcce3e86e",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w03/phercparis4-w03_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w03-05.npz",
+      "ink": 0,
+      "blank": 16384,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231106155351/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        26112,
+        20992
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "8597e2853f3c68c648a29650778f0a3ce61a375b7376c0ab857844b271451a2c",
+      "coarse_plane_correlations": [
+        0.999959966379499,
+        0.9999593871695576,
+        0.9999624554249075,
+        0.9999679456991346,
+        0.9999572121428651,
+        0.999936189522868,
+        0.9999570062829148,
+        0.9999701587207266,
+        0.9999705286428575
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w05",
+      "split": "train",
+      "y": 8320,
+      "x": 16000,
+      "resolution_um": 9.6,
+      "raw_sha256": "d5ea86e2cc0c2d7dedb24ea17a1e63b1543fad84d23667149313fc2e0508a717",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w05-00.npz",
+      "ink": 0,
+      "blank": 16384,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        33280,
+        64000
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "157a1c9950fe30f5fcb46f578ba18b2f470a990a378b7a0c5c5d046948259951",
+      "coarse_plane_correlations": [
+        0.9999533023080998,
+        0.9999499968493285,
+        0.9999519428873845,
+        0.9999561104616751,
+        0.9999568123662784,
+        0.9999631872522676,
+        0.9999651335284724,
+        0.9999623414963544,
+        0.9999649767987627
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w05",
+      "split": "train",
+      "y": 7808,
+      "x": 12416,
+      "resolution_um": 9.6,
+      "raw_sha256": "8a977d1645e02f2348a854ba488eeb314941ea2cb62320617de1cbd2d2b41b1f",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w05-01.npz",
+      "ink": 5879,
+      "blank": 10505,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        31232,
+        49664
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "781f40f122da895124121e89de372cc9e0b887b4cddbce34fc35ac5832fceb55",
+      "coarse_plane_correlations": [
+        0.9999527827411575,
+        0.9999598089533274,
+        0.9999622686805986,
+        0.9999631695846543,
+        0.9999651573617704,
+        0.9999656460003135,
+        0.9999646688355868,
+        0.9999624634056254,
+        0.9999630118299534
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w05",
+      "split": "train",
+      "y": 9088,
+      "x": 4736,
+      "resolution_um": 9.6,
+      "raw_sha256": "2129da5005fa3a46e98c55a129d161a7dee926897bc1759c0bbc4091a5ee7ef1",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w05-02.npz",
+      "ink": 1052,
+      "blank": 15332,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        36352,
+        18944
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "b80efc24a89a94f8dff42faebdf693af51853ec2bab8ce40fd79553ac280ed99",
+      "coarse_plane_correlations": [
+        0.9999547297410538,
+        0.999946989447111,
+        0.9999518806809715,
+        0.9999592868658612,
+        0.9999621956332395,
+        0.999961141865283,
+        0.9999601533555871,
+        0.9999588173756824,
+        0.9999632874684891
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w05",
+      "split": "train",
+      "y": 11264,
+      "x": 4352,
+      "resolution_um": 9.6,
+      "raw_sha256": "a1b62f3dacb351409b781bd113298af58aedfd6f1b68299125ee16477a9f78a5",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w05-03.npz",
+      "ink": 7165,
+      "blank": 9219,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        45056,
+        17408
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "399effc7d2290daaa7a406e2b6a089aa7289ec1e32cb4ba10eee20389353baba",
+      "coarse_plane_correlations": [
+        0.9999625443804416,
+        0.9999630854990718,
+        0.9999604775991912,
+        0.9999587999029547,
+        0.9999544829265002,
+        0.9999516289400506,
+        0.9999524022269691,
+        0.9999486330899252,
+        0.9999363084645514
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w05",
+      "split": "train",
+      "y": 7808,
+      "x": 13440,
+      "resolution_um": 9.6,
+      "raw_sha256": "4d3ea67f320f3147acf65dd45b7894e5c811c10f3b4f62e33ef3f4169a3164f7",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w05-04.npz",
+      "ink": 0,
+      "blank": 1725,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        31232,
+        53760
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "66d08fa1fa6b861150ac1318c85f23f3920f7f2d241b9131deca74e877efee08",
+      "coarse_plane_correlations": [
+        0.9999455399418505,
+        0.9999465932423621,
+        0.9999421392664803,
+        0.999942911973361,
+        0.9999591288560021,
+        0.9999611143296347,
+        0.9999646360649322,
+        0.9999659553318936,
+        0.9999626349024079
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w05",
+      "split": "train",
+      "y": 4992,
+      "x": 5120,
+      "resolution_um": 9.6,
+      "raw_sha256": "f3f746c0b992f3efe27872a58734ef97d033c652a6e7bb6be3d9ae691ef449f4",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w05/phercparis4-w05_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w05-05.npz",
+      "ink": 5452,
+      "blank": 10932,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231012184424/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        19968,
+        20480
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "f91be6ae8d04ad8dbee49a2362173141950b53f3fe50b6c5521d4c9d2467794b",
+      "coarse_plane_correlations": [
+        0.9999684434732493,
+        0.9999676718794966,
+        0.9999630261105361,
+        0.9999495525832319,
+        0.9999426868435491,
+        0.9999521484602436,
+        0.9999654829501671,
+        0.9999656147301416,
+        0.9999646081509803
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    }
+  ],
+  "validation": [
+    {
+      "segment": "phercparis4-w06",
+      "split": "train",
+      "y": 6528,
+      "x": 5888,
+      "resolution_um": 9.6,
+      "raw_sha256": "3a13806603d8ec53916be25943a9a76ef7407ac924accacdf4c711ab1167d580",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w06-00.npz",
+      "ink": 514,
+      "blank": 15870,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        26112,
+        23552
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "03af00a1dc49062d779539bcaaa6e9fde01231be8f143a73fbeeb992bf92b19f",
+      "coarse_plane_correlations": [
+        0.9999497811211903,
+        0.9999488407867996,
+        0.9999486955607024,
+        0.9999470617477456,
+        0.9999483822781116,
+        0.9999587449739997,
+        0.999961857857831,
+        0.9999601815016466,
+        0.9999601050040132
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w06",
+      "split": "train",
+      "y": 4224,
+      "x": 6784,
+      "resolution_um": 9.6,
+      "raw_sha256": "9d3765da4df14539282db2e804fafef181db40df797321fa8621fc2303f9b3e5",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w06-01.npz",
+      "ink": 81,
+      "blank": 4359,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        16896,
+        27136
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "9775f9c3ef63fa68897b14ef073d4798d04df40f03ad22d602f0326c0e34c4f1",
+      "coarse_plane_correlations": [
+        0.9999301675801525,
+        0.99993213246612,
+        0.9999288801105856,
+        0.9999434178661436,
+        0.9999569237985994,
+        0.9999657865414572,
+        0.9999613625712171,
+        0.999954284997212,
+        0.9999493184063459
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w06",
+      "split": "train",
+      "y": 8064,
+      "x": 5504,
+      "resolution_um": 9.6,
+      "raw_sha256": "073805b8a9e87981766b563073f18199ce54b45083413e29447cf9f608a64ca2",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w06-02.npz",
+      "ink": 0,
+      "blank": 763,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        32256,
+        22016
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "c7dc7b3379007799f5028d6006e3170a8f023eab3b21d9b2cbbd53fab389e448",
+      "coarse_plane_correlations": [
+        0.9999567185920979,
+        0.999954439686541,
+        0.99995093369781,
+        0.9999579670123385,
+        0.9999613522413884,
+        0.9999663452490443,
+        0.9999634561834377,
+        0.9999603099983337,
+        0.9999573752161545
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w06",
+      "split": "train",
+      "y": 2816,
+      "x": 3968,
+      "resolution_um": 9.6,
+      "raw_sha256": "80ff9f0181f64e50f11b4f2e46e0cbc1561d0a3c8ddccf5dd25c994beff2fba2",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w06-03.npz",
+      "ink": 8558,
+      "blank": 7826,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        11264,
+        15872
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "f29678bfdde7375cb10739561885c4817fe0138ac993d80bb6916b5be6c5e770",
+      "coarse_plane_correlations": [
+        0.9999514644032336,
+        0.9999506319272367,
+        0.9999490518538401,
+        0.9999395295124656,
+        0.9999225297224927,
+        0.9999337247815245,
+        0.9999605763714499,
+        0.9999636402138049,
+        0.9999618510705636
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w06",
+      "split": "train",
+      "y": 12032,
+      "x": 4480,
+      "resolution_um": 9.6,
+      "raw_sha256": "bdd0510319186d2b8202747115b0c1098bc9015fb4e4b53e57f3a89671b90452",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w06-04.npz",
+      "ink": 3121,
+      "blank": 11656,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        48128,
+        17920
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "233feaecd71131ed98398e3fb2d633324cbc41ec094eadc5d26b4bd5fd9ae08e",
+      "coarse_plane_correlations": [
+        0.9999496663849581,
+        0.9999308247282666,
+        0.9999150573877914,
+        0.9999098283218023,
+        0.9998887986267085,
+        0.9999442606394878,
+        0.9999580453998542,
+        0.9999576297102559,
+        0.9999568762630241
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    },
+    {
+      "segment": "phercparis4-w06",
+      "split": "train",
+      "y": 5376,
+      "x": 3456,
+      "resolution_um": 9.6,
+      "raw_sha256": "539ec0c5e42ba7d011330a7db291d30e7a855c2d8f14ffb66ca926155ba264de",
+      "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/2/",
+      "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/phercparis4-w06/phercparis4-w06_supervision_mask.zarr/0/.zarray",
+      "file": "phercparis4-w06-05.npz",
+      "ink": 3828,
+      "blank": 12160,
+      "native_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/segments/20231210121321/surface-volumes/2.4um-0.22m-78keV-volume-20260411134726.zarr/0/",
+      "native_origin_yx": [
+        21504,
+        13824
+      ],
+      "native_um": 2.4,
+      "native_shape": [
+        9,
+        512,
+        512
+      ],
+      "native_sha256": "1bb9ade5b3d92f8a73dd2ddc504e9de34ac76cbb37f96a5d7354670f2ffe84af",
+      "coarse_plane_correlations": [
+        0.999965985485091,
+        0.9999664198272616,
+        0.9999674911240455,
+        0.9999623665249918,
+        0.9999515074454617,
+        0.9999533167598855,
+        0.9999589760686486,
+        0.9999668837116197,
+        0.9999622674326543
+      ],
+      "label_grid": "coarse; one reviewed value per native 4x4 block"
+    }
+  ],
+  "seed": 4103,
+  "log": {
+    "coarse": [
+      {
+        "step": 80,
+        "ap": 0.15405907524759543
+      },
+      {
+        "step": 160,
+        "ap": 0.16993279444570095
+      },
+      {
+        "step": 240,
+        "ap": 0.1697341959748962
+      },
+      {
+        "step": 320,
+        "ap": 0.1686279687129445
+      },
+      {
+        "step": 400,
+        "ap": 0.16999441829348153
+      },
+      {
+        "step": 480,
+        "ap": 0.1723509096356305
+      }
+    ],
+    "native_detail": [
+      {
+        "step": 80,
+        "ap": 0.1346716783326089
+      },
+      {
+        "step": 160,
+        "ap": 0.14744624310668067
+      },
+      {
+        "step": 240,
+        "ap": 0.15818389142068617
+      },
+      {
+        "step": 320,
+        "ap": 0.1496305723276453
+      },
+      {
+        "step": 400,
+        "ap": 0.1667624545321809
+      },
+      {
+        "step": 480,
+        "ap": 0.16735661532947343
+      }
+    ]
+  },
+  "checkpoints": {
+    "coarse": "5748cf157bfcad57c5140448927abd085574626557b9d1950d0b5761fd009060",
+    "native_detail": "0e665468de14eb160128bb5ebc03ad12a424c1cf02f0d25d65f367017e28284b"
+  }
+}

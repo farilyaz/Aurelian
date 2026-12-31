@@ -1,0 +1,7 @@
+ensemble start Thu Dec 31 11:55:47 UTC 2026
+ensemble command finished Thu Dec 31 11:56:44 UTC 2026 rc=0
+[ensemble-final] holdout:phercparis4-w09: AP=0.6806 AUROC=0.8535 bal=0.7781 (22.9s)
+[ensemble-fullval] valmask:pherc0139-w016: n=178146 pos=41253 AP=0.4816 AUROC=0.7117
+[ensemble-fullval] valmask:pherc0814-46527: n=161051 pos=60127 AP=0.7113 AUROC=0.7622
+[ensemble-fullval] valmask:pherc1667-w029: n=382353 pos=88034 AP=0.5708 AUROC=0.8019
+WROTE /workspace/ink3d/runs/final_adamw_6h/ensemble_final_tta.json chosen all valmask_AP 0.6269684715666077 holdout_AP 0.6550187391604578 fullval_AP 0.5879086025963954

@@ -1,0 +1,123 @@
+{
+  "splits": {
+    "train": {
+      "crops": 1068,
+      "ink": 1256,
+      "blank": 3969,
+      "ink_crops": 514,
+      "blank_crops": 701,
+      "components": 6054,
+      "prevalence": 0.24038277511961723,
+      "near_face": 1142,
+      "largest_crop_fraction": 0.026028708133971293
+    },
+    "val": {
+      "crops": 341,
+      "ink": 367,
+      "blank": 983,
+      "ink_crops": 180,
+      "blank_crops": 225,
+      "components": 1361,
+      "prevalence": 0.27185185185185184,
+      "near_face": 336,
+      "largest_crop_fraction": 0.05851851851851852
+    },
+    "test": {
+      "crops": 438,
+      "ink": 709,
+      "blank": 838,
+      "ink_crops": 243,
+      "blank_crops": 264,
+      "components": 1622,
+      "prevalence": 0.45830639948287005,
+      "near_face": 339,
+      "largest_crop_fraction": 0.0982546864899806
+    }
+  },
+  "chunks": 12656,
+  "uncompressed_transfer_bytes": 26541555712,
+  "raw_output_bytes": 1634107392,
+  "axis_zyx": 0,
+  "cuts_l1": [
+    25616.17109375,
+    30166.2609375
+  ],
+  "purged_points": 219,
+  "conflicting_points": 0,
+  "linked_purge": 0,
+  "original_points": 9627,
+  "retained_points": 9408,
+  "merged_same_label": 1286,
+  "disk_plan": {
+    "ct_bytes": 26541555712,
+    "cube_allowance": 1699558912,
+    "extra_allowance": 1177419776,
+    "required_free": 29418534400,
+    "training_copy_bytes": 1699558912
+  }
+}
+{'remaining_ct_bytes': 26541555712, 'remaining_cubes': 1847, 'verified_cubes': 0, 'free': 53670486016, 'required_free': 29418534400}
+CT chunks 128 12656
+CT chunks 640 12656
+CT chunks 1152 12656
+CT chunks 1664 12656
+CT chunks 2176 12656
+CT chunks 2688 12656
+CT chunks 3200 12656
+CT chunks 3712 12656
+CT chunks 4224 12656
+CT chunks 4736 12656
+CT chunks 5248 12656
+CT chunks 5760 12656
+CT chunks 6272 12656
+CT chunks 6784 12656
+CT chunks 7296 12656
+CT chunks 7808 12656
+CT chunks 8320 12656
+CT chunks 8832 12656
+CT chunks 9344 12656
+CT chunks 9856 12656
+CT chunks 10368 12656
+CT chunks 10880 12656
+CT chunks 11392 12656
+CT chunks 11904 12656
+CT chunks 12416 12656
+CT chunks 12656 12656
+complete 50 1847
+complete 100 1847
+complete 150 1847
+complete 200 1847
+complete 250 1847
+complete 300 1847
+complete 350 1847
+complete 400 1847
+complete 450 1847
+complete 500 1847
+complete 550 1847
+complete 600 1847
+complete 650 1847
+complete 700 1847
+complete 750 1847
+complete 800 1847
+complete 850 1847
+complete 900 1847
+complete 950 1847
+complete 1000 1847
+complete 1050 1847
+complete 1100 1847
+complete 1150 1847
+complete 1200 1847
+complete 1250 1847
+complete 1300 1847
+complete 1350 1847
+complete 1400 1847
+complete 1450 1847
+complete 1500 1847
+complete 1550 1847
+complete 1600 1847
+complete 1650 1847
+complete 1700 1847
+complete 1750 1847
+complete 1800 1847
+manifest_sha256 b2ed0fcbe66e3da52f2abad608d02fff77a2b01be72697ccf2f2950643fe749c
+PREP_DONE

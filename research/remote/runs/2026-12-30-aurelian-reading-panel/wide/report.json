@@ -1,0 +1,56 @@
+{
+  "reports": [
+    {
+      "segment": "pherc1667-w023",
+      "origin_yx": [
+        7296,
+        3968
+      ],
+      "shape": [
+        768,
+        2048
+      ],
+      "ct_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+      "mask_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray",
+      "label_source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_inklabels.zarr/0/.zarray",
+      "ct_sha256": "dd09429963c656b2994eaf8d1cb648c5301334c1ee8f01da4626e0746e463432",
+      "selected_tile": {
+        "segment": "pherc1667-w023",
+        "split": "test",
+        "y": 7680,
+        "x": 4992,
+        "resolution_um": 9.596,
+        "raw_sha256": "8b2bb21c4a0c351bb7b85e27be3c91100f2479f01d3f32594ad20ad09d00019c",
+        "surface": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/segments/20240304161941-w023_20240304161941_flatboi/surface-volumes/2.399um-0.22m-78keV-volume-20251217075048.zarr/2/",
+        "mask": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink_9um/labels/aligned-scrollprizeorg-21slices/pherc1667-w023/pherc1667-w023_supervision_mask.zarr/0/.zarray",
+        "file": "pherc1667-w023-05.npz",
+        "ink": 4221,
+        "blank": 4063
+      },
+      "reviewed_ink": 45040,
+      "reviewed_blank": 75178,
+      "valid_prediction": 1572864,
+      "metrics": {
+        "center_cnn": {
+          "ink_detected": 4325,
+          "blank_flagged": 5883
+        },
+        "depth_cnn": {
+          "ink_detected": 2332,
+          "blank_flagged": 4652
+        },
+        "texture": {
+          "ink_detected": 4608,
+          "blank_flagged": 8516
+        },
+        "cnn_sham": {
+          "ink_detected": 134,
+          "blank_flagged": 212
+        }
+      },
+      "center_components": 705
+    }
+  ],
+  "bytes": 171446353,
+  "spacing_um": 9.596
+}

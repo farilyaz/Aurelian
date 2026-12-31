@@ -1,0 +1,22 @@
+{
+  "component": {
+    "segment": "pherc1667-w028",
+    "x": "5925",
+    "y": "2404",
+    "width": "60",
+    "height": "40",
+    "pixels": "1059",
+    "reviewed_pixels": "1059",
+    "annotated_ink_pixels": "1059"
+  },
+  "origin_yx": [
+    2340,
+    5861
+  ],
+  "shape_yx": [
+    168,
+    155
+  ],
+  "threshold": 0.473503440618515,
+  "selection": "first area-sorted fully reviewed w028 component with at least 90% overlap"
+}

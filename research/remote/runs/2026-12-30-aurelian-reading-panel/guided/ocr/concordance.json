@@ -1,0 +1,58 @@
+{
+  "w013-172-center_cnn": {
+    "reference_status": "too_few",
+    "candidate_status": "none",
+    "reference_count": 6,
+    "candidate_count": 1,
+    "spatial_pairs": 1,
+    "same_glyph": 0,
+    "pairs": [
+      {
+        "reference": {
+          "glyph": "Ν",
+          "p": 0.997,
+          "kept": true,
+          "box": [
+            328.2,
+            500.2,
+            163.4,
+            309.6
+          ],
+          "line": 1
+        },
+        "candidate": {
+          "glyph": "Ζ",
+          "p": 0.566,
+          "kept": true,
+          "box": [
+            388.6,
+            560.6,
+            120.4,
+            266.6
+          ],
+          "line": 1
+        },
+        "iou": 0.29701916252661453,
+        "same_glyph": false
+      }
+    ]
+  },
+  "w013-172-texture": {
+    "reference_status": "too_few",
+    "candidate_status": "none",
+    "reference_count": 6,
+    "candidate_count": 0,
+    "spatial_pairs": 0,
+    "same_glyph": 0,
+    "pairs": []
+  },
+  "w013-172-cnn_sham": {
+    "reference_status": "too_few",
+    "candidate_status": "none",
+    "reference_count": 6,
+    "candidate_count": 1,
+    "spatial_pairs": 0,
+    "same_glyph": 0,
+    "pairs": []
+  }
+}

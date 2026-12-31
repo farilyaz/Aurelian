@@ -1,0 +1,18 @@
+sheet 7 done
+sheet 9 done
+sheet 11 done
+1447_0Ns old_100 AUC 0.980  ink at 2% false alarms 0.87  bright on ink 0.61  off ink 0.0006
+1447_0Ns old_80 AUC 0.924  ink at 2% false alarms 0.58  bright on ink 0.24  off ink 0.0010
+1447_0Ns old_60 AUC 0.827  ink at 2% false alarms 0.23  bright on ink 0.04  off ink 0.0005
+1447_0Ns old_40 AUC 0.684  ink at 2% false alarms 0.09  bright on ink 0.02  off ink 0.0003
+1447_0Ns old_20 AUC 0.589  ink at 2% false alarms 0.06  bright on ink 0.01  off ink 0.0001
+1447_0Ns old_0 AUC 0.575  ink at 2% false alarms 0.07  bright on ink 0.01  off ink 0.0002
+1447_0Ns old_back AUC 0.543  ink at 2% false alarms 0.02  bright on ink 0.26  off ink 0.2172
+1447_0Ns new_100 AUC 0.968  ink at 2% false alarms 0.83  bright on ink 0.58  off ink 0.0013
+1447_0Ns new_80 AUC 0.950  ink at 2% false alarms 0.66  bright on ink 0.28  off ink 0.0012
+1447_0Ns new_60 AUC 0.903  ink at 2% false alarms 0.41  bright on ink 0.07  off ink 0.0008
+1447_0Ns new_40 AUC 0.776  ink at 2% false alarms 0.14  bright on ink 0.02  off ink 0.0008
+1447_0Ns new_20 AUC 0.596  ink at 2% false alarms 0.06  bright on ink 0.00  off ink 0.0011
+1447_0Ns new_0 AUC 0.517  ink at 2% false alarms 0.05  bright on ink 0.00  off ink 0.0014
+1447_0Ns new_back AUC 0.547  ink at 2% false alarms 0.03  bright on ink 0.23  off ink 0.1722
+sham before/after {'old_60': [0.0, 0.001], 'old_0': [0.0, 0.003], 'new_60': [0.0, 0.002], 'new_0': [0.0, 0.006]}

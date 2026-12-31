@@ -1,0 +1,69 @@
+{
+ "finished_utc": "2026-12-31T12:02:00Z",
+ "downloaded_files": 49,
+ "downloaded_bytes": 52745001,
+ "failed": [],
+ "critical_ok": true,
+ "terminated": true,
+ "terminate_http": 204,
+ "pods_before": {
+  "ymh3a3f41on6va": {
+   "id": "ymh3a3f41on6va",
+   "name": "ink3d-a4000-retry2",
+   "status": "RUNNING",
+   "cost": 0.19
+  },
+  "3lo4fzf7xivo8o": {
+   "id": "3lo4fzf7xivo8o",
+   "name": "papyrus-cuda-replica-0-rtx-3090",
+   "status": "EXITED",
+   "cost": 0.22
+  },
+  "xe779it4hwei4j": {
+   "id": "xe779it4hwei4j",
+   "name": "papyrus-gpu-replication",
+   "status": "EXITED",
+   "cost": 0.2
+  },
+  "3hk5lnxhsj2vr5": {
+   "id": "3hk5lnxhsj2vr5",
+   "name": "pag1000-ink-train",
+   "status": "EXITED",
+   "cost": 0.72
+  },
+  "m8p32or7ddrqc4": {
+   "id": "m8p32or7ddrqc4",
+   "name": "stardust-10k-test",
+   "status": "RUNNING",
+   "cost": 0.34
+  }
+ },
+ "pods_after": {
+  "3lo4fzf7xivo8o": {
+   "id": "3lo4fzf7xivo8o",
+   "name": "papyrus-cuda-replica-0-rtx-3090",
+   "status": "EXITED",
+   "cost": 0.22
+  },
+  "xe779it4hwei4j": {
+   "id": "xe779it4hwei4j",
+   "name": "papyrus-gpu-replication",
+   "status": "EXITED",
+   "cost": 0.2
+  },
+  "3hk5lnxhsj2vr5": {
+   "id": "3hk5lnxhsj2vr5",
+   "name": "pag1000-ink-train",
+   "status": "EXITED",
+   "cost": 0.72
+  },
+  "m8p32or7ddrqc4": {
+   "id": "m8p32or7ddrqc4",
+   "name": "stardust-10k-test",
+   "status": "RUNNING",
+   "cost": 0.34
+  }
+ },
+ "own_pod_still_running": false,
+ "stardust_untouched": true
+}

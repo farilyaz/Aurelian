@@ -1,0 +1,7 @@
+0 PHerc0306B area 4.9 cm2 (crest 4.9) | compared 10402 on same sheet 0.903 off>8 0.050
+1 PHerc1447 area 4.7 cm2 (crest 4.7) | compared 5706 on same sheet 0.876 off>8 0.095
+2 PHerc0814 area 2.3 cm2 (crest 2.3) | compared 5347 on same sheet 0.693 off>8 0.277
+3 PHerc0814 area 3.3 cm2 (crest 3.3) | compared 7757 on same sheet 0.850 off>8 0.107
+4 PHerc0814 area 4.1 cm2 (crest 4.1) | compared 9435 on same sheet 0.737 off>8 0.193
+5 PHerc0814 nothing traced (no surface data here?)
+6 PHerc0814 area 2.5 cm2 (crest 2.5) | compared 5427 on same sheet 0.426 off>8 0.513

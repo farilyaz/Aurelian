@@ -1,0 +1,20 @@
+{
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00/",
+  "ct_shape": [
+    65,
+    15872,
+    18944
+  ],
+  "coarse_mask_shape": [
+    65,
+    3968,
+    4736
+  ],
+  "sampling": "seed 9241; first 96 shuffled coarse cells; review mask only; up to three accepted tiles",
+  "reduction": "native center plane 32, mean 4x4 CT; all 16 pixels reviewed and agreeing label",
+  "candidate_sha256": "fd7da9b1ee4ddcf5fafc141d709d8006f5bdec15ca4310a0be99d53852b72ede",
+  "tiles": [],
+  "bytes": 436563,
+  "metrics": null,
+  "limitation": "pilot alignment follows packaged native array coordinates; physical spacing and scan-reference discrepancy unresolved"
+}
